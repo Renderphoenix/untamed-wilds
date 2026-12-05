@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:carpet_bear_black"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "uw:hide_bear_black"
+      }
+    },
+    "unlock": [
+      {
+        "item": "uw:hide_bear_black"
+      }
+    ],
+    "result": {
+      "item": "uw:carpet_bear_black",
+      "count": 6
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "uw:king_crab",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "t0": "textures/entity/uw/king_crab/centolla",
+        "t1": "textures/entity/uw/king_crab/red",
+        "t2": "textures/entity/uw/king_crab/spiny"
+      },
+      "geometry": {
+        "default": "geometry.uw.king_crab"
+      },
+      "animations": {
+        "setup_default": "animation.uw.king_crab.setup",
+        "eat_right_default": "animation.uw.king_crab.eat_right",
+        "eat_left_default": "animation.uw.king_crab.eat_left",
+        "eat_both_default": "animation.uw.king_crab.eat_both",
+        "keyframes": "controller.animation.uw.king_crab.keyframes"
+      },
+      "scripts": {
+        "initialize": [
+          "v.limb_swing = 0;",
+          "v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = 0;",
+          "v.yaw_delta = 0;",
+          "v.anim = 0;",
+          "v.last_anim = 0;",
+          "v.anim_start = 0;",
+          "v.anim_tick = 0;"
+        ],
+        "pre_animation": [
+          "v.sleeping = q.has_property('uw:sleeping') ? q.property('uw:sleeping') : 0;",
+          "v.sitting = q.has_property('uw:sitting') ? q.property('uw:sitting') : 0;",
+          "v.angry = q.has_property('uw:angry') ? q.property('uw:angry') : 0;",
+          "v.anim = q.has_property('uw:anim') ? q.property('uw:anim') : 0;",
+          "v.skin = q.has_property('uw:skin') ? q.property('uw:skin') : 0;",
+          "v.gender = q.has_property('uw:gender') ? q.property('uw:gender') : 0;",
+          "v.limb_swing = v.limb_swing + q.modified_move_speed * math.min(q.delta_time * 20, 5);",
+          "v.speed = q.ground_speed / 20;",
+          "v.tick_scale = math.max(q.delta_time * 20, 0.0001);",
+          "v.yaw_delta = math.mod(q.body_y_rotation - v.last_yaw + 540, 360) - 180; v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = math.lerp(v.yaw_rate, v.yaw_delta / v.tick_scale, math.min(0.2 * v.tick_scale, 1));",
+          "v.eyes_open = math.mod(q.life_time * 20, 60) <= 53 && q.is_alive;",
+          "v.anim != v.last_anim ? { v.anim_start = q.life_time; v.last_anim = v.anim; }; v.anim_tick = (q.life_time - v.anim_start) * 20;",
+          "v.tex = (q.variant == 0 ? 0 : (q.variant == 1 ? 1 : 2));"
+        ],
+        "scale": "0.7 * (q.has_property('uw:size') ? q.property('uw:size') : 1) * (q.is_baby ? 0.5 : 1)",
+        "animate": [
+          {
+            "setup_default": "1"
+          },
+          "keyframes"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.uw.king_crab"
+      ],
+      "spawn_egg": {
+        "base_color": "#715236",
+        "overlay_color": "#ad9050"
+      },
+      "enable_attachables": false
+    }
+  }
+}

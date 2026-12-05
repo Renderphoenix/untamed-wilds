@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:flora_zimbabwe_aloe_sapling",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_block_zimbabwe_aloe",
+      "minecraft:display_name": {
+        "value": "item.uw.flora_zimbabwe_aloe_sapling.name"
+      },
+      "minecraft:block_placer": {
+        "block": "uw:flora_zimbabwe_aloe"
+      }
+    }
+  }
+}

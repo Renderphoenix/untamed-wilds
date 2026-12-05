@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:bucket_trevally_golden",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_spawn_bucket_trevally_golden",
+      "minecraft:display_name": {
+        "value": "item.uw.bucket_trevally_golden.name"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

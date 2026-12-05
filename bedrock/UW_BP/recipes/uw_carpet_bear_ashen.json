@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:carpet_bear_ashen"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "uw:hide_bear_ashen"
+      }
+    },
+    "unlock": [
+      {
+        "item": "uw:hide_bear_ashen"
+      }
+    ],
+    "result": {
+      "item": "uw:carpet_bear_ashen",
+      "count": 6
+    }
+  }
+}

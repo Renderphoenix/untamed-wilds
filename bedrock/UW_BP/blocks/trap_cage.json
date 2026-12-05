@@ -1,0 +1,130 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "uw:trap_cage",
+      "menu_category": {
+        "category": "items"
+      },
+      "states": {
+        "uw:open": [
+          false,
+          true
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.uw.trap_cage",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "uw_trap_cage_top",
+          "render_method": "alpha_test",
+          "ambient_occlusion": true,
+          "face_dimming": true
+        },
+        "t1": {
+          "texture": "uw_trap_cage",
+          "render_method": "alpha_test",
+          "ambient_occlusion": true,
+          "face_dimming": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 4.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          15,
+          14
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          15,
+          14
+        ]
+      },
+      "minecraft:tick": {
+        "interval_range": [
+          10,
+          10
+        ],
+        "looping": true
+      },
+      "uw:cage": {}
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('uw:open') == false",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              -7
+            ],
+            "size": [
+              14,
+              15,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.uw.trap_cage_open",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_trap_cage",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t1": {
+              "texture": "uw_trap_cage_top",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t2": {
+              "texture": "uw_trap_cage_inside",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              -7
+            ],
+            "size": [
+              14,
+              2,
+              14
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

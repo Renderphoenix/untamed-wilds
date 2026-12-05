@@ -1,0 +1,88 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.catfish.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -1.963495) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            "((!q.is_in_water) ? 1.570796 : 0) * 57.29578"
+          ]
+        },
+        "head_main": {
+          "rotation": [
+            0,
+            "(((math.cos((v.limb_swing * 0.5) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ],
+          "scale": [
+            1.1,
+            1,
+            1
+          ]
+        },
+        "head_main_1": {
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "whisker_right": {
+          "rotation": [
+            0,
+            "((-0.273144 + v.whisker_offset_a) - -0.273144) * 57.29578",
+            "((-0.455356 + v.whisker_offset_b) - -0.455356) * 57.29578"
+          ],
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "whisker_left": {
+          "rotation": [
+            0,
+            "((0.273144 - v.whisker_offset_a) - 0.273144) * 57.29578",
+            "((0.455356 - v.whisker_offset_b) - 0.455356) * 57.29578"
+          ],
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "fin_pectoral_right": {
+          "rotation": [
+            0,
+            "(-((((math.cos(((((q.life_time * 20)) / 6) * 0.5) * 57.29578)) * 0.8) * 0.6) + 0.12)) * 57.29578",
+            0
+          ]
+        },
+        "body_tail": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -3.926991) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ]
+        },
+        "fin_caudal": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -5.890486) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ]
+        },
+        "fin_pectoral_left": {
+          "rotation": [
+            0,
+            "((((math.cos(((((q.life_time * 20)) / 6) * 0.5) * 57.29578)) * 0.8) * 0.6) + 0.12) * 57.29578",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

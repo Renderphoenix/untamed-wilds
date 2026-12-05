@@ -1,0 +1,52 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.whale_shark.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            "(q.is_in_water ? (((math.clamp(q.body_x_rotation, -20, 20)) * 0.017453) - 0.045553) : 0) * 57.29578",
+            0,
+            "((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 7)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 7)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 7)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -20, 20)) * 0.017453) * 57.29578"
+          ]
+        },
+        "body_tail_1": {
+          "rotation": [
+            0,
+            "((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -40, 40)) * 0.017453) * 57.29578",
+            0
+          ]
+        },
+        "body_tail_2": {
+          "rotation": [
+            0,
+            "((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -40, 40)) * 0.017453) * 57.29578",
+            0
+          ]
+        },
+        "head_snout_1": {
+          "scale": [
+            "(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08)) + 0.01",
+            "1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.08)",
+            1
+          ]
+        },
+        "head_snout_2": {
+          "scale": [
+            "(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08)) / (math.max((1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08)) + 0.01, 0.0001))",
+            "(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.08)) / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.08), 0.0001))",
+            1
+          ]
+        },
+        "head_jaw": {
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.08), 0.0001))",
+            1
+          ]
+        }
+      }
+    }
+  }
+}

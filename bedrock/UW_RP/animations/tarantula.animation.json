@@ -1,0 +1,181 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.tarantula.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            "((v.climb_progress * -1.570796) / 20) * 57.29578",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "-((((math.sin(((((q.life_time * 20)) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legL1": {
+          "rotation": [
+            "((!(v.aggro_progress == 0)) ? ((v.aggro_progress * 0.588874) / 40) : 0) * 57.29578",
+            "(((!(v.aggro_progress == 0)) ? ((v.aggro_progress * -0.785398) / 40) : 0) + ((((math.cos(((((q.life_time * 20)) * 1.2) + 3) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed))))) * 57.29578",
+            "(((!(v.aggro_progress == 0)) ? ((v.aggro_progress * -1.006182) / 40) : 0) + (-((((math.cos(((((q.life_time * 20)) * 1.2) + 4.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legL12": {
+          "rotation": [
+            0,
+            0,
+            "(-(((math.cos(((((q.life_time * 20)) * 1.2) + 4.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) * 57.29578"
+          ]
+        },
+        "legR2": {
+          "rotation": [
+            0,
+            "(((((math.cos(((((q.life_time * 20)) * 1.2) + 2) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed)))) + ((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 2) * 57.29578)) * 1.68) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.1 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578",
+            "((-((((math.cos(((((q.life_time * 20)) * 1.2) + 3.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed))))) + (-((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 3.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.2 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed))))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legR22": {
+          "rotation": [
+            0,
+            0,
+            "((-(((math.cos(((((q.life_time * 20)) * 1.2) + 3.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) + (-(((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 3.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ]
+        },
+        "legL3": {
+          "rotation": [
+            0,
+            "(((((math.cos((((q.life_time * 20)) * 1.2) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed)))) + ((((math.cos(((((q.life_time * 20)) / 3) * 1.2) * 57.29578)) * 1.68) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.1 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578",
+            "((-((((math.cos(((((q.life_time * 20)) * 1.2) + 1.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed))))) + (-((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 1.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.2 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed))))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legL32": {
+          "rotation": [
+            0,
+            0,
+            "((-(((math.cos(((((q.life_time * 20)) * 1.2) + 1.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) + (-(((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 1.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ]
+        },
+        "legR1": {
+          "rotation": [
+            "((!(v.aggro_progress == 0)) ? ((v.aggro_progress * -0.682947) / 40) : 0) * 57.29578",
+            "(((!(v.aggro_progress == 0)) ? ((v.aggro_progress * 0.785398) / 40) : 0) + ((((math.cos((((q.life_time * 20)) * 1.2) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed))))) * 57.29578",
+            "(((!(v.aggro_progress == 0)) ? ((v.aggro_progress * 1.006182) / 40) : 0) + (-((((math.cos(((((q.life_time * 20)) * 1.2) + 1.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legR12": {
+          "rotation": [
+            0,
+            0,
+            "(-(((math.cos(((((q.life_time * 20)) * 1.2) + 1.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) * 57.29578"
+          ]
+        },
+        "legL2": {
+          "rotation": [
+            0,
+            "(((((math.cos(((((q.life_time * 20)) * 1.2) + 4) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed)))) + ((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 4) * 57.29578)) * 1.68) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.1 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578",
+            "((-((((math.cos(((((q.life_time * 20)) * 1.2) + 5.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed))))) + (-((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 5.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.2 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed))))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legL22": {
+          "rotation": [
+            0,
+            0,
+            "((-(((math.cos(((((q.life_time * 20)) * 1.2) + 5.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) + (-(((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 5.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ]
+        },
+        "legL4": {
+          "rotation": [
+            0,
+            "(((((math.cos(((((q.life_time * 20)) * 1.2) + 1) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed)))) + ((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 1) * 57.29578)) * 1.68) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.1 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578",
+            "((-((((math.cos(((((q.life_time * 20)) * 1.2) + 2.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed))))) + (-((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 2.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.2 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed))))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legL42": {
+          "rotation": [
+            0,
+            0,
+            "((-(((math.cos(((((q.life_time * 20)) * 1.2) + 2.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) + (-(((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 2.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ]
+        },
+        "legR3": {
+          "rotation": [
+            0,
+            "(((((math.cos(((((q.life_time * 20)) * 1.2) + 3) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed)))) + ((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 3) * 57.29578)) * 1.68) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.1 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578",
+            "((-((((math.cos(((((q.life_time * 20)) * 1.2) + 4.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed))))) + (-((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 4.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.2 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed))))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legR32": {
+          "rotation": [
+            0,
+            0,
+            "((-(((math.cos(((((q.life_time * 20)) * 1.2) + 4.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) + (-(((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 4.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ]
+        },
+        "legR4": {
+          "rotation": [
+            0,
+            "(((((math.cos(((((q.life_time * 20)) * 1.2) + 5) * 57.29578)) * 1.68) * (math.min(0.4, q.modified_move_speed))) + (0.1 * (math.min(0.4, q.modified_move_speed)))) + ((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 5) * 57.29578)) * 1.68) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.1 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578",
+            "((-((((math.cos(((((q.life_time * 20)) * 1.2) + 6.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed))) + (0.2 * (math.min(0.4, q.modified_move_speed))))) + (-((((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 6.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))) + (0.2 * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed))))))) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((math.sin((((-((q.life_time * 20))) / 20) * 0.6) * 57.29578)) * 2) * 0.03) - 0.06)",
+            0
+          ]
+        },
+        "legR42": {
+          "rotation": [
+            0,
+            0,
+            "((-(((math.cos(((((q.life_time * 20)) * 1.2) + 6.5) * 57.29578)) * 1.12) * (math.min(0.4, q.modified_move_speed)))) + (-(((math.cos((((((q.life_time * 20)) / 3) * 1.2) + 6.5) * 57.29578)) * 1.12) * ((v.climbing && ((math.abs(v.dy) > 0.05) && (!(v.dy == 0)))) ? 0.3 : (math.min(0.4, q.modified_move_speed)))))) * 57.29578"
+          ]
+        },
+        "abdomen": {
+          "scale": [
+            "1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06)",
+            "1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06)",
+            "1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06)"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "uw:carpet_bear_brown",
+          "weight": 1
+        }
+      ],
+      "conditions": []
+    }
+  ]
+}

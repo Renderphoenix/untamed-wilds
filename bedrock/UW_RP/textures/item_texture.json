@@ -1,0 +1,471 @@
+{
+  "resource_pack_name": "untamed_wilds",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "uw_item_tools_logo": {
+      "textures": "textures/items/uw/tools/logo"
+    },
+    "uw_item_tools_ownership_deed": {
+      "textures": "textures/items/uw/tools/ownership_deed"
+    },
+    "uw_item_material_pearl": {
+      "textures": "textures/items/uw/material/pearl"
+    },
+    "uw_item_material_giant_pearl": {
+      "textures": "textures/items/uw/material/giant_pearl"
+    },
+    "uw_item_material_snake_skin": {
+      "textures": "textures/items/uw/material/snake_skin"
+    },
+    "uw_item_hide_bear_ashen": {
+      "textures": "textures/items/uw/hide/bear_ashen"
+    },
+    "uw_item_hide_bear_black": {
+      "textures": "textures/items/uw/hide/bear_black"
+    },
+    "uw_item_hide_bear_brown": {
+      "textures": "textures/items/uw/hide/bear_brown"
+    },
+    "uw_item_hide_bear_white": {
+      "textures": "textures/items/uw/hide/bear_white"
+    },
+    "uw_item_hide_big_cat_jaguar": {
+      "textures": "textures/items/uw/hide/big_cat_jaguar"
+    },
+    "uw_item_hide_big_cat_leopard": {
+      "textures": "textures/items/uw/hide/big_cat_leopard"
+    },
+    "uw_item_hide_big_cat_lion": {
+      "textures": "textures/items/uw/hide/big_cat_lion"
+    },
+    "uw_item_hide_big_cat_panther": {
+      "textures": "textures/items/uw/hide/big_cat_panther"
+    },
+    "uw_item_hide_big_cat_puma": {
+      "textures": "textures/items/uw/hide/big_cat_puma"
+    },
+    "uw_item_hide_big_cat_snow_leopard": {
+      "textures": "textures/items/uw/hide/big_cat_snow_leopard"
+    },
+    "uw_item_hide_big_cat_tiger": {
+      "textures": "textures/items/uw/hide/big_cat_tiger"
+    },
+    "uw_item_tools_encyclopedia": {
+      "textures": "textures/items/uw/tools/encyclopedia"
+    },
+    "uw_item_material_fat": {
+      "textures": "textures/items/uw/material/fat"
+    },
+    "uw_item_material_blubber": {
+      "textures": "textures/items/uw/material/blubber"
+    },
+    "uw_item_material_chum": {
+      "textures": "textures/items/uw/material/chum"
+    },
+    "uw_item_food_meat_bear_raw": {
+      "textures": "textures/items/uw/food/meat_bear_raw"
+    },
+    "uw_item_food_meat_bear_cooked": {
+      "textures": "textures/items/uw/food/meat_bear_cooked"
+    },
+    "uw_item_food_meat_turtle_raw": {
+      "textures": "textures/items/uw/food/meat_turtle_raw"
+    },
+    "uw_item_food_meat_turtle_cooked": {
+      "textures": "textures/items/uw/food/meat_turtle_cooked"
+    },
+    "uw_item_food_meat_pachyderm_raw": {
+      "textures": "textures/items/uw/food/meat_pachyderm_raw"
+    },
+    "uw_item_food_meat_pachyderm_cooked": {
+      "textures": "textures/items/uw/food/meat_pachyderm_cooked"
+    },
+    "uw_item_food_soup_turtle": {
+      "textures": "textures/items/uw/food/soup_turtle"
+    },
+    "uw_item_food_dish_pemmican": {
+      "textures": "textures/items/uw/food/dish_pemmican"
+    },
+    "uw_item_food_vegetable_aardvark_cucumber": {
+      "textures": "textures/items/uw/food/vegetable_aardvark_cucumber"
+    },
+    "uw_item_food_stew_hemlock": {
+      "textures": "textures/items/uw/food/stew_hemlock"
+    },
+    "uw_item_block_titan_arum_corm": {
+      "textures": "textures/items/uw/block/titan_arum_corm"
+    },
+    "uw_item_block_zimbabwe_aloe": {
+      "textures": "textures/items/uw/block/zimbabwe_aloe"
+    },
+    "uw_item_block_water_hyacinth": {
+      "textures": "textures/items/uw/block/water_hyacinth"
+    },
+    "uw_item_block_reed_common": {
+      "textures": "textures/items/uw/block/reed_common"
+    },
+    "uw_item_block_hemlock": {
+      "textures": "textures/items/uw/block/hemlock"
+    },
+    "uw_item_block_junegrass": {
+      "textures": "textures/items/uw/block/junegrass"
+    },
+    "uw_item_block_anemone_rose_bulb": {
+      "textures": "textures/items/uw/block/anemone_rose_bulb"
+    },
+    "uw_item_block_anemone_sand": {
+      "textures": "textures/items/uw/block/anemone_sand"
+    },
+    "uw_item_block_anemone_sebae": {
+      "textures": "textures/items/uw/block/anemone_sebae"
+    },
+    "uw_item_spawn_bottle_butterfly_birdwing": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_birdwing"
+    },
+    "uw_item_spawn_bottle_butterfly_blue_swallowtail": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_blue_swallowtail"
+    },
+    "uw_item_spawn_bottle_butterfly_brimstone": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_brimstone"
+    },
+    "uw_item_spawn_bottle_butterfly_cabbage": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_cabbage"
+    },
+    "uw_item_spawn_bottle_butterfly_comma": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_comma"
+    },
+    "uw_item_spawn_bottle_butterfly_emperor": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_emperor"
+    },
+    "uw_item_spawn_bottle_butterfly_glasswing": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_glasswing"
+    },
+    "uw_item_spawn_bottle_butterfly_kite": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_kite"
+    },
+    "uw_item_spawn_bottle_butterfly_leaf": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_leaf"
+    },
+    "uw_item_spawn_bottle_butterfly_malachite": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_malachite"
+    },
+    "uw_item_spawn_bottle_butterfly_monarch": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_monarch"
+    },
+    "uw_item_spawn_bottle_butterfly_morpho": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_morpho"
+    },
+    "uw_item_spawn_bottle_butterfly_mourning_cloak": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_mourning_cloak"
+    },
+    "uw_item_spawn_bottle_butterfly_narcissus": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_narcissus"
+    },
+    "uw_item_spawn_bottle_butterfly_orange_tip": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_orange_tip"
+    },
+    "uw_item_spawn_bottle_butterfly_peacock": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_peacock"
+    },
+    "uw_item_spawn_bottle_butterfly_red_admiral": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_red_admiral"
+    },
+    "uw_item_spawn_bottle_butterfly_speckled_wood": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_speckled_wood"
+    },
+    "uw_item_spawn_bottle_butterfly_tiger_swallowtail": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_tiger_swallowtail"
+    },
+    "uw_item_spawn_bottle_butterfly_triangle": {
+      "textures": "textures/items/uw/spawn/bottle_butterfly_triangle"
+    },
+    "uw_item_spawn_bottle_tarantula_black": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_black"
+    },
+    "uw_item_spawn_bottle_tarantula_black_and_white": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_black_and_white"
+    },
+    "uw_item_spawn_bottle_tarantula_cobalt": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_cobalt"
+    },
+    "uw_item_spawn_bottle_tarantula_king": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_king"
+    },
+    "uw_item_spawn_bottle_tarantula_red_knee": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_red_knee"
+    },
+    "uw_item_spawn_bottle_tarantula_regalis": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_regalis"
+    },
+    "uw_item_spawn_bottle_tarantula_rose": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_rose"
+    },
+    "uw_item_spawn_bottle_tarantula_tiger": {
+      "textures": "textures/items/uw/spawn/bottle_tarantula_tiger"
+    },
+    "uw_item_spawn_bucket_arowana_black": {
+      "textures": "textures/items/uw/spawn/bucket_arowana_black"
+    },
+    "uw_item_spawn_bucket_arowana_green": {
+      "textures": "textures/items/uw/spawn/bucket_arowana_green"
+    },
+    "uw_item_spawn_bucket_arowana_jardini": {
+      "textures": "textures/items/uw/spawn/bucket_arowana_jardini"
+    },
+    "uw_item_spawn_bucket_arowana_silver": {
+      "textures": "textures/items/uw/spawn/bucket_arowana_silver"
+    },
+    "uw_item_spawn_bucket_catfish_blue": {
+      "textures": "textures/items/uw/spawn/bucket_catfish_blue"
+    },
+    "uw_item_spawn_bucket_catfish_channel": {
+      "textures": "textures/items/uw/spawn/bucket_catfish_channel"
+    },
+    "uw_item_spawn_bucket_catfish_redtail": {
+      "textures": "textures/items/uw/spawn/bucket_catfish_redtail"
+    },
+    "uw_item_spawn_bucket_football_fish_atlantic": {
+      "textures": "textures/items/uw/spawn/bucket_football_fish_atlantic"
+    },
+    "uw_item_spawn_bucket_giant_salamander_chinese": {
+      "textures": "textures/items/uw/spawn/bucket_giant_salamander_chinese"
+    },
+    "uw_item_spawn_bucket_giant_salamander_hellbender": {
+      "textures": "textures/items/uw/spawn/bucket_giant_salamander_hellbender"
+    },
+    "uw_item_spawn_bucket_giant_salamander_japanese": {
+      "textures": "textures/items/uw/spawn/bucket_giant_salamander_japanese"
+    },
+    "uw_item_spawn_bucket_king_crab_centolla": {
+      "textures": "textures/items/uw/spawn/bucket_king_crab_centolla"
+    },
+    "uw_item_spawn_bucket_king_crab_red": {
+      "textures": "textures/items/uw/spawn/bucket_king_crab_red"
+    },
+    "uw_item_spawn_bucket_king_crab_spiny": {
+      "textures": "textures/items/uw/spawn/bucket_king_crab_spiny"
+    },
+    "uw_item_spawn_bucket_newt_coastal": {
+      "textures": "textures/items/uw/spawn/bucket_newt_coastal"
+    },
+    "uw_item_spawn_bucket_newt_crested": {
+      "textures": "textures/items/uw/spawn/bucket_newt_crested"
+    },
+    "uw_item_spawn_bucket_newt_eastern": {
+      "textures": "textures/items/uw/spawn/bucket_newt_eastern"
+    },
+    "uw_item_spawn_bucket_newt_fire_salamander": {
+      "textures": "textures/items/uw/spawn/bucket_newt_fire_salamander"
+    },
+    "uw_item_spawn_bucket_newt_ribbed": {
+      "textures": "textures/items/uw/spawn/bucket_newt_ribbed"
+    },
+    "uw_item_spawn_bucket_newt_tiger": {
+      "textures": "textures/items/uw/spawn/bucket_newt_tiger"
+    },
+    "uw_item_spawn_bucket_spadefish_atlantic": {
+      "textures": "textures/items/uw/spawn/bucket_spadefish_atlantic"
+    },
+    "uw_item_spawn_bucket_spadefish_dusky": {
+      "textures": "textures/items/uw/spawn/bucket_spadefish_dusky"
+    },
+    "uw_item_spawn_bucket_spadefish_orbicular": {
+      "textures": "textures/items/uw/spawn/bucket_spadefish_orbicular"
+    },
+    "uw_item_spawn_bucket_spadefish_teira": {
+      "textures": "textures/items/uw/spawn/bucket_spadefish_teira"
+    },
+    "uw_item_spawn_bucket_trevally_bigeye": {
+      "textures": "textures/items/uw/spawn/bucket_trevally_bigeye"
+    },
+    "uw_item_spawn_bucket_trevally_bluespotted": {
+      "textures": "textures/items/uw/spawn/bucket_trevally_bluespotted"
+    },
+    "uw_item_spawn_bucket_trevally_giant": {
+      "textures": "textures/items/uw/spawn/bucket_trevally_giant"
+    },
+    "uw_item_spawn_bucket_trevally_golden": {
+      "textures": "textures/items/uw/spawn/bucket_trevally_golden"
+    },
+    "uw_item_spawn_bucket_trevally_jack": {
+      "textures": "textures/items/uw/spawn/bucket_trevally_jack"
+    },
+    "uw_item_spawn_bucket_triggerfish_clown": {
+      "textures": "textures/items/uw/spawn/bucket_triggerfish_clown"
+    },
+    "uw_item_spawn_bucket_triggerfish_grey": {
+      "textures": "textures/items/uw/spawn/bucket_triggerfish_grey"
+    },
+    "uw_item_spawn_bucket_triggerfish_orangelined": {
+      "textures": "textures/items/uw/spawn/bucket_triggerfish_orangelined"
+    },
+    "uw_item_spawn_bucket_triggerfish_picasso": {
+      "textures": "textures/items/uw/spawn/bucket_triggerfish_picasso"
+    },
+    "uw_item_spawn_bucket_triggerfish_redtooth": {
+      "textures": "textures/items/uw/spawn/bucket_triggerfish_redtooth"
+    },
+    "uw_item_spawn_bucket_triggerfish_reef": {
+      "textures": "textures/items/uw/spawn/bucket_triggerfish_reef"
+    },
+    "uw_item_spawn_bucket_triggerfish_titan": {
+      "textures": "textures/items/uw/spawn/bucket_triggerfish_titan"
+    },
+    "uw_item_spawn_giant_clam_derasa": {
+      "textures": "textures/items/uw/spawn/giant_clam_derasa"
+    },
+    "uw_item_spawn_giant_clam_gigas": {
+      "textures": "textures/items/uw/spawn/giant_clam_gigas"
+    },
+    "uw_item_spawn_giant_clam_maxima": {
+      "textures": "textures/items/uw/spawn/giant_clam_maxima"
+    },
+    "uw_item_spawn_giant_clam_squamosa": {
+      "textures": "textures/items/uw/spawn/giant_clam_squamosa"
+    },
+    "uw_item_spawn_snake_adder": {
+      "textures": "textures/items/uw/spawn/snake_adder"
+    },
+    "uw_item_spawn_snake_ball_python": {
+      "textures": "textures/items/uw/spawn/snake_ball_python"
+    },
+    "uw_item_spawn_snake_black_mamba": {
+      "textures": "textures/items/uw/spawn/snake_black_mamba"
+    },
+    "uw_item_spawn_snake_carpet_python": {
+      "textures": "textures/items/uw/spawn/snake_carpet_python"
+    },
+    "uw_item_spawn_snake_cave_racer": {
+      "textures": "textures/items/uw/spawn/snake_cave_racer"
+    },
+    "uw_item_spawn_snake_coral": {
+      "textures": "textures/items/uw/spawn/snake_coral"
+    },
+    "uw_item_spawn_snake_coral_blue": {
+      "textures": "textures/items/uw/spawn/snake_coral_blue"
+    },
+    "uw_item_spawn_snake_corn": {
+      "textures": "textures/items/uw/spawn/snake_corn"
+    },
+    "uw_item_spawn_snake_emerald": {
+      "textures": "textures/items/uw/spawn/snake_emerald"
+    },
+    "uw_item_spawn_snake_grass_snake": {
+      "textures": "textures/items/uw/spawn/snake_grass_snake"
+    },
+    "uw_item_spawn_snake_gray_kingsnake": {
+      "textures": "textures/items/uw/spawn/snake_gray_kingsnake"
+    },
+    "uw_item_spawn_snake_green_mamba": {
+      "textures": "textures/items/uw/spawn/snake_green_mamba"
+    },
+    "uw_item_spawn_snake_rattlesnake": {
+      "textures": "textures/items/uw/spawn/snake_rattlesnake"
+    },
+    "uw_item_spawn_snake_rice_paddy": {
+      "textures": "textures/items/uw/spawn/snake_rice_paddy"
+    },
+    "uw_item_spawn_snake_swamp_moccasin": {
+      "textures": "textures/items/uw/spawn/snake_swamp_moccasin"
+    },
+    "uw_item_spawn_snake_taipan": {
+      "textures": "textures/items/uw/spawn/snake_taipan"
+    },
+    "uw_item_spawn_snake_western_rattlesnake": {
+      "textures": "textures/items/uw/spawn/snake_western_rattlesnake"
+    },
+    "uw_item_spawn_softshell_turtle_black": {
+      "textures": "textures/items/uw/spawn/softshell_turtle_black"
+    },
+    "uw_item_spawn_softshell_turtle_chinese": {
+      "textures": "textures/items/uw/spawn/softshell_turtle_chinese"
+    },
+    "uw_item_spawn_softshell_turtle_flapshell": {
+      "textures": "textures/items/uw/spawn/softshell_turtle_flapshell"
+    },
+    "uw_item_spawn_softshell_turtle_nile": {
+      "textures": "textures/items/uw/spawn/softshell_turtle_nile"
+    },
+    "uw_item_spawn_softshell_turtle_peacock": {
+      "textures": "textures/items/uw/spawn/softshell_turtle_peacock"
+    },
+    "uw_item_spawn_softshell_turtle_pig_nose": {
+      "textures": "textures/items/uw/spawn/softshell_turtle_pig_nose"
+    },
+    "uw_item_spawn_softshell_turtle_spiny": {
+      "textures": "textures/items/uw/spawn/softshell_turtle_spiny"
+    },
+    "uw_item_spawn_tortoise_asian_box": {
+      "textures": "textures/items/uw/spawn/tortoise_asian_box"
+    },
+    "uw_item_spawn_tortoise_gopher": {
+      "textures": "textures/items/uw/spawn/tortoise_gopher"
+    },
+    "uw_item_spawn_tortoise_leopard": {
+      "textures": "textures/items/uw/spawn/tortoise_leopard"
+    },
+    "uw_item_spawn_tortoise_marginated": {
+      "textures": "textures/items/uw/spawn/tortoise_marginated"
+    },
+    "uw_item_spawn_tortoise_star": {
+      "textures": "textures/items/uw/spawn/tortoise_star"
+    },
+    "uw_item_spawn_tortoise_sulcata": {
+      "textures": "textures/items/uw/spawn/tortoise_sulcata"
+    },
+    "uw_item_egg_arowana": {
+      "textures": "textures/items/uw/egg/arowana"
+    },
+    "uw_item_egg_butterfly": {
+      "textures": "textures/items/uw/egg/butterfly"
+    },
+    "uw_item_egg_catfish": {
+      "textures": "textures/items/uw/egg/catfish"
+    },
+    "uw_item_egg_football_fish": {
+      "textures": "textures/items/uw/egg/football_fish"
+    },
+    "uw_item_egg_giant_clam": {
+      "textures": "textures/items/uw/egg/giant_clam"
+    },
+    "uw_item_egg_giant_salamander": {
+      "textures": "textures/items/uw/egg/giant_salamander"
+    },
+    "uw_item_egg_king_crab": {
+      "textures": "textures/items/uw/egg/king_crab"
+    },
+    "uw_item_egg_snake_large": {
+      "textures": "textures/items/uw/egg/snake_large"
+    },
+    "uw_item_egg_monitor": {
+      "textures": "textures/items/uw/egg/monitor"
+    },
+    "uw_item_egg_newt": {
+      "textures": "textures/items/uw/egg/newt"
+    },
+    "uw_item_egg_snake": {
+      "textures": "textures/items/uw/egg/snake"
+    },
+    "uw_item_egg_softshell_turtle": {
+      "textures": "textures/items/uw/egg/softshell_turtle"
+    },
+    "uw_item_egg_spadefish": {
+      "textures": "textures/items/uw/egg/spadefish"
+    },
+    "uw_item_egg_sunfish": {
+      "textures": "textures/items/uw/egg/sunfish"
+    },
+    "uw_item_egg_tarantula": {
+      "textures": "textures/items/uw/egg/tarantula"
+    },
+    "uw_item_egg_tortoise": {
+      "textures": "textures/items/uw/egg/tortoise"
+    },
+    "uw_item_egg_trevally": {
+      "textures": "textures/items/uw/egg/trevally"
+    },
+    "uw_item_egg_triggerfish": {
+      "textures": "textures/items/uw/egg/triggerfish"
+    }
+  }
+}

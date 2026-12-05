@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:carpet_bigcat_tiger"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "uw:hide_bigcat_tiger"
+      }
+    },
+    "unlock": [
+      {
+        "item": "uw:hide_bigcat_tiger"
+      }
+    ],
+    "result": {
+      "item": "uw:carpet_bigcat_tiger",
+      "count": 6
+    }
+  }
+}

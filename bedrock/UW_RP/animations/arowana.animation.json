@@ -1,0 +1,95 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.arowana.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            "(q.is_in_water ? ((q.target_y_rotation * 2) * 0.017453) : 0) * 57.29578",
+            "((q.is_in_water ? ((q.target_x_rotation * 2) * 0.017453) : 0) + (((math.cos(((v.limb_swing * 0.5) + -1.570796) * 57.29578)) * q.modified_move_speed) * 1.1)) * 57.29578",
+            "(q.is_in_water ? 0 : ((!q.is_in_water) ? 1.570796 : 0)) * 57.29578"
+          ]
+        },
+        "body_head": {
+          "rotation": [
+            0,
+            "(((math.cos((v.limb_swing * 0.5) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ],
+          "scale": [
+            1.1,
+            1,
+            1
+          ]
+        },
+        "head_mouth": {
+          "rotation": [
+            "((((math.cos((((((q.life_time * 20)) / 6) * 0.5) + 0.2) * 57.29578)) * 0.2) * 0.6) + 0.12) * 57.29578",
+            0,
+            0
+          ]
+        },
+        "head_mouth_whisker_1": {
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "head_mouth_whisker_2": {
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "shape15": {
+          "rotation": [
+            0,
+            "((((math.cos(((((q.life_time * 20)) / 6) * 0.5) * 57.29578)) * 0.5) * 0.6) + 0.12) * 57.29578",
+            0
+          ],
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "shape16": {
+          "rotation": [
+            0,
+            "(-((((math.cos(((((q.life_time * 20)) / 6) * 0.5) * 57.29578)) * 0.5) * 0.6) + 0.12)) * 57.29578",
+            0
+          ],
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "body_tail_1": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -3.141593) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ]
+        },
+        "body_tail_3": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -4.712389) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ]
+        },
+        "body_tail_fin": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -6.283185) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

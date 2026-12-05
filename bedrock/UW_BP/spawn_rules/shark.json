@@ -1,0 +1,58 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:spawn_rules": {
+    "description": {
+      "identifier": "uw:shark",
+      "population_control": "water_animal"
+    },
+    "conditions": [
+      {
+        "minecraft:weight": {
+          "default": 4
+        },
+        "minecraft:herd": {
+          "min_size": 1,
+          "max_size": 1
+        },
+        "minecraft:biome_filter": {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "value": "deep"
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "ocean"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "cold"
+                },
+                {
+                  "test": "has_biome_tag",
+                  "value": "legacy"
+                }
+              ]
+            }
+          ]
+        },
+        "minecraft:spawns_underwater": {},
+        "minecraft:distance_filter": {
+          "min": 24,
+          "max": 64
+        },
+        "minecraft:height_filter": {
+          "min": 30,
+          "max": 64
+        },
+        "minecraft:density_limit": {
+          "underwater": 3
+        }
+      }
+    ]
+  }
+}

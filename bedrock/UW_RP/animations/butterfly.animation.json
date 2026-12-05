@@ -1,0 +1,36 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.butterfly.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            "((v.resting ? -1.570796 : 0) + ((!v.resting) ? ((((math.cos(((((q.life_time * 20)) / 2) * 0.6) * 57.29578)) * 0.2) * 2) + -0.4) : 0)) * 57.29578",
+            "((!v.resting) ? (q.target_y_rotation * 0.017453) : ((!v.resting) ? ((((math.cos((((((q.life_time * 20)) / 2) * 0.6) + 0.5) * 57.29578)) * 0.2) * 2) + -0.4) : 0)) * 57.29578",
+            0
+          ],
+          "position": [
+            0,
+            "-((!v.resting) ? (-(math.abs((math.sin(((((q.life_time * 20)) / 2) * 0.6) * 57.29578)) * 2))) : 0)",
+            0
+          ]
+        },
+        "wing_left_top": {
+          "rotation": [
+            0,
+            0,
+            "((v.resting ? ((((math.cos((((((q.life_time * 20)) / 6) * 0.6) + 0.5) * 57.29578)) * 0.3) * 2) + 0.8) : 0) + ((!v.resting) ? ((((math.cos((((((q.life_time * 20)) * 1.5) * 0.6) + 0.5) * 57.29578)) * 0.6) * 2) + 0.4) : 0)) * 57.29578"
+          ]
+        },
+        "wing_right_top": {
+          "rotation": [
+            0,
+            0,
+            "((v.resting ? (-((((math.cos((((((q.life_time * 20)) / 6) * 0.6) + 0.5) * 57.29578)) * 0.3) * 2) + 0.8)) : 0) + ((!v.resting) ? (-((((math.cos((((((q.life_time * 20)) * 1.5) * 0.6) + 0.5) * 57.29578)) * 0.6) * 2) + 0.4)) : 0)) * 57.29578"
+          ]
+        }
+      }
+    }
+  }
+}

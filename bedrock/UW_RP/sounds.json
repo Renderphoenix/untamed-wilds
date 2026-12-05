@@ -1,0 +1,272 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "uw:tarantula": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.spider.say",
+          "death": "mob.spider.death",
+          "ambient": "uw.tarantula.ambient"
+        }
+      },
+      "uw:king_crab": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.spider.say",
+          "death": "mob.spider.death",
+          "ambient": "uw.tarantula.ambient"
+        }
+      },
+      "uw:snake": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.snake.warning",
+          "death": "uw.snake.warning",
+          "ambient": "uw.snake.warning"
+        }
+      },
+      "uw:softshell_turtle": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.turtle.hurt",
+          "death": "mob.turtle.death",
+          "ambient": "mob.turtle.ambient"
+        }
+      },
+      "uw:tortoise": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.turtle.hurt",
+          "death": "mob.turtle.death",
+          "ambient": "mob.turtle.ambient"
+        }
+      },
+      "uw:large_snake": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.snake.warning",
+          "death": "uw.snake.warning",
+          "ambient": "uw.snake.warning"
+        }
+      },
+      "uw:monitor": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.turtle.hurt",
+          "death": "mob.turtle.death",
+          "ambient": "mob.turtle.ambient"
+        }
+      },
+      "uw:bear": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.bear.hurt",
+          "death": "uw.bear.death"
+        }
+      },
+      "uw:big_cat": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.big_cat.hurt",
+          "death": "uw.big_cat.death"
+        }
+      },
+      "uw:hippo": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.cow.hurt",
+          "death": "mob.cow.hurt"
+        }
+      },
+      "uw:aardvark": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.aardvark.hurt",
+          "death": "uw.aardvark.death",
+          "ambient": "uw.aardvark.ambient"
+        }
+      },
+      "uw:rhino": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.cow.hurt",
+          "death": "mob.cow.hurt",
+          "ambient": "mob.cow.say"
+        }
+      },
+      "uw:hyena": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.hyena.hurt",
+          "death": "uw.hyena.death"
+        }
+      },
+      "uw:boar": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.boar.hurt",
+          "death": "uw.boar.death"
+        }
+      },
+      "uw:bison": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.cow.hurt",
+          "death": "mob.cow.hurt",
+          "ambient": "uw.bison.ambient"
+        }
+      },
+      "uw:camel": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.camel.hurt",
+          "death": "uw.camel.death"
+        }
+      },
+      "uw:manatee": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.cow.hurt",
+          "death": "mob.cow.hurt",
+          "ambient": "uw.cow.ambient"
+        }
+      },
+      "uw:opossum": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.opossum.hurt",
+          "death": "uw.opossum.death",
+          "ambient": "uw.opossum.ambient"
+        }
+      },
+      "uw:wildebeest": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.wildebeest.hurt",
+          "death": "uw.wildebeest.death"
+        }
+      },
+      "uw:terror_bird": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.terror_bird.hurt",
+          "death": "uw.terror_bird.death"
+        }
+      },
+      "uw:giant_salamander": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.turtle.hurt",
+          "death": "mob.turtle.death",
+          "ambient": "mob.turtle.ambient"
+        }
+      },
+      "uw:newt": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "mob.turtle.hurt",
+          "death": "mob.turtle.death"
+        }
+      },
+      "uw:spitter": {
+        "volume": 1,
+        "pitch": [
+          0.9,
+          1.1
+        ],
+        "events": {
+          "hurt": "uw.spitter.hurt",
+          "death": "uw.spitter.death"
+        }
+      }
+    }
+  }
+}

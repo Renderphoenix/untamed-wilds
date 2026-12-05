@@ -1,0 +1,86 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "uw:butterfly",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "t0": "textures/entity/uw/butterfly/birdwing",
+        "t1": "textures/entity/uw/butterfly/blue_swallowtail",
+        "t2": "textures/entity/uw/butterfly/brimstone_male",
+        "t3": "textures/entity/uw/butterfly/brimstone_female",
+        "t4": "textures/entity/uw/butterfly/cabbage",
+        "t5": "textures/entity/uw/butterfly/comma_1",
+        "t6": "textures/entity/uw/butterfly/comma_2",
+        "t7": "textures/entity/uw/butterfly/emperor_male",
+        "t8": "textures/entity/uw/butterfly/emperor_female",
+        "t9": "textures/entity/uw/butterfly/glasswing",
+        "t10": "textures/entity/uw/butterfly/kite",
+        "t11": "textures/entity/uw/butterfly/leaf",
+        "t12": "textures/entity/uw/butterfly/malachite",
+        "t13": "textures/entity/uw/butterfly/monarch",
+        "t14": "textures/entity/uw/butterfly/morpho",
+        "t15": "textures/entity/uw/butterfly/mourning_cloak",
+        "t16": "textures/entity/uw/butterfly/narcissus_1",
+        "t17": "textures/entity/uw/butterfly/narcissus_2",
+        "t18": "textures/entity/uw/butterfly/orange_tip_male",
+        "t19": "textures/entity/uw/butterfly/orange_tip_female",
+        "t20": "textures/entity/uw/butterfly/peacock",
+        "t21": "textures/entity/uw/butterfly/red_admiral",
+        "t22": "textures/entity/uw/butterfly/speckled_wood",
+        "t23": "textures/entity/uw/butterfly/tiger_swallowtail",
+        "t24": "textures/entity/uw/butterfly/triangle"
+      },
+      "geometry": {
+        "default": "geometry.uw.butterfly"
+      },
+      "animations": {
+        "setup_default": "animation.uw.butterfly.setup"
+      },
+      "scripts": {
+        "initialize": [
+          "v.limb_swing = 0;",
+          "v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = 0;",
+          "v.yaw_delta = 0;",
+          "v.anim = 0;",
+          "v.last_anim = 0;",
+          "v.anim_start = 0;",
+          "v.anim_tick = 0;"
+        ],
+        "pre_animation": [
+          "v.sleeping = q.has_property('uw:sleeping') ? q.property('uw:sleeping') : 0;",
+          "v.sitting = q.has_property('uw:sitting') ? q.property('uw:sitting') : 0;",
+          "v.angry = q.has_property('uw:angry') ? q.property('uw:angry') : 0;",
+          "v.anim = q.has_property('uw:anim') ? q.property('uw:anim') : 0;",
+          "v.skin = q.has_property('uw:skin') ? q.property('uw:skin') : 0;",
+          "v.gender = q.has_property('uw:gender') ? q.property('uw:gender') : 0;",
+          "v.resting = q.is_on_ground;",
+          "v.limb_swing = v.limb_swing + q.modified_move_speed * math.min(q.delta_time * 20, 5);",
+          "v.speed = q.ground_speed / 20;",
+          "v.tick_scale = math.max(q.delta_time * 20, 0.0001);",
+          "v.yaw_delta = math.mod(q.body_y_rotation - v.last_yaw + 540, 360) - 180; v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = math.lerp(v.yaw_rate, v.yaw_delta / v.tick_scale, math.min(0.2 * v.tick_scale, 1));",
+          "v.eyes_open = math.mod(q.life_time * 20, 60) <= 53 && q.is_alive;",
+          "v.tex = (q.variant == 0 ? 0 : (q.variant == 1 ? 1 : (q.variant == 2 ? (v.gender == 1 ? 3 : 2) : (q.variant == 3 ? 4 : (q.variant == 4 ? (v.skin == 0 ? 5 : 6) : (q.variant == 5 ? (v.gender == 1 ? 8 : 7) : (q.variant == 6 ? 9 : (q.variant == 7 ? 10 : (q.variant == 8 ? 11 : (q.variant == 9 ? 12 : (q.variant == 10 ? 13 : (q.variant == 11 ? 14 : (q.variant == 12 ? 15 : (q.variant == 13 ? (v.skin == 0 ? 16 : 17) : (q.variant == 14 ? (v.gender == 1 ? 19 : 18) : (q.variant == 15 ? 20 : (q.variant == 16 ? 21 : (q.variant == 17 ? 22 : (q.variant == 18 ? 23 : 24)))))))))))))))))));"
+        ],
+        "scale": "0.8 * (q.has_property('uw:size') ? q.property('uw:size') : 1) * (q.is_baby ? 0.5 : 1)",
+        "animate": [
+          {
+            "setup_default": "1"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.uw.butterfly"
+      ],
+      "spawn_egg": {
+        "base_color": "#b45405",
+        "overlay_color": "#a09b2e"
+      },
+      "enable_attachables": false
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.uw.feeder_full",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                3,
+                -5
+              ],
+              "size": [
+                10,
+                2,
+                10
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    3,
+                    14
+                  ],
+                  "uv_size": [
+                    10,
+                    2
+                  ],
+                  "material_instance": "*"
+                },
+                "east": {
+                  "uv": [
+                    3,
+                    14
+                  ],
+                  "uv_size": [
+                    10,
+                    2
+                  ],
+                  "material_instance": "*"
+                },
+                "south": {
+                  "uv": [
+                    3,
+                    14
+                  ],
+                  "uv_size": [
+                    10,
+                    2
+                  ],
+                  "material_instance": "*"
+                },
+                "west": {
+                  "uv": [
+                    3,
+                    14
+                  ],
+                  "uv_size": [
+                    10,
+                    2
+                  ],
+                  "material_instance": "*"
+                },
+                "up": {
+                  "uv": [
+                    13,
+                    13
+                  ],
+                  "uv_size": [
+                    -10,
+                    -10
+                  ],
+                  "material_instance": "*"
+                },
+                "down": {
+                  "uv": [
+                    13,
+                    13
+                  ],
+                  "uv_size": [
+                    -10,
+                    -10
+                  ],
+                  "material_instance": "t1"
+                }
+              }
+            },
+            {
+              "origin": [
+                0,
+                5,
+                -5.5
+              ],
+              "size": [
+                0,
+                11,
+                11
+              ],
+              "uv": {
+                "east": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    11,
+                    11
+                  ],
+                  "material_instance": "t2"
+                },
+                "west": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    11,
+                    11
+                  ],
+                  "material_instance": "t2"
+                }
+              },
+              "pivot": [
+                0,
+                8,
+                0
+              ],
+              "rotation": [
+                0,
+                -45,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -5.5,
+                5,
+                0
+              ],
+              "size": [
+                11,
+                11,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    11,
+                    11
+                  ],
+                  "material_instance": "t2"
+                },
+                "south": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    11,
+                    11
+                  ],
+                  "material_instance": "t2"
+                }
+              },
+              "pivot": [
+                0,
+                8,
+                0
+              ],
+              "rotation": [
+                0,
+                -45,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

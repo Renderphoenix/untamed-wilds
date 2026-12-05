@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:material_fat",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.miscFood"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_material_fat",
+      "minecraft:display_name": {
+        "value": "item.uw.material_fat.name"
+      },
+      "minecraft:food": {
+        "nutrition": 1,
+        "saturation_modifier": 1,
+        "can_always_eat": false
+      },
+      "minecraft:use_animation": "eat",
+      "minecraft:use_modifiers": {
+        "use_duration": 2,
+        "movement_modifier": 0.35
+      }
+    }
+  }
+}

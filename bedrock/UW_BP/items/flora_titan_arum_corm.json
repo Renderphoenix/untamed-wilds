@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:flora_titan_arum_corm",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_block_titan_arum_corm",
+      "minecraft:display_name": {
+        "value": "item.uw.flora_titan_arum_corm.name"
+      },
+      "minecraft:block_placer": {
+        "block": "uw:flora_titan_arum"
+      }
+    }
+  }
+}

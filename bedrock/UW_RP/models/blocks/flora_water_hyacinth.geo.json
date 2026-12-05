@@ -1,0 +1,313 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.uw.flora_water_hyacinth",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                -13.9,
+                -7.475
+              ],
+              "size": [
+                0,
+                29.9,
+                14.95
+              ],
+              "uv": {
+                "east": {
+                  "uv": [
+                    8,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    16
+                  ],
+                  "material_instance": "*"
+                },
+                "west": {
+                  "uv": [
+                    8,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    16
+                  ],
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                1.05,
+                0
+              ],
+              "rotation": [
+                0,
+                -22.5,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -7.475,
+                -13.9,
+                0
+              ],
+              "size": [
+                14.95,
+                29.9,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    8,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    16
+                  ],
+                  "material_instance": "*"
+                },
+                "south": {
+                  "uv": [
+                    8,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    16
+                  ],
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                1.05,
+                0
+              ],
+              "rotation": [
+                0,
+                -22.5,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -7.475,
+                -0.819,
+                -9.344
+              ],
+              "size": [
+                14.95,
+                0,
+                9.344
+              ],
+              "uv": {
+                "up": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "material_instance": "*"
+                },
+                "down": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "uv_rotation": 180,
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                1.05,
+                0
+              ],
+              "rotation": [
+                -22.5,
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                0,
+                -0.819,
+                -7.475
+              ],
+              "size": [
+                9.344,
+                0,
+                14.95
+              ],
+              "uv": {
+                "up": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "uv_rotation": 270,
+                  "material_instance": "*"
+                },
+                "down": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "uv_rotation": 270,
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                1.05,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -22.5
+              ]
+            },
+            {
+              "origin": [
+                -7.475,
+                -0.819,
+                0
+              ],
+              "size": [
+                14.95,
+                0,
+                9.344
+              ],
+              "uv": {
+                "up": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "uv_rotation": 180,
+                  "material_instance": "*"
+                },
+                "down": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                1.05,
+                0
+              ],
+              "rotation": [
+                22.5,
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -9.344,
+                -0.819,
+                -7.475
+              ],
+              "size": [
+                9.344,
+                0,
+                14.95
+              ],
+              "uv": {
+                "up": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "uv_rotation": 90,
+                  "material_instance": "*"
+                },
+                "down": {
+                  "uv": [
+                    8,
+                    8
+                  ],
+                  "uv_size": [
+                    -8,
+                    -5
+                  ],
+                  "uv_rotation": 90,
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                1.05,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                22.5
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

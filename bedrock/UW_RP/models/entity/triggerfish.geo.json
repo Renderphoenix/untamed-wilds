@@ -1,0 +1,325 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.uw.triggerfish",
+        "texture_width": 32,
+        "texture_height": 32,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "main_body",
+          "pivot": [
+            0,
+            4.1,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.51,
+                0.6,
+                -3.5
+              ],
+              "size": [
+                3,
+                7,
+                7
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "body_tail",
+          "parent": "main_body",
+          "pivot": [
+            0,
+            4.1,
+            2.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                2.6,
+                2.5
+              ],
+              "size": [
+                2,
+                3,
+                3
+              ],
+              "uv": [
+                13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_anal",
+          "parent": "body_tail",
+          "pivot": [
+            0,
+            2.6,
+            2.1
+          ],
+          "rotation": [
+            28.7,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                -3.4,
+                -0.9
+              ],
+              "size": [
+                0,
+                6,
+                6
+              ],
+              "uv": [
+                20,
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_caudal",
+          "parent": "body_tail",
+          "pivot": [
+            0,
+            4.1,
+            4.2
+          ],
+          "rotation": [
+            45,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                -1.9,
+                4.2
+              ],
+              "size": [
+                0,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_dorsal_2",
+          "parent": "body_tail",
+          "pivot": [
+            0,
+            5.6,
+            2.4
+          ],
+          "rotation": [
+            -20.87,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                5.6,
+                -0.6
+              ],
+              "size": [
+                0,
+                6,
+                6
+              ],
+              "uv": [
+                20,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_trigger",
+          "parent": "main_body",
+          "pivot": [
+            0,
+            7.1,
+            -3
+          ],
+          "rotation": [
+            -83.48,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                7.1,
+                -3
+              ],
+              "size": [
+                0,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head_main",
+          "parent": "main_body",
+          "pivot": [
+            0,
+            6.2,
+            -2.1
+          ],
+          "rotation": [
+            45,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                3.2,
+                -6.1
+              ],
+              "size": [
+                3,
+                5,
+                4
+              ],
+              "uv": [
+                0,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_pectoral_right",
+          "parent": "head_main",
+          "pivot": [
+            -1.5,
+            4.7,
+            -3.1
+          ],
+          "rotation": [
+            -36.52,
+            -20.87,
+            10.43
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                2.7,
+                -3.1
+              ],
+              "size": [
+                0,
+                4,
+                3
+              ],
+              "uv": [
+                12,
+                21
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head_jaw",
+          "parent": "head_main",
+          "pivot": [
+            0,
+            3.2,
+            -7.1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                3.2,
+                -7.1
+              ],
+              "size": [
+                3,
+                4,
+                1
+              ],
+              "uv": [
+                14,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_pectoral_left",
+          "parent": "head_main",
+          "pivot": [
+            1.5,
+            4.7,
+            -3.1
+          ],
+          "rotation": [
+            -36.52,
+            20.87,
+            -10.43
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.5,
+                2.7,
+                -3.1
+              ],
+              "size": [
+                0,
+                4,
+                3
+              ],
+              "uv": [
+                12,
+                21
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

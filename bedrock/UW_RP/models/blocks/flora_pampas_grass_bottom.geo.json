@@ -1,0 +1,255 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.uw.flora_pampas_grass_bottom",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.737,
+                0,
+                -14.95
+              ],
+              "size": [
+                0,
+                14.95,
+                29.9
+              ],
+              "uv": {
+                "east": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "west": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                }
+              }
+            },
+            {
+              "origin": [
+                3.738,
+                0,
+                -14.95
+              ],
+              "size": [
+                0,
+                14.95,
+                29.9
+              ],
+              "uv": {
+                "east": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "west": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                }
+              }
+            },
+            {
+              "origin": [
+                -5.606,
+                0,
+                -5.606
+              ],
+              "size": [
+                11.212,
+                14.95,
+                11.212
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    5,
+                    8
+                  ],
+                  "uv_size": [
+                    6,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "east": {
+                  "uv": [
+                    5,
+                    8
+                  ],
+                  "uv_size": [
+                    6,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "south": {
+                  "uv": [
+                    5,
+                    8
+                  ],
+                  "uv_size": [
+                    6,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "west": {
+                  "uv": [
+                    5,
+                    8
+                  ],
+                  "uv_size": [
+                    6,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "up": {
+                  "uv": [
+                    11,
+                    12.5
+                  ],
+                  "uv_size": [
+                    -6,
+                    -6
+                  ],
+                  "material_instance": "*"
+                },
+                "down": {
+                  "uv": [
+                    11,
+                    12.5
+                  ],
+                  "uv_size": [
+                    -6,
+                    -6
+                  ],
+                  "material_instance": "*"
+                }
+              }
+            },
+            {
+              "origin": [
+                -14.95,
+                0,
+                -3.737
+              ],
+              "size": [
+                29.9,
+                14.95,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "south": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                }
+              }
+            },
+            {
+              "origin": [
+                -14.95,
+                0,
+                3.738
+              ],
+              "size": [
+                29.9,
+                14.95,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "south": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    16,
+                    8
+                  ],
+                  "material_instance": "*"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

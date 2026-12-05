@@ -1,0 +1,159 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.uw.flora_hemlock",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -11.212,
+                0,
+                0
+              ],
+              "size": [
+                22.425,
+                14.95,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    2,
+                    8
+                  ],
+                  "uv_size": [
+                    11.5,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "south": {
+                  "uv": [
+                    2,
+                    8
+                  ],
+                  "uv_size": [
+                    11.5,
+                    8
+                  ],
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                -22.5,
+                0
+              ]
+            },
+            {
+              "origin": [
+                0,
+                0,
+                -11.212
+              ],
+              "size": [
+                0,
+                14.95,
+                22.425
+              ],
+              "uv": {
+                "east": {
+                  "uv": [
+                    2,
+                    8
+                  ],
+                  "uv_size": [
+                    11.5,
+                    8
+                  ],
+                  "material_instance": "*"
+                },
+                "west": {
+                  "uv": [
+                    2,
+                    8
+                  ],
+                  "uv_size": [
+                    11.5,
+                    8
+                  ],
+                  "material_instance": "*"
+                }
+              },
+              "pivot": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                -22.5,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -14.95,
+                11.212,
+                -14.95
+              ],
+              "size": [
+                29.9,
+                0,
+                29.9
+              ],
+              "uv": {
+                "up": {
+                  "uv": [
+                    16,
+                    16
+                  ],
+                  "uv_size": [
+                    -16,
+                    -16
+                  ],
+                  "material_instance": "t1"
+                },
+                "down": {
+                  "uv": [
+                    16,
+                    16
+                  ],
+                  "uv_size": [
+                    -16,
+                    -16
+                  ],
+                  "material_instance": "t1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

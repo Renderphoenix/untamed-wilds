@@ -1,0 +1,78 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.big_cat.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_idle_talk": "v.anim == 4"
+            },
+            {
+              "s_attack_pounce": "v.anim == 2"
+            },
+            {
+              "s_attack_maul": "v.anim == 1"
+            },
+            {
+              "s_idle_stretch": "v.anim == 3"
+            }
+          ]
+        },
+        "s_idle_talk": {
+          "animations": [
+            {
+              "idle_talk_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 4"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_pounce": {
+          "animations": [
+            {
+              "attack_pounce_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 2"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_maul": {
+          "animations": [
+            {
+              "attack_maul_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_idle_stretch": {
+          "animations": [
+            {
+              "idle_stretch_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 3"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

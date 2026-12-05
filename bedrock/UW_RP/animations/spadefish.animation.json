@@ -1,0 +1,45 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.spadefish.setup": {
+      "loop": true,
+      "bones": {
+        "main_body": {
+          "rotation": [
+            0,
+            "(((math.cos((v.limb_swing * 0.5) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            "((!q.is_in_water) ? 1.570796 : 0) * 57.29578"
+          ]
+        },
+        "fin_pec_right": {
+          "rotation": [
+            0,
+            "(-((((math.cos(((((q.life_time * 20)) / 6) * 0.5) * 57.29578)) * 0.8) * 0.6) + 0.12)) * 57.29578",
+            0
+          ]
+        },
+        "body_tail": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -2.617994) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ]
+        },
+        "fin_tail": {
+          "rotation": [
+            0,
+            "(((math.cos(((v.limb_swing * 0.5) + -5.235988) * 57.29578)) * q.modified_move_speed) * 1.1) * 57.29578",
+            0
+          ]
+        },
+        "fin_pec_left": {
+          "rotation": [
+            0,
+            "((((math.cos(((((q.life_time * 20)) / 6) * 0.5) * 57.29578)) * 0.8) * 0.6) + 0.12) * 57.29578",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

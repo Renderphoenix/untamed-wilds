@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:material_giant_pearl",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_material_giant_pearl",
+      "minecraft:display_name": {
+        "value": "item.uw.material_giant_pearl.name"
+      },
+      "minecraft:rarity": "uncommon"
+    }
+  }
+}

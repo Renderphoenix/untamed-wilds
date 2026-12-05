@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "uw:canola_to_dye"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "uw:flora_canola"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "uw:flora_canola"
+      }
+    ],
+    "result": {
+      "item": "minecraft:yellow_dye",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "uw:snake",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "t0": "textures/entity/uw/snake/adder",
+        "t1": "textures/entity/uw/snake/ball_python",
+        "t2": "textures/entity/uw/snake/black_mamba",
+        "t3": "textures/entity/uw/snake/carpet_python",
+        "t4": "textures/entity/uw/snake/cave_racer",
+        "t5": "textures/entity/uw/snake/coral",
+        "t6": "textures/entity/uw/snake/coral_blue",
+        "t7": "textures/entity/uw/snake/corn",
+        "t8": "textures/entity/uw/snake/emerald",
+        "t9": "textures/entity/uw/snake/grass_snake",
+        "t10": "textures/entity/uw/snake/gray_kingsnake",
+        "t11": "textures/entity/uw/snake/green_mamba",
+        "t12": "textures/entity/uw/snake/rattlesnake",
+        "t13": "textures/entity/uw/snake/rice_paddy",
+        "t14": "textures/entity/uw/snake/swamp_moccasin",
+        "t15": "textures/entity/uw/snake/taipan",
+        "t16": "textures/entity/uw/snake/western_rattlesnake"
+      },
+      "geometry": {
+        "default": "geometry.uw.snake"
+      },
+      "animations": {
+        "setup_default": "animation.uw.snake.setup",
+        "animation_tongue_default": "animation.uw.snake.animation_tongue",
+        "keyframes": "controller.animation.uw.snake.keyframes"
+      },
+      "scripts": {
+        "initialize": [
+          "v.limb_swing = 0;",
+          "v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = 0;",
+          "v.yaw_delta = 0;",
+          "v.anim = 0;",
+          "v.last_anim = 0;",
+          "v.anim_start = 0;",
+          "v.anim_tick = 0;",
+          "v.sit_progress = 0;",
+          "v.offset = 0;"
+        ],
+        "pre_animation": [
+          "v.sleeping = q.has_property('uw:sleeping') ? q.property('uw:sleeping') : 0;",
+          "v.sitting = q.has_property('uw:sitting') ? q.property('uw:sitting') : 0;",
+          "v.angry = q.has_property('uw:angry') ? q.property('uw:angry') : 0;",
+          "v.anim = q.has_property('uw:anim') ? q.property('uw:anim') : 0;",
+          "v.skin = q.has_property('uw:skin') ? q.property('uw:skin') : 0;",
+          "v.gender = q.has_property('uw:gender') ? q.property('uw:gender') : 0;",
+          "v.limb_swing = v.limb_swing + q.modified_move_speed * math.min(q.delta_time * 20, 5);",
+          "v.speed = q.ground_speed / 20;",
+          "v.tick_scale = math.max(q.delta_time * 20, 0.0001);",
+          "v.yaw_delta = math.mod(q.body_y_rotation - v.last_yaw + 540, 360) - 180; v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = math.lerp(v.yaw_rate, v.yaw_delta / v.tick_scale, math.min(0.2 * v.tick_scale, 1));",
+          "v.offset = math.lerp(v.offset, v.yaw_delta / v.tick_scale, math.min(0.05 * v.tick_scale, 1));",
+          "v.eyes_open = math.mod(q.life_time * 20, 60) <= 53 && q.is_alive;",
+          "v.dx = q.position_delta(0) / v.tick_scale; v.dy = q.position_delta(1) / v.tick_scale; v.dz = q.position_delta(2) / v.tick_scale;",
+          "v.anim != v.last_anim ? { v.anim_start = q.life_time; v.last_anim = v.anim; }; v.anim_tick = (q.life_time - v.anim_start) * 20;",
+          "v.sit_progress = math.clamp(v.sit_progress + (v.sitting ? 1 : -1) * q.delta_time * 20, 0, 20);",
+          "v.tex = (q.variant == 0 ? 0 : (q.variant == 1 ? 1 : (q.variant == 2 ? 2 : (q.variant == 3 ? 3 : (q.variant == 4 ? 4 : (q.variant == 5 ? 5 : (q.variant == 6 ? 6 : (q.variant == 7 ? 7 : (q.variant == 8 ? 8 : (q.variant == 9 ? 9 : (q.variant == 10 ? 10 : (q.variant == 11 ? 11 : (q.variant == 12 ? 12 : (q.variant == 13 ? 13 : (q.variant == 14 ? 14 : (q.variant == 15 ? 15 : 16))))))))))))))));"
+        ],
+        "scale": "1 * (q.has_property('uw:size') ? q.property('uw:size') : 1) * (q.is_baby ? 0.5 : 1)",
+        "animate": [
+          {
+            "setup_default": "1"
+          },
+          "keyframes"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.uw.snake"
+      ],
+      "spawn_egg": {
+        "base_color": "#d8a552",
+        "overlay_color": "#5c3525"
+      },
+      "enable_attachables": false
+    }
+  }
+}

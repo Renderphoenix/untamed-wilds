@@ -1,0 +1,158 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "uw:feeder",
+      "menu_category": {
+        "category": "items"
+      },
+      "states": {
+        "uw:food": {
+          "values": {
+            "min": 0,
+            "max": 3
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.uw.feeder_empty",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "uw_feeder_empty",
+          "render_method": "alpha_test",
+          "ambient_occlusion": true,
+          "face_dimming": true
+        },
+        "t1": {
+          "texture": "uw_feeder_rope",
+          "render_method": "alpha_test",
+          "ambient_occlusion": true,
+          "face_dimming": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.45
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.3
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": {
+        "origin": [
+          -5,
+          3,
+          -5
+        ],
+        "size": [
+          10,
+          13,
+          10
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -5,
+          3,
+          -5
+        ],
+        "size": [
+          10,
+          13,
+          10
+        ]
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "down"
+            ]
+          }
+        ]
+      },
+      "uw:feeder": {},
+      "minecraft:loot": "loot_tables/uw/blocks/feeder.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('uw:food') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.feeder_full",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_feeder_full",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t1": {
+              "texture": "uw_feeder_empty",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t2": {
+              "texture": "uw_feeder_rope",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:food') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.uw.feeder_full",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_feeder_full",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t1": {
+              "texture": "uw_feeder_empty",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t2": {
+              "texture": "uw_feeder_rope",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:food') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.uw.feeder_full",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_feeder_full",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t1": {
+              "texture": "uw_feeder_empty",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "t2": {
+              "texture": "uw_feeder_rope",
+              "render_method": "alpha_test",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "uw:newt",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "t0": "textures/entity/uw/newt/coastal_1",
+        "t1": "textures/entity/uw/newt/coastal_2",
+        "t2": "textures/entity/uw/newt/coastal_3",
+        "t3": "textures/entity/uw/newt/crested_1",
+        "t4": "textures/entity/uw/newt/crested_2",
+        "t5": "textures/entity/uw/newt/eastern_1",
+        "t6": "textures/entity/uw/newt/eastern_2",
+        "t7": "textures/entity/uw/newt/fire_salamander_1",
+        "t8": "textures/entity/uw/newt/fire_salamander_2",
+        "t9": "textures/entity/uw/newt/fire_salamander_3",
+        "t10": "textures/entity/uw/newt/ribbed",
+        "t11": "textures/entity/uw/newt/tiger_1",
+        "t12": "textures/entity/uw/newt/tiger_2",
+        "t13": "textures/entity/uw/newt/tiger_1r"
+      },
+      "geometry": {
+        "default": "geometry.uw.newt"
+      },
+      "animations": {
+        "setup_default": "animation.uw.newt.setup"
+      },
+      "scripts": {
+        "initialize": [
+          "v.limb_swing = 0;",
+          "v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = 0;",
+          "v.yaw_delta = 0;",
+          "v.anim = 0;",
+          "v.last_anim = 0;",
+          "v.anim_start = 0;",
+          "v.anim_tick = 0;",
+          "v.swim_progress = 0;",
+          "v.offset = 0;"
+        ],
+        "pre_animation": [
+          "v.sleeping = q.has_property('uw:sleeping') ? q.property('uw:sleeping') : 0;",
+          "v.sitting = q.has_property('uw:sitting') ? q.property('uw:sitting') : 0;",
+          "v.angry = q.has_property('uw:angry') ? q.property('uw:angry') : 0;",
+          "v.anim = q.has_property('uw:anim') ? q.property('uw:anim') : 0;",
+          "v.skin = q.has_property('uw:skin') ? q.property('uw:skin') : 0;",
+          "v.gender = q.has_property('uw:gender') ? q.property('uw:gender') : 0;",
+          "v.limb_swing = v.limb_swing + q.modified_move_speed * math.min(q.delta_time * 20, 5);",
+          "v.speed = q.ground_speed / 20;",
+          "v.tick_scale = math.max(q.delta_time * 20, 0.0001);",
+          "v.yaw_delta = math.mod(q.body_y_rotation - v.last_yaw + 540, 360) - 180; v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = math.lerp(v.yaw_rate, v.yaw_delta / v.tick_scale, math.min(0.2 * v.tick_scale, 1));",
+          "v.offset = math.lerp(v.offset, v.yaw_delta / v.tick_scale, math.min(0.05 * v.tick_scale, 1));",
+          "v.eyes_open = math.mod(q.life_time * 20, 60) <= 53 && q.is_alive;",
+          "v.swim_progress = math.clamp(v.swim_progress + (!q.is_on_ground ? 1 : -1) * q.delta_time * 20, 0, 20);",
+          "v.tex = (q.variant == 0 ? (v.skin == 0 ? 0 : (v.skin == 1 ? 1 : 2)) : (q.variant == 1 ? (v.skin == 0 ? 3 : 4) : (q.variant == 2 ? (v.skin == 0 ? 5 : 6) : (q.variant == 3 ? (v.skin == 0 ? 7 : (v.skin == 1 ? 8 : 9)) : (q.variant == 4 ? 10 : (v.skin == 0 ? 11 : (v.skin == 1 ? 12 : 13)))))));"
+        ],
+        "scale": "1 * (q.has_property('uw:size') ? q.property('uw:size') : 1) * (q.is_baby ? 0.5 : 1)",
+        "animate": [
+          {
+            "setup_default": "1"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.uw.newt"
+      ],
+      "spawn_egg": {
+        "base_color": "#232323",
+        "overlay_color": "#ff8d00"
+      },
+      "enable_attachables": false
+    }
+  }
+}

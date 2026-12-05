@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:bucket_football_fish_atlantic",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_spawn_bucket_football_fish_atlantic",
+      "minecraft:display_name": {
+        "value": "item.uw.bucket_football_fish_atlantic.name"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:spawn_rules": {
+    "description": {
+      "identifier": "uw:wildebeest",
+      "population_control": "animal"
+    },
+    "conditions": [
+      {
+        "minecraft:weight": {
+          "default": 6
+        },
+        "minecraft:herd": {
+          "min_size": 3,
+          "max_size": 6
+        },
+        "minecraft:biome_filter": {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "value": "savanna"
+            }
+          ]
+        },
+        "minecraft:spawns_on_surface": {},
+        "minecraft:spawns_on_block_filter": [
+          "minecraft:grass_block",
+          "minecraft:sand",
+          "minecraft:red_sand",
+          "minecraft:podzol",
+          "minecraft:snow",
+          "minecraft:dirt",
+          "minecraft:coarse_dirt",
+          "minecraft:mud",
+          "minecraft:moss_block",
+          "minecraft:mycelium",
+          "minecraft:hardened_clay",
+          "minecraft:stained_hardened_clay",
+          "minecraft:gravel",
+          "minecraft:stone",
+          "minecraft:ice",
+          "minecraft:packed_ice",
+          "minecraft:snow_layer"
+        ],
+        "minecraft:brightness_filter": {
+          "min": 7,
+          "max": 15,
+          "adjust_for_weather": false
+        },
+        "minecraft:density_limit": {
+          "surface": 4
+        }
+      }
+    ]
+  }
+}

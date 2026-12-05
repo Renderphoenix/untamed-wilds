@@ -1,0 +1,95 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "uw:bear",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "t0": "textures/entity/uw/bear/black_1",
+        "t1": "textures/entity/uw/bear/black_2",
+        "t2": "textures/entity/uw/bear/black_3",
+        "t3": "textures/entity/uw/bear/black_4",
+        "t4": "textures/entity/uw/bear/black_1r",
+        "t5": "textures/entity/uw/bear/blind",
+        "t6": "textures/entity/uw/bear/brown_1",
+        "t7": "textures/entity/uw/bear/brown_2",
+        "t8": "textures/entity/uw/bear/brown_3",
+        "t9": "textures/entity/uw/bear/brown_4",
+        "t10": "textures/entity/uw/bear/cave",
+        "t11": "textures/entity/uw/bear/panda",
+        "t12": "textures/entity/uw/bear/polar",
+        "t13": "textures/entity/uw/bear/spectacled",
+        "t14": "textures/entity/uw/bear/sun"
+      },
+      "geometry": {
+        "default": "geometry.uw.bear",
+        "baby": "geometry.uw.bear_cub"
+      },
+      "animations": {
+        "setup_default": "animation.uw.bear.setup",
+        "attack_maul_default": "animation.uw.bear.attack_maul",
+        "attack_bite_default": "animation.uw.bear.attack_bite",
+        "attack_swipe_default": "animation.uw.bear.attack_swipe",
+        "attack_pound_default": "animation.uw.bear.attack_pound",
+        "animation_roar_default": "animation.uw.bear.animation_roar",
+        "idle_stand_default": "animation.uw.bear.idle_stand",
+        "idle_talk_default": "animation.uw.bear.idle_talk",
+        "animation_eat_default": "animation.uw.bear.animation_eat",
+        "setup_baby": "animation.uw.bear_cub.setup",
+        "keyframes": "controller.animation.uw.bear.keyframes"
+      },
+      "scripts": {
+        "initialize": [
+          "v.limb_swing = 0;",
+          "v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = 0;",
+          "v.yaw_delta = 0;",
+          "v.anim = 0;",
+          "v.last_anim = 0;",
+          "v.anim_start = 0;",
+          "v.anim_tick = 0;",
+          "v.sit_progress = 0;",
+          "v.sleep_progress = 0;"
+        ],
+        "pre_animation": [
+          "v.sleeping = q.has_property('uw:sleeping') ? q.property('uw:sleeping') : 0;",
+          "v.sitting = q.has_property('uw:sitting') ? q.property('uw:sitting') : 0;",
+          "v.angry = q.has_property('uw:angry') ? q.property('uw:angry') : 0;",
+          "v.anim = q.has_property('uw:anim') ? q.property('uw:anim') : 0;",
+          "v.skin = q.has_property('uw:skin') ? q.property('uw:skin') : 0;",
+          "v.gender = q.has_property('uw:gender') ? q.property('uw:gender') : 0;",
+          "v.limb_swing = v.limb_swing + q.modified_move_speed * math.min(q.delta_time * 20, 5);",
+          "v.speed = q.ground_speed / 20;",
+          "v.tick_scale = math.max(q.delta_time * 20, 0.0001);",
+          "v.yaw_delta = math.mod(q.body_y_rotation - v.last_yaw + 540, 360) - 180; v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = math.lerp(v.yaw_rate, v.yaw_delta / v.tick_scale, math.min(0.2 * v.tick_scale, 1));",
+          "v.eyes_open = math.mod(q.life_time * 20, 60) <= 53 && q.is_alive;",
+          "v.anim != v.last_anim ? { v.anim_start = q.life_time; v.last_anim = v.anim; }; v.anim_tick = (q.life_time - v.anim_start) * 20;",
+          "v.sit_progress = math.clamp(v.sit_progress + (v.sitting ? 1 : -1) * q.delta_time * 20, 0, 40);",
+          "v.sleep_progress = math.clamp(v.sleep_progress + (v.sleeping ? 1 : -1) * q.delta_time * 20, 0, 40);",
+          "v.tex = (q.variant == 0 ? (v.skin == 0 ? 0 : (v.skin == 1 ? 1 : (v.skin == 2 ? 2 : (v.skin == 3 ? 3 : 4)))) : (q.variant == 1 ? 5 : (q.variant == 2 ? (v.skin == 0 ? 6 : (v.skin == 1 ? 7 : (v.skin == 2 ? 8 : 9))) : (q.variant == 3 ? 10 : (q.variant == 4 ? 11 : (q.variant == 5 ? 12 : (q.variant == 6 ? 13 : 14)))))));"
+        ],
+        "scale": "1 * (q.has_property('uw:size') ? q.property('uw:size') : 1) * (q.is_baby ? 1 : 1)",
+        "animate": [
+          {
+            "setup_default": "!q.is_baby"
+          },
+          {
+            "setup_baby": "q.is_baby"
+          },
+          "keyframes"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.uw.bear"
+      ],
+      "spawn_egg": {
+        "base_color": "#20130b",
+        "overlay_color": "#564c45"
+      },
+      "enable_attachables": false
+    }
+  }
+}

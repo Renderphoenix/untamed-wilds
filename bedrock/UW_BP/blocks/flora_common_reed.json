@@ -1,0 +1,120 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "uw:flora_common_reed",
+      "menu_category": {
+        "category": "nature",
+        "group": "minecraft:itemGroup.name.flower"
+      },
+      "states": {
+        "uw:age": {
+          "values": {
+            "min": 0,
+            "max": 2
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.uw.flora_reed_top",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "uw_flora_common_reed_top",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.15
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.1
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          16,
+          12
+        ]
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "up"
+            ],
+            "block_filter": [
+              {
+                "tags": "q.any_tag('dirt','grass','sand','gravel')"
+              },
+              "minecraft:clay",
+              "minecraft:mycelium",
+              "minecraft:podzol",
+              "minecraft:farmland",
+              "minecraft:moss_block",
+              "minecraft:mud",
+              "minecraft:muddy_mangrove_roots",
+              "uw:flora_common_reed"
+            ]
+          }
+        ]
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 60,
+        "destroy_chance_modifier": 100
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "can_contain_liquid": true,
+            "on_liquid_touches": "no_reaction"
+          }
+        ]
+      },
+      "uw:column": {
+        "max": 4
+      },
+      "minecraft:loot": "loot_tables/uw/blocks/flora_common_reed.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('uw:age') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_reed_middle",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_common_reed_middle",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_reed_bottom",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_common_reed_bottom",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

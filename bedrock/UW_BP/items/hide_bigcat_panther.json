@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:hide_bigcat_panther",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_hide_big_cat_panther",
+      "minecraft:display_name": {
+        "value": "item.uw.hide_bigcat_panther.name"
+      }
+    }
+  }
+}

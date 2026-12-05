@@ -1,0 +1,781 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.monitor.setup": {
+      "loop": true,
+      "bones": {
+        "main_body": {
+          "rotation": [
+            "(((q.is_in_water && (!q.is_on_ground)) ? (q.body_x_rotation * 0.017453) : 0) + (q.is_in_water ? ((math.cos(((v.limb_swing * 0.64) + -4.18879) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.2)) : 0)) * 57.29578",
+            "(((math.lerp(0, v.offset, 0.05)) + (((math.cos(((v.limb_swing * 1.12) + -2.513274) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.3)) * 1.2)) + (q.is_in_water ? ((((math.cos((((v.limb_swing / 3) * 0.4) + 0.8) * 57.29578)) * 1.2) * (math.min(0.6, q.modified_move_speed))) + (0.1 * (math.min(0.6, q.modified_move_speed)))) : 0)) * 57.29578",
+            "(q.is_in_water ? ((((math.cos(((v.limb_swing / 2) * 0.4) * 57.29578)) * 1.2) * (math.min(0.6, q.modified_move_speed))) + (0.1 * (math.min(0.6, q.modified_move_speed)))) : 0) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * 2.2) / 20) : 0)",
+            0
+          ],
+          "scale": [
+            "1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06)",
+            "1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06)",
+            1
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * 0.318697) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.273144) / 20) : 0)) * 57.29578",
+            "(((math.lerp(0, -v.offset, 0.05)) + (((math.cos(((v.limb_swing * 1.12) + -3.769911) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.3)) * 1.2)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * ((math.lerp(0, -v.offset, 0.05)) + (((math.cos(((v.limb_swing * 1.12) + -3.769911) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.3)) * 1.2))) / 20) : 0)) * 57.29578",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06)) / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * -0.227591) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.227591) / 20) : 0)) * 57.29578",
+            "(((math.lerp(0, -2 * v.offset, 0.05)) + (((math.cos(((v.limb_swing * 1.12) + -5.026548) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.3)) * 1.2)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * ((math.lerp(0, -2 * v.offset, 0.05)) + (((math.cos(((v.limb_swing * 1.12) + -5.026548) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.3)) * 1.2))) / 20) : 0)) * 57.29578",
+            0
+          ],
+          "scale": [
+            1,
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            "((((!q.is_in_water) ? (-(((math.cos(((v.limb_swing * 0.8) + 2) * 57.29578)) * 2) * (math.min(0.6, q.modified_move_speed)))) : 0) + (((v.swim_progress > 0)) ? ((v.swim_progress * 1.866804) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 1.274963) / 20) : 0)) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * 0) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0)) * 57.29578",
+            "((((q.is_in_water ? ((((math.cos(((v.limb_swing * 0.8) + 3.2) * 57.29578)) * 0.8) * (math.min(0.6, q.modified_move_speed))) + (math.min(0.6, q.modified_move_speed))) : 0) + ((!q.is_in_water) ? (((math.cos(((v.limb_swing * 0.8) + 4) * 57.29578)) * (math.min(0.6, q.modified_move_speed))) + (0.5 * (math.min(0.6, q.modified_move_speed)))) : 0)) + (((v.swim_progress > 0)) ? ((v.swim_progress * 0) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.956091) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((v.swim_progress > 0)) ? ((v.swim_progress * 2) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 1) / 20) : 0))",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "leg_right_2": {
+          "rotation": [
+            0,
+            0,
+            "((!q.is_in_water) ? (-((math.cos(((v.limb_swing * 0.8) + 2) * 57.29578)) * (math.min(0.6, q.modified_move_speed)))) : 0) * 57.29578"
+          ]
+        },
+        "leg_right_feet": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.546288) / 20) : 0) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.637394) / 20) : 0) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -1.548107) / 20) : 0) * 57.29578"
+          ],
+          "position": [
+            "-((!(v.sit_progress == 0)) ? ((-v.sit_progress) / 20) : 0)",
+            0,
+            0
+          ]
+        },
+        "head_neck": {
+          "rotation": [
+            "(((!q.has_target && (!(v.anim == 1))) ? ((-0.227591 + (q.is_in_water ? ((math.cos(((v.limb_swing * 0.64) + -2.094395) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.2)) : 0)) - -0.227591) : (q.is_in_water ? ((math.cos(((v.limb_swing * 0.64) + -2.094395) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.2)) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.7285) / 20) : 0)) * 57.29578",
+            "(((!q.has_target && (!(v.anim == 1))) ? (v.head_movement_a - 0.013037) : (((math.cos(((v.limb_swing * 1.12) + -1.256637) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.3)) * 1.2)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.000053) / 20) : 0)) * 57.29578",
+            0
+          ],
+          "position": [
+            0,
+            "-((!(v.sit_progress == 0)) ? ((-v.sit_progress) / 20) : 0)",
+            0
+          ],
+          "scale": [
+            "(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06)) / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06)) / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "head_face": {
+          "rotation": [
+            "(((!q.has_target && (!(v.anim == 1))) ? ((0.227591 + (((!v.sleeping) ? ((q.target_x_rotation / 57.29578) / 2) : 0) + (q.is_in_water ? ((math.cos((v.limb_swing * 0.64) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.2)) : 0))) - 0.227591) : (((!v.sleeping) ? ((q.target_x_rotation / 57.29578) / 2) : 0) + (q.is_in_water ? ((math.cos((v.limb_swing * 0.64) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.2)) : 0))) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.7285) / 20) : 0)) * 57.29578",
+            "((!q.has_target && (!(v.anim == 1))) ? v.head_movement_b : (((!v.sleeping) ? ((q.target_y_rotation / 57.29578) / 2) : 0) + (((math.cos((v.limb_swing * 1.12) * 57.29578)) * ((math.min(0.6, q.modified_move_speed)) * 0.3)) * 1.2))) * 57.29578",
+            0
+          ],
+          "scale": [
+            "(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06)) / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06)) / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "head_snout": {
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "head_jaw": {
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            "((((!q.is_in_water) ? (((math.cos(((v.limb_swing * 0.8) + 1) * 57.29578)) * 2) * (math.min(0.6, q.modified_move_speed))) : 0) + (((v.swim_progress > 0)) ? ((v.swim_progress * 1.866804) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 1.274963) / 20) : 0)) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * 0) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0)) * 57.29578",
+            "((((q.is_in_water ? ((((math.cos(((v.limb_swing * 0.8) + 1.6) * 57.29578)) * 0.8) * (math.min(0.6, q.modified_move_speed))) + (math.min(0.6, q.modified_move_speed))) : 0) + ((!q.is_in_water) ? (((math.cos(((v.limb_swing * 0.8) + 3) * 57.29578)) * (math.min(0.6, q.modified_move_speed))) + (0.5 * (math.min(0.6, q.modified_move_speed)))) : 0)) + (((v.swim_progress > 0)) ? ((v.swim_progress * 0) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.956091) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((v.swim_progress > 0)) ? ((v.swim_progress * 2) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 1) / 20) : 0))",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "leg_left_2": {
+          "rotation": [
+            0,
+            0,
+            "((!q.is_in_water) ? (-((math.cos(((v.limb_swing * 0.8) + 1) * 57.29578)) * (math.min(0.6, q.modified_move_speed)))) : 0) * 57.29578"
+          ]
+        },
+        "leg_left_feet": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.546288) / 20) : 0) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.637394) / 20) : 0) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 1.548107) / 20) : 0) * 57.29578"
+          ],
+          "position": [
+            "-((!(v.sit_progress == 0)) ? (v.sit_progress / 20) : 0)",
+            0,
+            0
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            "((((!q.is_in_water) ? (((math.cos(((v.limb_swing * 0.8) + -1) * 57.29578)) * 2) * (math.min(0.6, q.modified_move_speed))) : 0) + (((v.swim_progress > 0)) ? ((v.swim_progress * 1.639039) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.546288) / 20) : 0)) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * 0.273144) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0)) * 57.29578",
+            "((((q.is_in_water ? (((math.cos(((v.limb_swing * 0.8) + 0.8) * 57.29578)) * (math.min(0.6, q.modified_move_speed))) + (math.min(0.6, q.modified_move_speed))) : 0) + ((!q.is_in_water) ? (((math.cos(((v.limb_swing * 0.8) + 1) * 57.29578)) * (math.min(0.6, q.modified_move_speed))) + (-1.5 * (math.min(0.6, q.modified_move_speed)))) : 0)) + (((v.swim_progress > 0)) ? ((v.swim_progress * 0.273144) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.409803) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-(((v.swim_progress > 0)) ? ((v.swim_progress * 2) / 20) : 0)",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "arm_left_2": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.091106) / 20) : 0) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.136659) / 20) : 0) * 57.29578",
+            "(((!q.is_in_water) ? (-((math.cos(((v.limb_swing * 0.8) + -1) * 57.29578)) * (math.min(0.6, q.modified_move_speed)))) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.409629) / 20) : 0)) * 57.29578"
+          ]
+        },
+        "arm_left_hand": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.36425) / 20) : 0) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * -1.548107) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.36425) / 20) : 0)) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * 1.502554) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.546288) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            "-(((v.swim_progress > 0)) ? ((v.swim_progress * 1.6) / 20) : 0)",
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.5) / 20) : 0)",
+            "((v.swim_progress > 0)) ? ((v.swim_progress * 0.6) / 20) : 0"
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            "((((!q.is_in_water) ? (-(((math.cos((v.limb_swing * 0.8) * 57.29578)) * 2) * (math.min(0.6, q.modified_move_speed)))) : 0) + (((v.swim_progress > 0)) ? ((v.swim_progress * 1.639039) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.546288) / 20) : 0)) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * -0.273144) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0)) * 57.29578",
+            "((((q.is_in_water ? (((math.cos(((v.limb_swing * 0.8) + 2.4) * 57.29578)) * (math.min(0.6, q.modified_move_speed))) + (math.min(0.6, q.modified_move_speed))) : 0) + ((!q.is_in_water) ? (((math.cos(((v.limb_swing * 0.8) + 2) * 57.29578)) * (math.min(0.6, q.modified_move_speed))) + (1.5 * (math.min(0.6, q.modified_move_speed)))) : 0)) + (((v.swim_progress > 0)) ? ((v.swim_progress * -0.273144) / 20) : 0)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.409803) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-(((v.swim_progress > 0)) ? ((v.swim_progress * 2) / 20) : 0)",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.06), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "arm_right_2": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.091106) / 20) : 0) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.136659) / 20) : 0) * 57.29578",
+            "(((!q.is_in_water) ? (-((math.cos((v.limb_swing * 0.8) * 57.29578)) * (math.min(0.6, q.modified_move_speed)))) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.409629) / 20) : 0)) * 57.29578"
+          ]
+        },
+        "arm_right_hand": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.36425) / 20) : 0) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * 1.548107) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.36425) / 20) : 0)) * 57.29578",
+            "((((v.swim_progress > 0)) ? ((v.swim_progress * -1.502554) / 20) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.546288) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            "-(((v.swim_progress > 0)) ? ((v.swim_progress * -1.6) / 20) : 0)",
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.5) / 20) : 0)",
+            "((v.swim_progress > 0)) ? ((v.swim_progress * 0.6) / 20) : 0"
+          ]
+        }
+      }
+    },
+    "animation.uw.monitor.attack_thrash": {
+      "animation_length": 1.5,
+      "bones": {
+        "head_neck": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              0,
+              0,
+              0
+            ],
+            "0.05": [
+              0,
+              5.883,
+              0
+            ],
+            "0.1": [
+              0,
+              11.365,
+              0
+            ],
+            "0.15": [
+              0,
+              16.0725,
+              0
+            ],
+            "0.2": [
+              0,
+              19.6848,
+              0
+            ],
+            "0.25": [
+              0,
+              21.9555,
+              0
+            ],
+            "0.3": [
+              0,
+              22.73,
+              0
+            ],
+            "0.35": [
+              0,
+              10.9641,
+              0
+            ],
+            "0.4": [
+              0,
+              0,
+              0
+            ],
+            "0.45": [
+              0,
+              -9.4151,
+              0
+            ],
+            "0.5": [
+              0,
+              -16.6395,
+              0
+            ],
+            "0.55": [
+              0,
+              -21.181,
+              0
+            ],
+            "0.6": [
+              0,
+              -22.73,
+              0
+            ],
+            "0.65": [
+              0,
+              -10.9641,
+              0
+            ],
+            "0.7": [
+              0,
+              0,
+              0
+            ],
+            "0.75": [
+              0,
+              9.4151,
+              0
+            ],
+            "0.8": [
+              0,
+              16.6395,
+              0
+            ],
+            "0.85": [
+              0,
+              21.181,
+              0
+            ],
+            "0.9": [
+              0,
+              22.73,
+              0
+            ],
+            "0.95": [
+              0,
+              10.9641,
+              0
+            ],
+            "1.05": [
+              0,
+              -9.4151,
+              0
+            ],
+            "1.1": [
+              0,
+              -16.6395,
+              0
+            ],
+            "1.15": [
+              0,
+              -21.181,
+              0
+            ],
+            "1.2": [
+              0,
+              -22.73,
+              0
+            ],
+            "1.25": [
+              0,
+              -16.847,
+              0
+            ],
+            "1.3": [
+              0,
+              -11.365,
+              0
+            ],
+            "1.35": [
+              0,
+              -6.6575,
+              0
+            ],
+            "1.4": [
+              0,
+              -3.0452,
+              0
+            ],
+            "1.45": [
+              0,
+              -0.7745,
+              0
+            ],
+            "1.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_face": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              -5.21,
+              0,
+              0
+            ],
+            "0.05": [
+              -1.3484,
+              4.0505,
+              8.101
+            ],
+            "0.1": [
+              -2.605,
+              7.825,
+              15.65
+            ],
+            "0.15": [
+              -3.684,
+              11.0662,
+              22.1324
+            ],
+            "0.2": [
+              -4.512,
+              13.5533,
+              27.1066
+            ],
+            "0.25": [
+              -5.0325,
+              15.1167,
+              30.2335
+            ],
+            "0.3": [
+              -5.21,
+              15.65,
+              31.3
+            ],
+            "0.35": [
+              -5.21,
+              7.549,
+              15.0979
+            ],
+            "0.4": [
+              -5.21,
+              0,
+              0
+            ],
+            "0.45": [
+              -5.21,
+              -6.4824,
+              -12.9649
+            ],
+            "0.5": [
+              -5.21,
+              -11.4566,
+              -22.9132
+            ],
+            "0.55": [
+              -5.21,
+              -14.5835,
+              -29.167
+            ],
+            "0.6": [
+              -5.21,
+              -15.65,
+              -31.3
+            ],
+            "0.65": [
+              -5.21,
+              -7.549,
+              -15.0979
+            ],
+            "0.7": [
+              -5.21,
+              0,
+              0
+            ],
+            "0.75": [
+              -5.21,
+              6.4824,
+              12.9649
+            ],
+            "0.8": [
+              -5.21,
+              11.4566,
+              22.9132
+            ],
+            "0.85": [
+              -5.21,
+              14.5835,
+              29.167
+            ],
+            "0.9": [
+              -5.21,
+              15.65,
+              31.3
+            ],
+            "0.95": [
+              -5.21,
+              7.549,
+              15.0979
+            ],
+            "1.05": [
+              -5.21,
+              -6.4824,
+              -12.9649
+            ],
+            "1.1": [
+              -5.21,
+              -11.4566,
+              -22.9132
+            ],
+            "1.15": [
+              -5.21,
+              -14.5835,
+              -29.167
+            ],
+            "1.2": [
+              -5.21,
+              -15.65,
+              -31.3
+            ],
+            "1.25": [
+              -3.8616,
+              -11.5995,
+              -23.199
+            ],
+            "1.3": [
+              -2.605,
+              -7.825,
+              -15.65
+            ],
+            "1.35": [
+              -1.526,
+              -4.5838,
+              -9.1676
+            ],
+            "1.4": [
+              -0.698,
+              -2.0967,
+              -4.1934
+            ],
+            "1.45": [
+              -0.1775,
+              -0.5333,
+              -1.0665
+            ],
+            "1.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_jaw": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              20.87,
+              0,
+              0
+            ],
+            "0.05": [
+              5.4016,
+              0,
+              0
+            ],
+            "0.1": [
+              10.435,
+              0,
+              0
+            ],
+            "0.15": [
+              14.7573,
+              0,
+              0
+            ],
+            "0.2": [
+              18.074,
+              0,
+              0
+            ],
+            "0.25": [
+              20.1589,
+              0,
+              0
+            ],
+            "0.3": [
+              20.87,
+              0,
+              0
+            ],
+            "1.2": [
+              20.87,
+              0,
+              0
+            ],
+            "1.25": [
+              15.4684,
+              0,
+              0
+            ],
+            "1.3": [
+              10.435,
+              0,
+              0
+            ],
+            "1.35": [
+              6.1127,
+              0,
+              0
+            ],
+            "1.4": [
+              2.796,
+              0,
+              0
+            ],
+            "1.45": [
+              0.7111,
+              0,
+              0
+            ],
+            "1.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.uw.monitor.idle_tongue": {
+      "animation_length": 1,
+      "bones": {
+        "head_tongue": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              0,
+              0,
+              0
+            ],
+            "0.05": [
+              9.9804,
+              13.9756,
+              0
+            ],
+            "0.1": [
+              18.4413,
+              25.8235,
+              0
+            ],
+            "0.15": [
+              24.0948,
+              33.7401,
+              0
+            ],
+            "0.2": [
+              26.08,
+              36.52,
+              0
+            ],
+            "0.25": [
+              0,
+              0,
+              0
+            ],
+            "0.3": [
+              -19.0919,
+              -26.7345,
+              0
+            ],
+            "0.35": [
+              -26.08,
+              -36.52,
+              0
+            ],
+            "0.4": [
+              -13.04,
+              -18.26,
+              0
+            ],
+            "0.45": [
+              -3.4941,
+              -4.8928,
+              0
+            ],
+            "0.5": [
+              0,
+              0,
+              0
+            ],
+            "0.95": [
+              0,
+              0,
+              0
+            ]
+          },
+          "position": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              0,
+              0,
+              0
+            ],
+            "0.05": [
+              0,
+              0,
+              -1.5307
+            ],
+            "0.1": [
+              0,
+              0,
+              -2.8284
+            ],
+            "0.15": [
+              0,
+              0,
+              -3.6955
+            ],
+            "0.2": [
+              0,
+              0,
+              -4
+            ],
+            "0.25": [
+              0,
+              0,
+              -4.5
+            ],
+            "0.3": [
+              0,
+              0,
+              -4.866
+            ],
+            "0.35": [
+              0,
+              0,
+              -5
+            ],
+            "0.4": [
+              0,
+              0,
+              -2.5
+            ],
+            "0.45": [
+              0,
+              0,
+              -0.6699
+            ],
+            "0.5": [
+              0,
+              0,
+              0
+            ],
+            "0.95": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

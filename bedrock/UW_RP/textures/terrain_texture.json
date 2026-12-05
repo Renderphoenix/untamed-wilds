@@ -1,0 +1,224 @@
+{
+  "resource_pack_name": "untamed_wilds",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "uw_carpet_straw": {
+      "textures": "textures/blocks/uw/carpet/straw"
+    },
+    "uw_carpet_bear_ashen": {
+      "textures": "textures/blocks/uw/carpet/bear_ashen"
+    },
+    "uw_carpet_bear_black": {
+      "textures": "textures/blocks/uw/carpet/bear_black"
+    },
+    "uw_carpet_bear_brown": {
+      "textures": "textures/blocks/uw/carpet/bear_brown"
+    },
+    "uw_carpet_bear_white": {
+      "textures": "textures/blocks/uw/carpet/bear_white"
+    },
+    "uw_carpet_bigcat_jaguar": {
+      "textures": "textures/blocks/uw/carpet/bigcat_jaguar"
+    },
+    "uw_carpet_bigcat_leopard": {
+      "textures": "textures/blocks/uw/carpet/bigcat_leopard"
+    },
+    "uw_carpet_bigcat_lion": {
+      "textures": "textures/blocks/uw/carpet/bigcat_lion"
+    },
+    "uw_carpet_bigcat_panther": {
+      "textures": "textures/blocks/uw/carpet/bigcat_panther"
+    },
+    "uw_carpet_bigcat_puma": {
+      "textures": "textures/blocks/uw/carpet/bigcat_puma"
+    },
+    "uw_carpet_bigcat_snow_leopard": {
+      "textures": "textures/blocks/uw/carpet/bigcat_snow_leopard"
+    },
+    "uw_carpet_bigcat_tiger": {
+      "textures": "textures/blocks/uw/carpet/bigcat_tiger"
+    },
+    "uw_animal_fat_top": {
+      "textures": "textures/blocks/uw/animal_fat_top"
+    },
+    "uw_animal_fat_side": {
+      "textures": "textures/blocks/uw/animal_fat_side"
+    },
+    "uw_pearl_block": {
+      "textures": "textures/blocks/uw/pearl_block"
+    },
+    "uw_trap_cage_top": {
+      "textures": "textures/blocks/uw/trap_cage_top"
+    },
+    "uw_trap_cage": {
+      "textures": "textures/blocks/uw/trap_cage"
+    },
+    "uw_trap_cage_inside": {
+      "textures": "textures/blocks/uw/trap_cage_inside"
+    },
+    "uw_feeder_empty": {
+      "textures": "textures/blocks/uw/feeder_empty"
+    },
+    "uw_feeder_rope": {
+      "textures": "textures/blocks/uw/feeder_rope"
+    },
+    "uw_feeder_full": {
+      "textures": "textures/blocks/uw/feeder_full"
+    },
+    "uw_flora_common_reed_top": {
+      "textures": "textures/blocks/uw/flora/common_reed_top"
+    },
+    "uw_flora_common_reed_middle": {
+      "textures": "textures/blocks/uw/flora/common_reed_middle"
+    },
+    "uw_flora_common_reed_bottom": {
+      "textures": "textures/blocks/uw/flora/common_reed_bottom"
+    },
+    "uw_flora_bush": {
+      "textures": "textures/blocks/uw/flora/bush"
+    },
+    "uw_flora_bush_top": {
+      "textures": "textures/blocks/uw/flora/bush_top"
+    },
+    "uw_flora_bush_leaves": {
+      "textures": "textures/blocks/uw/flora/bush_leaves"
+    },
+    "uw_flora_bush_creosote": {
+      "textures": "textures/blocks/uw/flora/bush_creosote"
+    },
+    "uw_flora_bush_creosote_top": {
+      "textures": "textures/blocks/uw/flora/bush_creosote_top"
+    },
+    "uw_flora_bush_creosote_leaves": {
+      "textures": "textures/blocks/uw/flora/bush_creosote_leaves"
+    },
+    "uw_flora_elephant_ear": {
+      "textures": "textures/blocks/uw/flora/elephant_ear"
+    },
+    "uw_flora_hemlock_stem": {
+      "textures": "textures/blocks/uw/flora/hemlock_stem"
+    },
+    "uw_flora_hemlock_1": {
+      "textures": "textures/blocks/uw/flora/hemlock_1"
+    },
+    "uw_flora_hemlock_flower": {
+      "textures": "textures/blocks/uw/flora/hemlock_flower"
+    },
+    "uw_flora_hemlock_2": {
+      "textures": "textures/blocks/uw/flora/hemlock_2"
+    },
+    "uw_flora_hemlock_3": {
+      "textures": "textures/blocks/uw/flora/hemlock_3"
+    },
+    "uw_flora_yarrow": {
+      "textures": "textures/blocks/uw/flora/yarrow"
+    },
+    "uw_flora_yarrow_white": {
+      "textures": "textures/blocks/uw/flora/yarrow_white"
+    },
+    "uw_flora_junegrass_base": {
+      "textures": "textures/blocks/uw/flora/junegrass_base"
+    },
+    "uw_flora_junegrass_seeds": {
+      "textures": "textures/blocks/uw/flora/junegrass_seeds"
+    },
+    "uw_flora_junegrass_top": {
+      "textures": "textures/blocks/uw/flora/junegrass_top"
+    },
+    "uw_flora_canola": {
+      "textures": "textures/blocks/uw/flora/canola"
+    },
+    "uw_flora_canola_flowers": {
+      "textures": "textures/blocks/uw/flora/canola_flowers"
+    },
+    "uw_flora_cycad_trunk": {
+      "textures": "textures/blocks/uw/flora/cycad_trunk"
+    },
+    "uw_flora_cycad_fruit": {
+      "textures": "textures/blocks/uw/flora/cycad_fruit"
+    },
+    "uw_flora_cycad_leaf": {
+      "textures": "textures/blocks/uw/flora/cycad_leaf"
+    },
+    "uw_flora_aloe_stem_2": {
+      "textures": "textures/blocks/uw/flora/aloe_stem_2"
+    },
+    "uw_flora_aloe_leaves": {
+      "textures": "textures/blocks/uw/flora/aloe_leaves"
+    },
+    "uw_flora_aloe_trunk": {
+      "textures": "textures/blocks/uw/flora/aloe_trunk"
+    },
+    "uw_flora_aloe_flowers": {
+      "textures": "textures/blocks/uw/flora/aloe_flowers"
+    },
+    "uw_flora_aloe_stem_1": {
+      "textures": "textures/blocks/uw/flora/aloe_stem_1"
+    },
+    "uw_flora_pampas_grass_base": {
+      "textures": "textures/blocks/uw/flora/pampas_grass_base"
+    },
+    "uw_flora_pampas_grass_top": {
+      "textures": "textures/blocks/uw/flora/pampas_grass_top"
+    },
+    "uw_flora_water_hyacinth": {
+      "textures": "textures/blocks/uw/flora/water_hyacinth"
+    },
+    "uw_flora_amazon_sword": {
+      "textures": "textures/blocks/uw/flora/amazon_sword"
+    },
+    "uw_flora_eelgrass": {
+      "textures": "textures/blocks/uw/flora/eelgrass"
+    },
+    "uw_flora_eelgrass_roots": {
+      "textures": "textures/blocks/uw/flora/eelgrass_roots"
+    },
+    "uw_flora_orchid_roots": {
+      "textures": "textures/blocks/uw/flora/orchid_roots"
+    },
+    "uw_flora_titan_arum_young": {
+      "textures": "textures/blocks/uw/flora/titan_arum_young"
+    },
+    "uw_flora_titan_arum_bottom": {
+      "textures": "textures/blocks/uw/flora/titan_arum_bottom"
+    },
+    "uw_flora_titan_arum_flower": {
+      "textures": "textures/blocks/uw/flora/titan_arum_flower"
+    },
+    "uw_nest_reptile": {
+      "textures": "textures/blocks/uw/nest_reptile"
+    },
+    "uw_egg_spitter": {
+      "textures": "textures/blocks/uw/egg_spitter"
+    },
+    "uw_burrow_hole": {
+      "textures": "textures/blocks/uw/burrow_hole"
+    },
+    "uw_anemone_rose_bulb": {
+      "textures": "textures/blocks/uw/anemone_rose_bulb"
+    },
+    "uw_anemone_sand": {
+      "textures": "textures/blocks/uw/anemone_sand"
+    },
+    "uw_anemone_sebae": {
+      "textures": "textures/blocks/uw/anemone_sebae"
+    },
+    "uw_flora_orchid_leaves": {
+      "textures": "textures/blocks/uw/flora/orchid_leaves"
+    },
+    "uw_flora_orchid_flower_magenta": {
+      "textures": "textures/blocks/uw/flora/orchid_flower_magenta"
+    },
+    "uw_flora_orchid_flower_purple": {
+      "textures": "textures/blocks/uw/flora/orchid_flower_purple"
+    },
+    "uw_flora_orchid_flower_pink": {
+      "textures": "textures/blocks/uw/flora/orchid_flower_pink"
+    },
+    "uw_flora_orchid_flower_red": {
+      "textures": "textures/blocks/uw/flora/orchid_flower_red"
+    }
+  }
+}

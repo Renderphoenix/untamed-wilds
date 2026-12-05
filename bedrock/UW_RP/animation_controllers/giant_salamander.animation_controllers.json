@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.giant_salamander.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_attack_swallow": "v.anim == 1"
+            }
+          ]
+        },
+        "s_attack_swallow": {
+          "animations": [
+            {
+              "attack_swallow_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

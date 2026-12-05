@@ -1,0 +1,83 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.triggerfish.setup": {
+      "loop": true,
+      "bones": {
+        "main_body": {
+          "rotation": [
+            "(q.is_in_water ? (q.body_x_rotation * 0.017453) : 0) * 57.29578",
+            "((((math.cos((v.limb_swing * 0.5) * 57.29578)) * q.modified_move_speed) * 1.1) + ((math.cos((v.limb_swing * 0.2) * 57.29578)) * 0.6)) * 57.29578",
+            "(q.is_in_water ? 0 : ((!q.is_in_water) ? 1.570796 : 0)) * 57.29578"
+          ]
+        },
+        "body_tail": {
+          "rotation": [
+            0,
+            "((((math.cos(((v.limb_swing * 0.5) + -2.617994) * 57.29578)) * q.modified_move_speed) * 1.1) + ((math.cos(((v.limb_swing * 0.2) + -2.617994) * 57.29578)) * 0.6)) * 57.29578",
+            0
+          ]
+        },
+        "fin_anal": {
+          "rotation": [
+            0,
+            0,
+            "((math.cos(((math.max((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 6, v.limb_swing)) * 0.4) * 57.29578)) * 0.6) * 57.29578"
+          ]
+        },
+        "fin_caudal": {
+          "rotation": [
+            0,
+            "((((math.cos(((v.limb_swing * 0.5) + -5.235988) * 57.29578)) * q.modified_move_speed) * 1.1) + ((math.cos(((v.limb_swing * 0.2) + -5.235988) * 57.29578)) * 0.6)) * 57.29578",
+            0
+          ]
+        },
+        "fin_dorsal_2": {
+          "rotation": [
+            0,
+            0,
+            "(-((math.cos(((math.max((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 6, v.limb_swing)) * 0.4) * 57.29578)) * 0.6)) * 57.29578"
+          ]
+        },
+        "fin_trigger": {
+          "rotation": [
+            "(((q.health < q.max_health) || v.angry) ? 1.057001 : 0) * 57.29578",
+            0,
+            0
+          ]
+        },
+        "head_main": {
+          "scale": [
+            1.1,
+            1,
+            1
+          ]
+        },
+        "fin_pectoral_right": {
+          "rotation": [
+            0,
+            "(-((((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 4) * 0.5) * 57.29578)) * 0.8) * 0.6) + 0.12)) * 57.29578",
+            "(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 4) * 0.5) * 57.29578)) * 0.8) + 0.2) * 57.29578"
+          ],
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        },
+        "fin_pectoral_left": {
+          "rotation": [
+            0,
+            "((((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 4) * 0.5) * 57.29578)) * 0.8) * 0.6) + 0.12) * 57.29578",
+            "(-(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 4) * 0.5) * 57.29578)) * 0.8) + 0.2)) * 57.29578"
+          ],
+          "scale": [
+            0.9091,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

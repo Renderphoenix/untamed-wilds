@@ -1,0 +1,43 @@
+// Per-mob porting table (from the Java renderers, entity registry and entity classes).
+// model/baby/alt: Java model classes; renderMul: extra factor in the renderer's scale();
+// babyScale: factor used for babies when no separate cub model exists (vanilla getScale = 0.5).
+// size: EntityType.sized(w,h); egg: spawn egg colors.
+"use strict";
+module.exports = {
+  tarantula:        { cls: "arthropod.EntityTarantula", model: "ModelTarantula", renderMul: 0.7, shadow: 0.2, size: [0.4, 0.3], egg: [11907221, 2500907], kind: "land", climber: true },
+  king_crab:        { cls: "arthropod.EntityKingCrab", model: "ModelKingCrab", renderMul: 0.7, shadow: 0.2, size: [0.6, 0.5], egg: [7426614, 11374672], kind: "amphibious", bottom: true },
+  butterfly:        { cls: "arthropod.EntityButterfly", model: "ModelButterfly", renderMul: 0.8, shadow: 0, size: [0.6, 0.5], egg: [11817989, 10525486], kind: "flying" },
+  snake:            { cls: "reptile.EntitySnake", model: "ModelSnake", renderMul: 1, shadow: 0, size: [0.95, 0.3], egg: [14198098, 6042917], kind: "land" },
+  softshell_turtle: { cls: "reptile.EntitySoftshellTurtle", model: "ModelTurtleSoftshell", renderMul: 0.8, shadow: 0.4, size: [0.6, 0.3], egg: [8553540, 2500907], kind: "amphibious" },
+  tortoise:         { cls: "reptile.EntityTortoise", model: "ModelTortoise", renderMul: 0.8, shadow: 0.4, size: [0.6, 0.6], egg: [11509620, 7819826], kind: "land" },
+  large_snake:      { cls: "reptile.EntityAnaconda", model: "ModelAnaconda", renderMul: 1, shadow: 0, size: [1.5, 0.6], egg: [6647884, 4335898], kind: "amphibious" },
+  monitor:          { cls: "reptile.EntityMonitor", model: "ModelMonitor", renderMul: 1, shadow: 0, size: [1.3, 0.6], egg: [4340780, 9800806], kind: "amphibious" },
+  giant_clam:       { cls: "mollusk.EntityGiantClam", model: "ModelGiantClam", renderMul: 1, shadow: 1, size: [1, 1], egg: [3435376, 11366716], kind: "sessile" },
+  bear:             { cls: "mammal.EntityBear", model: "ModelBear", baby: "ModelBearCub", renderMul: 1, babyScale: 1, shadow: 1, size: [1.3, 1.3], egg: [2102027, 5655621], kind: "land" },
+  big_cat:          { cls: "mammal.EntityBigCat", model: "ModelBigCat", baby: "ModelBigCatCub", renderMul: 1, babyScale: 1, shadow: 1, size: [1.2, 1], egg: [12951365, 3682593], kind: "land" },
+  hippo:            { cls: "mammal.EntityHippo", model: "ModelHippo", baby: "ModelHippoCalf", renderMul: 1, babyScale: 1, shadow: 1, size: [1.8, 1.8], egg: [4602417, 9791329], kind: "amphibious" },
+  aardvark:         { cls: "mammal.EntityAardvark", model: "ModelAardvark", renderMul: 1, shadow: 0.6, size: [0.9, 0.9], egg: [4602417, 9791329], kind: "land" },
+  rhino:            { cls: "mammal.EntityRhino", model: "ModelRhino", baby: "ModelRhinoCalf", renderMul: 1, babyScale: 1, shadow: 1, size: [2, 1.8], egg: [7894646, 6707542], kind: "land" },
+  hyena:            { cls: "mammal.EntityHyena", model: "ModelHyena", renderMul: 1, shadow: 0.6, size: [0.9, 1.1], egg: [7104599, 9931110], kind: "land" },
+  boar:             { cls: "mammal.EntityBoar", model: "ModelBoar", baby: "ModelBoarPiglet", alt: { model: "ModelWarthog", flag: "isWarthog" }, renderMul: 1, babyScale: 0.8, shadow: 0.6, size: [1.2, 1.2], egg: [5258282, 6313033], kind: "land" },
+  bison:            { cls: "mammal.EntityBison", model: "ModelBison", baby: "ModelBisonCalf", renderMul: 1, babyScale: 1, shadow: 0.6, size: [1.7, 1.6], egg: [8674091, 4797482], kind: "land" },
+  camel:            { cls: "mammal.EntityCamel", model: "ModelCamel", baby: "ModelCamelCalf", renderMul: 1, babyScale: 0.7, shadow: 0.9, size: [1.8, 2], egg: [14727561, 9923389], kind: "land" },
+  manatee:          { cls: "mammal.EntityManatee", model: "ModelManatee", renderMul: 1, shadow: 1, size: [1.8, 2], egg: [4866112, 7894646], kind: "water", breathesAir: true },
+  baleen_whale:     { cls: "mammal.EntityBaleenWhale", model: "ModelBaleenWhale", renderMul: 1, shadow: 1, size: [2.6, 1.6], egg: [1184798, 5988712], kind: "water", breathesAir: true },
+  opossum:          { cls: "mammal.EntityOpossum", model: "ModelOpossum", renderMul: 1, shadow: 0.4, size: [0.9, 0.9], egg: [11248283, 3684149], kind: "land" },
+  wildebeest:       { cls: "mammal.EntityWildebeest", model: "ModelWildebeest", baby: "ModelWildebeestCalf", renderMul: 1, babyScale: 1, shadow: 0.6, size: [1.2, 1.2], egg: [7959647, 3815213], kind: "land" },
+  sunfish:          { cls: "fish.EntitySunfish", model: "ModelSunfish", renderMul: 1, shadow: 1, size: [1.6, 1.6], egg: [2905179, 11981011], kind: "water" },
+  trevally:         { cls: "fish.EntityTrevally", model: "ModelTrevally", renderMul: 0.8, shadow: 0.5, size: [0.8, 0.8], egg: [10859695, 13147415], kind: "water", school: true },
+  arowana:          { cls: "fish.EntityArowana", model: "ModelArowana", renderMul: 0.8, shadow: 0.5, size: [0.6, 0.6], egg: [6577221, 11706194], kind: "water" },
+  shark:            { cls: "fish.EntityShark", model: "ModelShark", renderMul: 1, shadow: 1, size: [1.8, 1.3], egg: [7033154, 11579555], kind: "water" },
+  football_fish:    { cls: "fish.EntityFootballFish", model: "ModelFootballFish", renderMul: 0.8, shadow: 0.6, size: [0.8, 0.8], egg: [5461356, 3092535], kind: "water", glow: true },
+  whale_shark:      { cls: "fish.EntityWhaleShark", model: "ModelWhaleShark", renderMul: 1, shadow: 1, size: [2.6, 1.6], egg: [2237478, 8289668], kind: "water" },
+  triggerfish:      { cls: "fish.EntityTriggerfish", model: "ModelTriggerfish", renderMul: 0.8, renderMulZ: 1.1, shadow: 0.5, size: [0.8, 0.8], egg: [2034201, 16563456], kind: "water" },
+  catfish:          { cls: "fish.EntityCatfish", model: "ModelCatfish", renderMul: 0.8, shadow: 0.5, size: [0.8, 0.8], egg: [5527907, 3812387], kind: "water", bottom: true },
+  spadefish:        { cls: "fish.EntitySpadefish", model: "ModelSpadefish", renderMul: 0.8, shadow: 0.5, size: [0.8, 0.8], egg: [5527907, 3812387], kind: "water", school: true },
+  sawfish:          { cls: "fish.EntitySawfish", model: "ModelSawfish", renderMul: 1, shadow: 1, size: [1.8, 0.8], egg: [11579555, 6776152], kind: "water", bottom: true },
+  terror_bird:      { cls: "bird.EntityTerrorBird", model: "ModelTerrorBird", renderMul: 1, shadow: 0.7, size: [0.9, 1.4], egg: [3812387, 7033154], kind: "land" },
+  giant_salamander: { cls: "amphibian.EntityGiantSalamander", model: "ModelGiantSalamander", renderMul: 1, shadow: 0.4, size: [1, 0.6], egg: [3812387, 7033154], kind: "amphibious" },
+  newt:             { cls: "amphibian.EntityNewt", model: "ModelNewt", renderMul: 1, shadow: 0.2, size: [0.6, 0.3], egg: [2302755, 16747776], kind: "amphibious" },
+  spitter:          { cls: "relict.EntitySpitter", model: "MonsterSpitter", baby: "MonsterSpitterLarva", renderMul: 1, babyScale: 1, shadow: 1, size: [1.3, 1.3], egg: [3814494, 11756768], kind: "land" },
+};

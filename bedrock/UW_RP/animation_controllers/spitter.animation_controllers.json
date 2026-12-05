@@ -1,0 +1,110 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.spitter.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_attack_maul_right": "v.anim == 3"
+            },
+            {
+              "s_attack_maul_left": "v.anim == 2"
+            },
+            {
+              "s_attack_spit": "v.anim == 4"
+            },
+            {
+              "s_idle_watch": "v.anim == 6"
+            },
+            {
+              "s_idle_talk": "v.anim == 5"
+            },
+            {
+              "s_animation_eat": "v.anim == 1"
+            }
+          ]
+        },
+        "s_attack_maul_right": {
+          "animations": [
+            {
+              "attack_maul_right_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 3"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_maul_left": {
+          "animations": [
+            {
+              "attack_maul_left_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 2"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_spit": {
+          "animations": [
+            {
+              "attack_spit_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 4"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_idle_watch": {
+          "animations": [
+            {
+              "idle_watch_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 6"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_idle_talk": {
+          "animations": [
+            {
+              "idle_talk_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 5"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_animation_eat": {
+          "animations": [
+            {
+              "animation_eat_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

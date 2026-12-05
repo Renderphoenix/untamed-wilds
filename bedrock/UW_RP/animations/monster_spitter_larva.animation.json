@@ -1,0 +1,114 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.monster_spitter_larva.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            "(((q.is_in_water && (!q.is_on_ground)) ? (((math.clamp(q.body_x_rotation - 10, -25, 25)) * 3.141593) / 180) : 0) + ((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? (-(((math.cos(((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) + 0.5) * 57.29578)) * 0.5) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0)) * 57.29578",
+            0,
+            "(((v.sleep_progress > 0)) ? ((v.sleep_progress * -1.502554) / 40) : 0) * 57.29578"
+          ],
+          "position": [
+            "-(((v.sleep_progress > 0)) ? ((v.sleep_progress * -4) / 40) : 0)",
+            "-(((q.is_in_water && (!q.is_on_ground)) ? (((23 + ((((math.sin(((((q.life_time * 20)) / 20) * 0.96) * 57.29578)) * 2) * 0.03) - 0.06)) + 4) - 23) : ((((math.sin(((((q.life_time * 20)) / 20) * 0.96) * 57.29578)) * 2) * 0.03) - 0.06)) + ((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.5) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.5)) : 0))",
+            "((v.sleep_progress > 0)) ? ((v.sleep_progress * -5) / 40) : 0"
+          ],
+          "scale": [
+            "1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08)",
+            "1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06)",
+            1
+          ]
+        },
+        "head_snout": {
+          "rotation": [
+            "((!v.sleeping) ? ((q.target_x_rotation / 57.29578) / 2) : 0) * 57.29578",
+            "((!v.sleeping) ? ((q.target_y_rotation / 57.29578) / 2) : 0) * 57.29578",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "leg_left_lower": {
+          "rotation": [
+            "((((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? (-((math.cos(((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) + 2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? (-((math.cos(((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) + 3.4) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0)) + (((v.sit_progress > 0)) ? ((v.sit_progress * -1.092576) / 40) : 0)) * 57.29578",
+            "(((v.sleep_progress > 0)) ? ((v.sleep_progress * 0.227591) / 40) : 0) * 57.29578",
+            "((((v.sit_progress > 0)) ? ((v.sit_progress * -0.064403) / 40) : 0) + (((v.sleep_progress > 0)) ? ((v.sleep_progress * 0.664098) / 40) : 0)) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((((math.sin((((-((q.life_time * 20))) / 20) * 0.96) * 57.29578)) * 2) * 0.03) - 0.06) + ((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0)) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0))",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "leg_right_lower": {
+          "rotation": [
+            "((((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? (-((math.cos(((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) + 1.4) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? (-((math.cos(((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) + 1) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0)) + (((v.sit_progress > 0)) ? ((v.sit_progress * -1.092576) / 40) : 0)) * 57.29578",
+            0,
+            "(((v.sit_progress > 0)) ? ((v.sit_progress * 0.064403) / 40) : 0) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((((math.sin((((-((q.life_time * 20))) / 20) * 0.96) * 57.29578)) * 2) * 0.03) - 0.06) + ((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0)) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0))",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "arm_right_lower": {
+          "rotation": [
+            "((((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? (-((math.cos((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? (-((math.cos((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0)) + (((v.sit_progress > 0)) ? ((v.sit_progress * -1.365895) / 40) : 0)) * 57.29578",
+            0,
+            "(((v.sit_progress > 0)) ? ((v.sit_progress * -0.01693) / 40) : 0) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((((math.sin((((-((q.life_time * 20))) / 20) * 0.96) * 57.29578)) * 2) * 0.03) - 0.06) + ((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0)) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0))",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "arm_left_lower": {
+          "rotation": [
+            "((((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? (-((math.cos(((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) + 0.6) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? (-((math.cos(((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) + 2.4) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5))) : 0)) + (((v.sit_progress > 0)) ? ((v.sit_progress * -1.365895) / 40) : 0)) * 57.29578",
+            "(((v.sleep_progress > 0)) ? ((v.sleep_progress * -0.091106) / 40) : 0) * 57.29578",
+            "((((v.sit_progress > 0)) ? ((v.sit_progress * 0.01693) / 40) : 0) + (((v.sleep_progress > 0)) ? ((v.sleep_progress * 0.956094) / 40) : 0)) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((((((math.sin((((-((q.life_time * 20))) / 20) * 0.96) * 57.29578)) * 2) * 0.03) - 0.06) + ((!v.sleeping && (!v.sitting && (!q.has_rider && ((v.speed > 0.1) || v.angry)))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0)) + ((!v.sleeping && (!v.sitting && (!q.has_rider && (!(v.speed > 0.1) && (!v.angry))))) ? ((((math.sin((((!q.is_in_water || q.is_on_ground) ? (v.limb_swing * 0.5) : (((q.life_time * 20)) / 3)) * 1.2) * 57.29578)) * ((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5)) * 0.8) - (((!q.is_in_water || q.is_on_ground) ? (math.min(0.6, q.modified_move_speed * 2)) : 0.5) * 0.8)) : 0))",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        },
+        "back_sail": {
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.06), 0.0001))",
+            1
+          ]
+        }
+      }
+    }
+  }
+}

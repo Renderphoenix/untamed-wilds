@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.snake.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_animation_tongue": "v.anim == 1"
+            }
+          ]
+        },
+        "s_animation_tongue": {
+          "animations": [
+            {
+              "animation_tongue_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:cage_trap"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "xyx",
+      "# #",
+      "x#x"
+    ],
+    "key": {
+      "#": {
+        "tag": "minecraft:planks"
+      },
+      "x": {
+        "item": "minecraft:iron_bars"
+      },
+      "y": {
+        "item": "minecraft:trapdoor"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_bars"
+      }
+    ],
+    "result": {
+      "item": "uw:trap_cage",
+      "count": 1
+    }
+  }
+}

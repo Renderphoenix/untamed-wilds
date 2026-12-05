@@ -1,0 +1,78 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.terror_bird.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_idle_talk": "v.anim == 4"
+            },
+            {
+              "s_attack_peck": "v.anim == 2"
+            },
+            {
+              "s_attack_kick": "v.anim == 1"
+            },
+            {
+              "s_idle_graze": "v.anim == 3"
+            }
+          ]
+        },
+        "s_idle_talk": {
+          "animations": [
+            {
+              "idle_talk_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 4"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_peck": {
+          "animations": [
+            {
+              "attack_peck_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 2"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_kick": {
+          "animations": [
+            {
+              "attack_kick_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_idle_graze": {
+          "animations": [
+            {
+              "idle_graze_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 3"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

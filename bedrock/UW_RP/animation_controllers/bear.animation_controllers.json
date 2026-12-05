@@ -1,0 +1,142 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.bear.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_attack_maul": "v.anim == 4"
+            },
+            {
+              "s_attack_bite": "v.anim == 3"
+            },
+            {
+              "s_attack_swipe": "v.anim == 6"
+            },
+            {
+              "s_attack_pound": "v.anim == 5"
+            },
+            {
+              "s_animation_roar": "v.anim == 2"
+            },
+            {
+              "s_idle_stand": "v.anim == 7"
+            },
+            {
+              "s_idle_talk": "v.anim == 8"
+            },
+            {
+              "s_animation_eat": "v.anim == 1"
+            }
+          ]
+        },
+        "s_attack_maul": {
+          "animations": [
+            {
+              "attack_maul_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 4"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_bite": {
+          "animations": [
+            {
+              "attack_bite_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 3"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_swipe": {
+          "animations": [
+            {
+              "attack_swipe_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 6"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_pound": {
+          "animations": [
+            {
+              "attack_pound_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 5"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_animation_roar": {
+          "animations": [
+            {
+              "animation_roar_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 2"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_idle_stand": {
+          "animations": [
+            {
+              "idle_stand_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 7"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_idle_talk": {
+          "animations": [
+            {
+              "idle_talk_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 8"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_animation_eat": {
+          "animations": [
+            {
+              "animation_eat_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

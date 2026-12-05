@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:leather_from_snake_skin"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "uw:material_snake_skin"
+      }
+    },
+    "unlock": [
+      {
+        "item": "uw:material_snake_skin"
+      }
+    ],
+    "result": {
+      "item": "minecraft:leather",
+      "count": 1
+    }
+  }
+}

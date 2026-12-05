@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "uw:cooked_pachyderm_meat"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": {
+      "item": "uw:food_pachyderm_raw"
+    },
+    "output": "uw:food_pachyderm_cooked"
+  }
+}

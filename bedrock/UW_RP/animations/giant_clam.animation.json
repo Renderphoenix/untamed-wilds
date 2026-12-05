@@ -1,0 +1,41 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.giant_clam.setup": {
+      "loop": true,
+      "bones": {
+        "mantle": {
+          "scale": [
+            "1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08)",
+            "1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.08)",
+            1
+          ]
+        },
+        "shell_1": {
+          "rotation": [
+            "((-(((math.cos((((((q.life_time * 20)) / 20) * 0.2) + 0.5) * 57.29578)) * 0.1) * 0.5)) + ((v.close_progress * -0.36425) / 200)) * 57.29578",
+            0,
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.08), 0.0001))",
+            1
+          ]
+        },
+        "shell_2": {
+          "rotation": [
+            "((((math.cos((((((q.life_time * 20)) / 20) * 0.2) + 0.5) * 57.29578)) * 0.1) * 0.5) + ((v.close_progress * 0.36425) / 200)) * 57.29578",
+            0,
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.08), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.08), 0.0001))",
+            1
+          ]
+        }
+      }
+    }
+  }
+}

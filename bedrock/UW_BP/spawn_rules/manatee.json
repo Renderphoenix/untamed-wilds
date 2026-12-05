@@ -1,0 +1,173 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:spawn_rules": {
+    "description": {
+      "identifier": "uw:manatee",
+      "population_control": "water_animal"
+    },
+    "conditions": [
+      {
+        "minecraft:weight": {
+          "default": 4
+        },
+        "minecraft:herd": {
+          "min_size": 2,
+          "max_size": 4
+        },
+        "minecraft:biome_filter": {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "value": "jungle"
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "cold"
+                },
+                {
+                  "test": "has_biome_tag",
+                  "value": "ocean"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "deep"
+                }
+              ]
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "lukewarm"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "deep"
+                }
+              ]
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "mangrove_swamp"
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "warm"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "beach"
+                },
+                {
+                  "test": "has_biome_tag",
+                  "value": "deep"
+                }
+              ]
+            }
+          ]
+        },
+        "minecraft:spawns_underwater": {},
+        "minecraft:distance_filter": {
+          "min": 24,
+          "max": 64
+        },
+        "minecraft:height_filter": {
+          "min": 30,
+          "max": 64
+        },
+        "minecraft:density_limit": {
+          "underwater": 3
+        }
+      },
+      {
+        "minecraft:weight": {
+          "default": 1
+        },
+        "minecraft:herd": {
+          "min_size": 1,
+          "max_size": 3
+        },
+        "minecraft:biome_filter": {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "value": "jungle"
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "cold"
+                },
+                {
+                  "test": "has_biome_tag",
+                  "value": "ocean"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "deep"
+                }
+              ]
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "lukewarm"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "deep"
+                }
+              ]
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "mangrove_swamp"
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "warm"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "beach"
+                },
+                {
+                  "test": "has_biome_tag",
+                  "value": "deep"
+                }
+              ]
+            }
+          ]
+        },
+        "minecraft:spawns_underwater": {},
+        "minecraft:distance_filter": {
+          "min": 24,
+          "max": 64
+        },
+        "minecraft:density_limit": {
+          "underwater": 3
+        }
+      }
+    ]
+  }
+}

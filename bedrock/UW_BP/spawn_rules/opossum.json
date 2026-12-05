@@ -1,0 +1,98 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:spawn_rules": {
+    "description": {
+      "identifier": "uw:opossum",
+      "population_control": "animal"
+    },
+    "conditions": [
+      {
+        "minecraft:weight": {
+          "default": 2
+        },
+        "minecraft:herd": {
+          "min_size": 1,
+          "max_size": 2
+        },
+        "minecraft:biome_filter": {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "value": "birch"
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "cherry_grove"
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "dappled_forest"
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "flower_forest"
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "oak_forest"
+            },
+            {
+              "all_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "hills"
+                },
+                {
+                  "test": "has_biome_tag",
+                  "value": "forest"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "has_biome_tag",
+                  "value": "taiga"
+                }
+              ]
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "pale_garden"
+            },
+            {
+              "test": "has_biome_tag",
+              "value": "roofed"
+            }
+          ]
+        },
+        "minecraft:spawns_on_surface": {},
+        "minecraft:spawns_on_block_filter": [
+          "minecraft:grass_block",
+          "minecraft:sand",
+          "minecraft:red_sand",
+          "minecraft:podzol",
+          "minecraft:snow",
+          "minecraft:dirt",
+          "minecraft:coarse_dirt",
+          "minecraft:mud",
+          "minecraft:moss_block",
+          "minecraft:mycelium",
+          "minecraft:hardened_clay",
+          "minecraft:stained_hardened_clay",
+          "minecraft:gravel",
+          "minecraft:stone",
+          "minecraft:ice",
+          "minecraft:packed_ice",
+          "minecraft:snow_layer"
+        ],
+        "minecraft:brightness_filter": {
+          "min": 7,
+          "max": 15,
+          "adjust_for_weather": false
+        },
+        "minecraft:density_limit": {
+          "surface": 4
+        }
+      }
+    ]
+  }
+}

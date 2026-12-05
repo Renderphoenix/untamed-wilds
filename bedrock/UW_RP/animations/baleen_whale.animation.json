@@ -1,0 +1,122 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.baleen_whale.setup": {
+      "loop": true,
+      "bones": {
+        "main_body": {
+          "rotation": [
+            "(q.is_in_water ? ((math.clamp(q.body_x_rotation, -20, 20)) * 0.017453) : (q.target_x_rotation * 0.017453)) * 57.29578",
+            "(q.is_in_water ? 0 : (q.target_y_rotation * 0.017453)) * 57.29578",
+            0
+          ],
+          "scale": [
+            "1 + ((0.1 * v.gulp_progress) / 50)",
+            "1 + ((0.1 * v.gulp_progress) / 50)",
+            1
+          ]
+        },
+        "main_head": {
+          "scale": [
+            "1.02 / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            "1 / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            1
+          ]
+        },
+        "head_jaw_1": {
+          "rotation": [
+            "((v.gulp_progress * 1.138304) / 50) * 57.29578",
+            0,
+            0
+          ],
+          "scale": [
+            0.9902,
+            "1 + ((0.3 * v.gulp_progress) / 50)",
+            1
+          ]
+        },
+        "head_jaw_2": {
+          "position": [
+            0,
+            "-((v.gulp_progress * 2) / 50)",
+            "(v.gulp_progress * 10) / 50"
+          ],
+          "scale": [
+            0.9901,
+            "1 / (math.max(1 + ((0.3 * v.gulp_progress) / 50), 0.0001))",
+            "1 + ((0.3 * v.gulp_progress) / 50)"
+          ]
+        },
+        "head_mouth_top": {
+          "scale": [
+            0.9902,
+            1,
+            1
+          ]
+        },
+        "head_mouth_top_1": {
+          "scale": [
+            0.9901,
+            1,
+            1
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            0,
+            "((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -40, 40)) * 0.017453) * 57.29578",
+            0
+          ],
+          "scale": [
+            "(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.04)) / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            "(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.04)) / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            1
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            0,
+            "((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -40, 40)) * 0.017453) * 57.29578",
+            0
+          ],
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.04), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.04), 0.0001))",
+            1
+          ]
+        },
+        "fin_dorsal": {
+          "scale": [
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 20) * 57.29578)) * 0.04), 0.0001))",
+            "1 / (math.max(1 + ((math.sin((((q.life_time * 20)) / 16) * 57.29578)) * 0.04), 0.0001))",
+            1
+          ]
+        },
+        "fin_right": {
+          "rotation": [
+            0,
+            0,
+            "(-(((math.cos((v.limb_swing * 0.18) * 57.29578)) * 0.6) * q.modified_move_speed)) * 57.29578"
+          ],
+          "scale": [
+            "(((q.variant == 3)) ? 1.7 : 1) / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            "1 / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            1
+          ]
+        },
+        "fin_left": {
+          "rotation": [
+            0,
+            0,
+            "(((math.cos((v.limb_swing * 0.18) * 57.29578)) * 0.6) * q.modified_move_speed) * 57.29578"
+          ],
+          "scale": [
+            "(((q.variant == 3)) ? 1.7 : 1) / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            "1 / (math.max(1 + ((0.1 * v.gulp_progress) / 50), 0.0001))",
+            1
+          ]
+        }
+      }
+    }
+  }
+}

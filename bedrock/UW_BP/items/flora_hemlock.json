@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:flora_hemlock",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_block_hemlock",
+      "minecraft:display_name": {
+        "value": "item.uw.flora_hemlock.name"
+      },
+      "minecraft:block_placer": {
+        "block": "uw:flora_hemlock",
+        "replace_block_item": true
+      }
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "uw:flora_zimbabwe_aloe",
+      "menu_category": {
+        "category": "none"
+      },
+      "states": {
+        "uw:age": {
+          "values": {
+            "min": 0,
+            "max": 5
+          }
+        },
+        "uw:stage": {
+          "values": {
+            "min": 0,
+            "max": 1
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.uw.aloe_sapling",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "uw_flora_aloe_stem_2",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        },
+        "t1": {
+          "texture": "uw_flora_aloe_leaves",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        },
+        "t2": {
+          "texture": "uw_flora_aloe_trunk",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -5,
+          0,
+          -5
+        ],
+        "size": [
+          10,
+          16,
+          10
+        ]
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "up"
+            ],
+            "block_filter": [
+              "minecraft:dirt",
+              "minecraft:grass_block",
+              "minecraft:podzol",
+              "minecraft:coarse_dirt",
+              "minecraft:mycelium",
+              {
+                "tags": "q.any_tag('dirt','grass')"
+              },
+              "uw:flora_zimbabwe_aloe"
+            ]
+          }
+        ]
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 60,
+        "destroy_chance_modifier": 100
+      },
+      "uw:aloe": {},
+      "minecraft:loot": "loot_tables/uw/blocks/flora_zimbabwe_aloe.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('uw:age') == 0 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 0 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_flower",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_flowers",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 1 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_trunk",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_trunk",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 1 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_flower",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_flowers",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 2 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_trunk",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_trunk",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 2 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_flower",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_flowers",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 3 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_stem_bottom",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_stem_2",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_aloe_trunk",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 3 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_flower",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_flowers",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 4 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_stem_middle",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_stem_1",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_aloe_trunk",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 4 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_flower",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_flowers",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 5 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_stem_top",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_stem_1",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_aloe_leaves",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t2": {
+              "texture": "uw_flora_aloe_trunk",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 5 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.aloe_flower",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_aloe_flowers",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:collision_box": false
+        }
+      }
+    ]
+  }
+}

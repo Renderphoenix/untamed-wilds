@@ -1,0 +1,45 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.manatee.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            "((q.is_in_water ? (q.body_x_rotation * 0.017453) : 0) + (-(((math.cos(((((q.life_time * 20)) - (((q.life_time * 20)) / 20)) * 0.12) * 57.29578)) * 0.12) * (math.max(0.4, q.modified_move_speed))))) * 57.29578",
+            0,
+            "(((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 7)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 7)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 7)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -20, 20)) * 0.017453) * 0.3) * 57.29578"
+          ]
+        },
+        "body_tail_1": {
+          "rotation": [
+            "(-(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 20)) * 0.12) + 1.2) * 57.29578)) * 0.36) * (math.max(0.4, q.modified_move_speed)))) * 57.29578",
+            "(((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 15)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -40, 40)) * 0.017453) * 0.3) * 57.29578",
+            0
+          ]
+        },
+        "body_tail_2": {
+          "rotation": [
+            "(-(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 20)) * 0.12) + 2.4) * 57.29578)) * 0.36) * (math.max(0.4, q.modified_move_speed)))) * 57.29578",
+            "(((math.clamp((!((math.abs(((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0)))) > 180)) ? (((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0))) : (360 - (math.abs(((q.body_y_rotation - v.yaw_rate * 17)) - ((q.body_y_rotation - v.yaw_rate * 0))))), -40, 40)) * 0.017453) * 0.3) * 57.29578",
+            0
+          ]
+        },
+        "body_tail_3": {
+          "rotation": [
+            "(-(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 20)) * 0.12) + 3.6) * 57.29578)) * 0.24) * (math.max(0.4, q.modified_move_speed)))) * 57.29578",
+            0,
+            0
+          ]
+        },
+        "head_snout_2": {
+          "scale": [
+            "v.eating ? ((1 + ((math.sin((((q.life_time * 20)) / 6) * 57.29578)) * 0.08)) + ((math.sin((((q.life_time * 20)) / 2) * 57.29578)) * 0.1)) : 1",
+            "v.eating ? (1 + ((math.sin((((q.life_time * 20)) / 8) * 57.29578)) * 0.04)) : 1",
+            1
+          ]
+        }
+      }
+    }
+  }
+}

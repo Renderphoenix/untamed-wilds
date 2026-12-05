@@ -1,0 +1,962 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "uw:big_cat",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "properties": {
+        "uw:init": {
+          "type": "bool",
+          "default": false
+        },
+        "uw:skin": {
+          "type": "int",
+          "range": [
+            0,
+            120
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "uw:gender": {
+          "type": "int",
+          "range": [
+            0,
+            1
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "uw:size": {
+          "type": "float",
+          "range": [
+            0.1,
+            4.0
+          ],
+          "default": 1.0,
+          "client_sync": true
+        },
+        "uw:sleeping": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "uw:sitting": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "uw:angry": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "uw:anim": {
+          "type": "int",
+          "range": [
+            0,
+            32
+          ],
+          "default": 0,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "uw:asleep": {
+        "minecraft:movement": {
+          "value": 0
+        },
+        "minecraft:underwater_movement": {
+          "value": 0
+        },
+        "minecraft:behavior.random_stroll": {
+          "priority": 99,
+          "speed_multiplier": 0,
+          "interval": 100000
+        },
+        "minecraft:behavior.random_look_around": {
+          "priority": 99
+        },
+        "minecraft:behavior.look_at_player": {
+          "priority": 99,
+          "look_distance": 0,
+          "probability": 0
+        }
+      },
+      "uw:sitting": {
+        "minecraft:movement": {
+          "value": 0
+        },
+        "minecraft:underwater_movement": {
+          "value": 0
+        }
+      },
+      "uw:baby": {
+        "minecraft:is_baby": {},
+        "minecraft:ageable": {
+          "duration": 9600,
+          "feed_items": [
+            "minecraft:beef",
+            "minecraft:porkchop",
+            "minecraft:chicken",
+            "minecraft:rabbit"
+          ],
+          "grow_up": {
+            "event": "minecraft:ageable_grow_up",
+            "target": "self"
+          }
+        },
+        "minecraft:behavior.follow_parent": {
+          "priority": 4,
+          "speed_multiplier": 1.25
+        },
+        "minecraft:collision_box": {
+          "width": 0.6,
+          "height": 0.5
+        }
+      },
+      "uw:adult": {
+        "minecraft:experience_reward": {
+          "on_bred": "Math.Random(1,7)",
+          "on_death": "query.last_hit_by_player ? Math.Random(1,3) : 0"
+        }
+      },
+      "uw:species_0": {
+        "minecraft:variant": {
+          "value": 0
+        },
+        "minecraft:health": {
+          "value": 45,
+          "max": 45
+        },
+        "minecraft:collision_box": {
+          "width": 1.32,
+          "height": 1.1
+        },
+        "minecraft:attack": {
+          "damage": 9
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:beef"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_1": {
+        "minecraft:variant": {
+          "value": 1
+        },
+        "minecraft:health": {
+          "value": 40,
+          "max": 40
+        },
+        "minecraft:collision_box": {
+          "width": 1.08,
+          "height": 0.9
+        },
+        "minecraft:attack": {
+          "damage": 8
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:porkchop"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_2": {
+        "minecraft:variant": {
+          "value": 2
+        },
+        "minecraft:health": {
+          "value": 40,
+          "max": 40
+        },
+        "minecraft:collision_box": {
+          "width": 1.08,
+          "height": 0.9
+        },
+        "minecraft:attack": {
+          "damage": 7
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:porkchop"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_3": {
+        "minecraft:variant": {
+          "value": 3
+        },
+        "minecraft:health": {
+          "value": 40,
+          "max": 40
+        },
+        "minecraft:collision_box": {
+          "width": 1.2,
+          "height": 1
+        },
+        "minecraft:attack": {
+          "damage": 8
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:beef"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_4": {
+        "minecraft:variant": {
+          "value": 4
+        },
+        "minecraft:health": {
+          "value": 25,
+          "max": 25
+        },
+        "minecraft:collision_box": {
+          "width": 0.96,
+          "height": 0.8
+        },
+        "minecraft:attack": {
+          "damage": 6
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:chicken"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_5": {
+        "minecraft:variant": {
+          "value": 5
+        },
+        "minecraft:health": {
+          "value": 30,
+          "max": 30
+        },
+        "minecraft:collision_box": {
+          "width": 0.96,
+          "height": 0.8
+        },
+        "minecraft:attack": {
+          "damage": 6
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:rabbit"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_6": {
+        "minecraft:variant": {
+          "value": 6
+        },
+        "minecraft:health": {
+          "value": 40,
+          "max": 40
+        },
+        "minecraft:collision_box": {
+          "width": 1.2,
+          "height": 1
+        },
+        "minecraft:attack": {
+          "damage": 9
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:beef"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_7": {
+        "minecraft:variant": {
+          "value": 7
+        },
+        "minecraft:health": {
+          "value": 30,
+          "max": 30
+        },
+        "minecraft:collision_box": {
+          "width": 0.96,
+          "height": 0.8
+        },
+        "minecraft:attack": {
+          "damage": 8
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:beef"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      },
+      "uw:species_8": {
+        "minecraft:variant": {
+          "value": 8
+        },
+        "minecraft:health": {
+          "value": 40,
+          "max": 40
+        },
+        "minecraft:collision_box": {
+          "width": 1.32,
+          "height": 1.1
+        },
+        "minecraft:attack": {
+          "damage": 9
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "love_filters": {
+            "test": "is_baby",
+            "subject": "self",
+            "value": false
+          },
+          "breeds_with": {
+            "mate_type": "uw:big_cat",
+            "baby_type": "uw:big_cat",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          },
+          "breed_items": [
+            "minecraft:porkchop"
+          ],
+          "mutation_factor": {
+            "variant": 0
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "uw",
+          "uw_big_cat",
+          "mob",
+          "animal",
+          "uw_eco_7"
+        ]
+      },
+      "minecraft:health": {
+        "value": 40,
+        "max": 40
+      },
+      "minecraft:attack": {
+        "damage": 8
+      },
+      "minecraft:collision_box": {
+        "width": 1.2,
+        "height": 1
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:nameable": {},
+      "minecraft:leashable": {},
+      "minecraft:conditional_bandwidth_optimization": {},
+      "minecraft:follow_range": {
+        "value": 32,
+        "max": 32
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.8
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/uw/big_cat.json"
+      },
+      "minecraft:experience_reward": {
+        "on_bred": "Math.Random(1,7)",
+        "on_death": "query.last_hit_by_player ? Math.Random(1,3) : 0"
+      },
+      "minecraft:hurt_on_condition": {
+        "damage_conditions": [
+          {
+            "filters": {
+              "test": "in_lava",
+              "subject": "self"
+            },
+            "cause": "lava",
+            "damage_per_tick": 4
+          }
+        ]
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {
+          "min_distance": 54,
+          "max_distance": 128
+        },
+        "filters": {
+          "all_of": [
+            {
+              "test": "is_persistent",
+              "value": false
+            },
+            {
+              "test": "is_baby",
+              "value": false
+            },
+            {
+              "test": "has_component",
+              "operator": "!=",
+              "value": "minecraft:is_tamed"
+            }
+          ]
+        }
+      },
+      "minecraft:movement": {
+        "value": 0.16
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:navigation.walk": {
+        "can_path_over_water": false,
+        "avoid_water": true,
+        "avoid_damage_blocks": true,
+        "can_open_doors": false
+      },
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0
+      },
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 2,
+        "speed_multiplier": 2.3,
+        "track_target": true,
+        "require_complete_path": false,
+        "reach_multiplier": 1.5
+      },
+      "minecraft:behavior.avoid_mob_type": {
+        "priority": 3,
+        "entity_types": [
+          {
+            "filters": {
+              "any_of": [
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_9"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_10"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_11"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_12"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_big_cat"
+                }
+              ]
+            },
+            "max_dist": 16,
+            "walk_speed_multiplier": 1.2,
+            "sprint_speed_multiplier": 1.6
+          }
+        ]
+      },
+      "minecraft:behavior.breed": {
+        "priority": 4,
+        "speed_multiplier": 1
+      },
+      "minecraft:behavior.follow_parent": {
+        "priority": 4,
+        "speed_multiplier": 1.25
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 5,
+        "speed_multiplier": 1,
+        "interval": 120
+      },
+      "minecraft:behavior.look_at_entity": {
+        "priority": 6,
+        "look_distance": 10,
+        "filters": {
+          "test": "is_family",
+          "subject": "other",
+          "value": "mob"
+        }
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 6,
+        "look_distance": 10,
+        "probability": 0.02
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 7
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1,
+        "alert_same_type": true,
+        "hurt_owner": false
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 4,
+        "must_see": true,
+        "reselect_targets": true,
+        "within_radius": 32,
+        "attack_interval": 30,
+        "must_see_forget_duration": 5,
+        "entity_types": [
+          {
+            "filters": {
+              "any_of": [
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_1"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_2"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_3"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_4"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_5"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_eco_6"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "chicken"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "rabbit"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "pig"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "sheep"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "cow"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "goat"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "llama"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "horse"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "donkey"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "fox"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "turtle"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "villager"
+                }
+              ],
+              "none_of": [
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "uw_big_cat"
+                },
+                {
+                  "test": "is_baby",
+                  "subject": "self"
+                }
+              ]
+            },
+            "max_dist": 32
+          }
+        ]
+      },
+      "minecraft:behavior.tempt": {
+        "priority": 4,
+        "speed_multiplier": 1.1,
+        "items": [
+          "minecraft:beef",
+          "minecraft:porkchop",
+          "minecraft:chicken",
+          "minecraft:rabbit"
+        ],
+        "can_tempt_vertically": false
+      },
+      "minecraft:breedable": {
+        "require_tame": false,
+        "breeds_with": {
+          "mate_type": "uw:big_cat",
+          "baby_type": "uw:big_cat",
+          "breed_event": {
+            "event": "minecraft:entity_born",
+            "target": "baby"
+          }
+        },
+        "breed_items": [
+          "minecraft:beef",
+          "minecraft:porkchop",
+          "minecraft:chicken",
+          "minecraft:rabbit"
+        ],
+        "mutation_factor": {
+          "variant": 0
+        }
+      }
+    },
+    "events": {
+      "uw:sleep": {
+        "add": {
+          "component_groups": [
+            "uw:asleep"
+          ]
+        },
+        "set_property": {
+          "uw:sleeping": true
+        }
+      },
+      "uw:wake": {
+        "remove": {
+          "component_groups": [
+            "uw:asleep"
+          ]
+        },
+        "set_property": {
+          "uw:sleeping": false
+        }
+      },
+      "uw:sit": {
+        "add": {
+          "component_groups": [
+            "uw:sitting"
+          ]
+        },
+        "set_property": {
+          "uw:sitting": true
+        }
+      },
+      "uw:stand": {
+        "remove": {
+          "component_groups": [
+            "uw:sitting"
+          ]
+        },
+        "set_property": {
+          "uw:sitting": false
+        }
+      },
+      "minecraft:ageable_grow_up": {
+        "remove": {
+          "component_groups": [
+            "uw:baby"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "uw:adult"
+          ]
+        }
+      },
+      "minecraft:entity_born": {
+        "add": {
+          "component_groups": [
+            "uw:baby"
+          ]
+        }
+      },
+      "uw:make_baby": {
+        "remove": {
+          "component_groups": [
+            "uw:adult"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "uw:baby"
+          ]
+        }
+      },
+      "minecraft:entity_spawned": {
+        "randomize": [
+          {
+            "weight": 95,
+            "add": {
+              "component_groups": [
+                "uw:adult"
+              ]
+            }
+          },
+          {
+            "weight": 5,
+            "add": {
+              "component_groups": [
+                "uw:baby"
+              ]
+            }
+          }
+        ]
+      },
+      "minecraft:entity_transformed": {
+        "add": {
+          "component_groups": [
+            "uw:adult"
+          ]
+        }
+      },
+      "uw:set_species_0": {
+        "add": {
+          "component_groups": [
+            "uw:species_0"
+          ]
+        }
+      },
+      "uw:set_species_1": {
+        "add": {
+          "component_groups": [
+            "uw:species_1"
+          ]
+        }
+      },
+      "uw:set_species_2": {
+        "add": {
+          "component_groups": [
+            "uw:species_2"
+          ]
+        }
+      },
+      "uw:set_species_3": {
+        "add": {
+          "component_groups": [
+            "uw:species_3"
+          ]
+        }
+      },
+      "uw:set_species_4": {
+        "add": {
+          "component_groups": [
+            "uw:species_4"
+          ]
+        }
+      },
+      "uw:set_species_5": {
+        "add": {
+          "component_groups": [
+            "uw:species_5"
+          ]
+        }
+      },
+      "uw:set_species_6": {
+        "add": {
+          "component_groups": [
+            "uw:species_6"
+          ]
+        }
+      },
+      "uw:set_species_7": {
+        "add": {
+          "component_groups": [
+            "uw:species_7"
+          ]
+        }
+      },
+      "uw:set_species_8": {
+        "add": {
+          "component_groups": [
+            "uw:species_8"
+          ]
+        }
+      }
+    }
+  }
+}

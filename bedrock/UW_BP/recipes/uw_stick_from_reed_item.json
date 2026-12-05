@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:stick_from_reed_item"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "#",
+      "#"
+    ],
+    "key": {
+      "#": {
+        "item": "uw:flora_common_reed"
+      }
+    },
+    "unlock": [
+      {
+        "item": "uw:flora_common_reed"
+      }
+    ],
+    "result": {
+      "item": "minecraft:stick",
+      "count": 1
+    }
+  }
+}

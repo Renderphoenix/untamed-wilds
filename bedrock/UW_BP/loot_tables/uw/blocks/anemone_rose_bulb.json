@@ -1,0 +1,15 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "uw:anemone_rose_bulb",
+          "weight": 1
+        }
+      ],
+      "conditions": []
+    }
+  ]
+}

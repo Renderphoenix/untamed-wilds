@@ -1,0 +1,27 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/uw/flora/amazon_sword",
+    "atlas_tile": "uw_flora_amazon_sword",
+    "ticks_per_frame": 3
+  },
+  {
+    "flipbook_texture": "textures/blocks/uw/flora/eelgrass",
+    "atlas_tile": "uw_flora_eelgrass",
+    "ticks_per_frame": 3
+  },
+  {
+    "flipbook_texture": "textures/blocks/uw/anemone_rose_bulb",
+    "atlas_tile": "uw_anemone_rose_bulb",
+    "ticks_per_frame": 3
+  },
+  {
+    "flipbook_texture": "textures/blocks/uw/anemone_sand",
+    "atlas_tile": "uw_anemone_sand",
+    "ticks_per_frame": 3
+  },
+  {
+    "flipbook_texture": "textures/blocks/uw/anemone_sebae",
+    "atlas_tile": "uw_anemone_sebae",
+    "ticks_per_frame": 3
+  }
+]

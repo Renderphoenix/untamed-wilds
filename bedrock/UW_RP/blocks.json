@@ -1,0 +1,126 @@
+{
+  "format_version": "1.21.40",
+  "uw:carpet_straw": {
+    "sound": "grass"
+  },
+  "uw:carpet_bear_ashen": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bear_black": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bear_brown": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bear_white": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bigcat_jaguar": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bigcat_leopard": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bigcat_lion": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bigcat_panther": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bigcat_puma": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bigcat_snow_leopard": {
+    "sound": "cloth"
+  },
+  "uw:carpet_bigcat_tiger": {
+    "sound": "cloth"
+  },
+  "uw:block_lard": {
+    "sound": "slime"
+  },
+  "uw:block_pearl": {
+    "sound": "stone"
+  },
+  "uw:trap_cage": {
+    "sound": "wood"
+  },
+  "uw:feeder": {
+    "sound": "stone"
+  },
+  "uw:flora_common_reed": {
+    "sound": "grass"
+  },
+  "uw:flora_bush_temperate": {
+    "sound": "grass"
+  },
+  "uw:flora_bush_creosote": {
+    "sound": "grass"
+  },
+  "uw:flora_elephant_ear": {
+    "sound": "grass"
+  },
+  "uw:flora_hemlock": {
+    "sound": "grass"
+  },
+  "uw:flora_yarrow": {
+    "sound": "grass"
+  },
+  "uw:flora_junegrass": {
+    "sound": "grass"
+  },
+  "uw:flora_canola": {
+    "sound": "grass"
+  },
+  "uw:flora_cycad": {
+    "sound": "grass"
+  },
+  "uw:flora_zimbabwe_aloe": {
+    "sound": "wood"
+  },
+  "uw:flora_pampas_grass": {
+    "sound": "grass"
+  },
+  "uw:flora_water_hyacinth": {
+    "sound": "lily_pad"
+  },
+  "uw:flora_amazon_sword": {
+    "sound": "grass"
+  },
+  "uw:flora_eelgrass": {
+    "sound": "grass"
+  },
+  "uw:flora_titan_arum": {
+    "sound": "grass"
+  },
+  "uw:nest_reptile": {
+    "sound": "sand"
+  },
+  "uw:egg_spitter": {
+    "sound": "slime"
+  },
+  "uw:block_burrow": {
+    "sound": "gravel"
+  },
+  "uw:anemone_rose_bulb": {
+    "sound": "slime"
+  },
+  "uw:anemone_sand": {
+    "sound": "slime"
+  },
+  "uw:anemone_sebae": {
+    "sound": "slime"
+  },
+  "uw:flora_orchid_magenta": {
+    "sound": "grass"
+  },
+  "uw:flora_orchid_purple": {
+    "sound": "grass"
+  },
+  "uw:flora_orchid_pink": {
+    "sound": "grass"
+  },
+  "uw:flora_orchid_red": {
+    "sound": "grass"
+  }
+}

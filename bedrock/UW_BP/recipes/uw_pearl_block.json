@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:pearl_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "###",
+      "###",
+      "###"
+    ],
+    "key": {
+      "#": {
+        "item": "uw:material_pearl"
+      }
+    },
+    "unlock": [
+      {
+        "item": "uw:material_pearl"
+      }
+    ],
+    "result": {
+      "item": "uw:block_pearl",
+      "count": 1
+    }
+  }
+}

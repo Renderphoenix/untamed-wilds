@@ -1,0 +1,51 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Untamed Wilds RP",
+    "description": "Untamed Wilds v1.0.0 - Bedrock port of the Untamed Wilds mod by RayTrace082.\nPorted by mcaddon.net",
+    "uuid": "08b6000b-7d76-43da-ac05-d16af77fc943",
+    "version": [
+      1,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      120
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "28fcbd5f-94fd-4a97-805d-408aa79ff759",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "2b677fb1-3fc0-40a0-87bb-bdf20d43f9f1",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ],
+  "metadata": {
+    "authors": [
+      "RayTrace082 (original mod)",
+      "mcaddon.net (Bedrock port)"
+    ],
+    "license": "LGPL-3.0",
+    "url": "https://mcaddon.net",
+    "product_type": "addon"
+  }
+}

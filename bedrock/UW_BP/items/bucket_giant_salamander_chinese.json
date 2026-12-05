@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:bucket_giant_salamander_chinese",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_spawn_bucket_giant_salamander_chinese",
+      "minecraft:display_name": {
+        "value": "item.uw.bucket_giant_salamander_chinese.name"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:material_pearl",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_material_pearl",
+      "minecraft:display_name": {
+        "value": "item.uw.material_pearl.name"
+      }
+    }
+  }
+}

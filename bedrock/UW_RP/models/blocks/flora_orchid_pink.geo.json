@@ -1,0 +1,547 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.uw.flora_orchid_pink",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                -5,
+                -7.9
+              ],
+              "size": [
+                16,
+                16,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    16
+                  ],
+                  "material_instance": "*"
+                },
+                "east": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    0,
+                    16
+                  ],
+                  "material_instance": "*"
+                },
+                "south": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    16
+                  ],
+                  "material_instance": "*"
+                },
+                "up": {
+                  "uv": [
+                    16,
+                    0
+                  ],
+                  "uv_size": [
+                    -16,
+                    0
+                  ],
+                  "material_instance": "*"
+                },
+                "down": {
+                  "uv": [
+                    16,
+                    0
+                  ],
+                  "uv_size": [
+                    -16,
+                    0
+                  ],
+                  "material_instance": "*"
+                }
+              }
+            },
+            {
+              "origin": [
+                -8,
+                5,
+                -9.25
+              ],
+              "size": [
+                16,
+                0,
+                8
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "east": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "south": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "west": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "up": {
+                  "uv": [
+                    16,
+                    8
+                  ],
+                  "uv_size": [
+                    -16,
+                    -8
+                  ],
+                  "material_instance": "t1"
+                },
+                "down": {
+                  "uv": [
+                    16,
+                    8
+                  ],
+                  "uv_size": [
+                    -16,
+                    -8
+                  ],
+                  "uv_rotation": 180,
+                  "material_instance": "t1"
+                }
+              },
+              "pivot": [
+                0,
+                7,
+                -4
+              ],
+              "rotation": [
+                22.5,
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                3,
+                1.25
+              ],
+              "size": [
+                16,
+                0,
+                8
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "east": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "south": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    16,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "west": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    8,
+                    0
+                  ],
+                  "material_instance": "t1"
+                },
+                "up": {
+                  "uv": [
+                    16,
+                    16
+                  ],
+                  "uv_size": [
+                    -16,
+                    -8
+                  ],
+                  "material_instance": "t1"
+                },
+                "down": {
+                  "uv": [
+                    16,
+                    14
+                  ],
+                  "uv_size": [
+                    -16,
+                    -8
+                  ],
+                  "uv_rotation": 180,
+                  "material_instance": "t1"
+                }
+              },
+              "pivot": [
+                0,
+                7,
+                4
+              ],
+              "rotation": [
+                -45,
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                0,
+                6,
+                -8
+              ],
+              "size": [
+                0,
+                6,
+                6
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    0,
+                    6
+                  ],
+                  "material_instance": "t2"
+                },
+                "east": {
+                  "uv": [
+                    1,
+                    10
+                  ],
+                  "uv_size": [
+                    6,
+                    6
+                  ],
+                  "material_instance": "t2"
+                },
+                "south": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    0,
+                    6
+                  ],
+                  "material_instance": "t2"
+                },
+                "west": {
+                  "uv": [
+                    1,
+                    10
+                  ],
+                  "uv_size": [
+                    6,
+                    6
+                  ],
+                  "uv_rotation": 270,
+                  "material_instance": "t2"
+                },
+                "up": {
+                  "uv": [
+                    0,
+                    6
+                  ],
+                  "uv_size": [
+                    0,
+                    -6
+                  ],
+                  "material_instance": "t2"
+                },
+                "down": {
+                  "uv": [
+                    0,
+                    6
+                  ],
+                  "uv_size": [
+                    0,
+                    -6
+                  ],
+                  "material_instance": "t2"
+                }
+              }
+            },
+            {
+              "origin": [
+                -4.75,
+                7.5,
+                -2
+              ],
+              "size": [
+                9,
+                8,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    1,
+                    1
+                  ],
+                  "uv_size": [
+                    9,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "east": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    0,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "south": {
+                  "uv": [
+                    1,
+                    1
+                  ],
+                  "uv_size": [
+                    9,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "west": {
+                  "uv": [
+                    0,
+                    1
+                  ],
+                  "uv_size": [
+                    0,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "up": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    0,
+                    -8
+                  ],
+                  "uv_rotation": 270,
+                  "material_instance": "t2"
+                },
+                "down": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    0,
+                    -8
+                  ],
+                  "uv_rotation": 90,
+                  "material_instance": "t2"
+                }
+              },
+              "pivot": [
+                0,
+                10.5,
+                -2
+              ],
+              "rotation": [
+                0,
+                45,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4.5,
+                7.5,
+                -1.75
+              ],
+              "size": [
+                9,
+                8,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    1,
+                    1
+                  ],
+                  "uv_size": [
+                    9,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "east": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    0,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "south": {
+                  "uv": [
+                    1,
+                    1
+                  ],
+                  "uv_size": [
+                    9,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "west": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    0,
+                    8
+                  ],
+                  "material_instance": "t2"
+                },
+                "up": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    0,
+                    -8
+                  ],
+                  "uv_rotation": 90,
+                  "material_instance": "t2"
+                },
+                "down": {
+                  "uv": [
+                    0,
+                    8
+                  ],
+                  "uv_size": [
+                    0,
+                    -8
+                  ],
+                  "uv_rotation": 270,
+                  "material_instance": "t2"
+                }
+              },
+              "pivot": [
+                0,
+                10.5,
+                -2
+              ],
+              "rotation": [
+                0,
+                -45,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

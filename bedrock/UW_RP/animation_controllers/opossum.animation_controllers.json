@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.opossum.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_threat_back_off": "v.anim == 2"
+            },
+            {
+              "s_idle_scratch": "v.anim == 1"
+            }
+          ]
+        },
+        "s_threat_back_off": {
+          "animations": [
+            {
+              "threat_back_off_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 2"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_idle_scratch": {
+          "animations": [
+            {
+              "idle_scratch_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

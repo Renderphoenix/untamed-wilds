@@ -1,0 +1,420 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "uw:flora_titan_arum",
+      "menu_category": {
+        "category": "nature",
+        "group": "minecraft:itemGroup.name.flower"
+      },
+      "states": {
+        "uw:age": {
+          "values": {
+            "min": 0,
+            "max": 5
+          }
+        },
+        "uw:stage": {
+          "values": {
+            "min": 0,
+            "max": 1
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.uw.flora_titan_arum_corm",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "uw_flora_cycad_trunk",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        },
+        "t1": {
+          "texture": "uw_flora_orchid_roots",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          1,
+          12
+        ]
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "up"
+            ],
+            "block_filter": [
+              {
+                "tags": "q.any_tag('dirt','grass','sand','gravel')"
+              },
+              "minecraft:clay",
+              "minecraft:mycelium",
+              "minecraft:podzol",
+              "minecraft:farmland",
+              "minecraft:moss_block",
+              "minecraft:mud",
+              "minecraft:muddy_mangrove_roots",
+              "uw:flora_titan_arum"
+            ]
+          }
+        ]
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 60,
+        "destroy_chance_modifier": 100
+      },
+      "uw:titan_arum": {},
+      "minecraft:loot": "loot_tables/uw/blocks/flora_titan_arum.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('uw:age') == 0 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [
+              -6,
+              0,
+              -6
+            ],
+            "size": [
+              12,
+              1,
+              12
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 0 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_corm",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_cycad_trunk",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_orchid_roots",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -6,
+              0,
+              -6
+            ],
+            "size": [
+              12,
+              1,
+              12
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 1 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_bottom_young",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_young",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_orchid_roots",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -6,
+              0,
+              -6
+            ],
+            "size": [
+              12,
+              16,
+              12
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 1 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_bottom",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_bottom",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_titan_arum_flower",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t2": {
+              "texture": "uw_flora_orchid_roots",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 2 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_middle_young",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_young",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -6,
+              0,
+              -6
+            ],
+            "size": [
+              12,
+              16,
+              12
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 2 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_middle",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_bottom",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 3 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_middle_young",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_young",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -6,
+              0,
+              -6
+            ],
+            "size": [
+              12,
+              16,
+              12
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 3 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_top",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_bottom",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 4 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_middle_young",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_young",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -6,
+              0,
+              -6
+            ],
+            "size": [
+              12,
+              16,
+              12
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 4 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_top",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_bottom",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 5 && q.block_state('uw:stage') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_middle_young",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_young",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -6,
+              0,
+              -6
+            ],
+            "size": [
+              12,
+              16,
+              12
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 5 && q.block_state('uw:stage') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_titan_arum_top",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_titan_arum_bottom",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              6,
+              16,
+              6
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

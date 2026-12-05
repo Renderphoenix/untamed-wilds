@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:candle_from_fat"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "#",
+      "S"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:string"
+      },
+      "S": {
+        "item": "uw:material_fat"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "result": {
+      "item": "minecraft:candle",
+      "count": 2
+    }
+  }
+}

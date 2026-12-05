@@ -1,0 +1,7 @@
+source/
+*.jar
+dist/
+trailer/
+mcaddon_site/
+tools/out/
+node_modules/

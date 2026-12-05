@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "uw:water_hyacinth_to_dye"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "uw:flora_water_hyacinth_item"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "uw:flora_water_hyacinth_item"
+      }
+    ],
+    "result": {
+      "item": "minecraft:purple_dye",
+      "count": 1
+    }
+  }
+}

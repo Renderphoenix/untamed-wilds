@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:egg_triggerfish",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_egg_triggerfish",
+      "minecraft:display_name": {
+        "value": "item.uw.egg_triggerfish.name"
+      },
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

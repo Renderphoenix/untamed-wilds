@@ -1,0 +1,62 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.king_crab.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_eat_right": "v.anim == 3"
+            },
+            {
+              "s_eat_left": "v.anim == 2"
+            },
+            {
+              "s_eat_both": "v.anim == 1"
+            }
+          ]
+        },
+        "s_eat_right": {
+          "animations": [
+            {
+              "eat_right_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 3"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_eat_left": {
+          "animations": [
+            {
+              "eat_left_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 2"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_eat_both": {
+          "animations": [
+            {
+              "eat_both_default": "1"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

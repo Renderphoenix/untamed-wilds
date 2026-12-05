@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:spawn_snake_ball_python",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_spawn_snake_ball_python",
+      "minecraft:display_name": {
+        "value": "item.uw.spawn_snake_ball_python.name"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

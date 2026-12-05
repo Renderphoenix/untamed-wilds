@@ -1,0 +1,59 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.football_fish.setup": {
+      "loop": true,
+      "bones": {
+        "main_body": {
+          "rotation": [
+            "(q.is_in_water ? (((q.target_y_rotation * 2) * 0.017453) - 0.227591) : ((!q.is_in_water) ? -0.227591 : 0)) * 57.29578",
+            "(q.is_in_water ? ((q.target_x_rotation * 2) * 0.017453) : 0) * 57.29578",
+            "(q.is_in_water ? 0 : ((!q.is_in_water) ? 1.570796 : 0)) * 57.29578"
+          ]
+        },
+        "head_fin_right": {
+          "rotation": [
+            0,
+            "(-((((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 6) * 0.6) * 57.29578)) * 0.48) * 0.6) + 0.12)) * 57.29578",
+            "(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 6) * 0.6) * 57.29578)) * 0.48) + 0.2) * 57.29578"
+          ]
+        },
+        "body_tail": {
+          "rotation": [
+            0,
+            "(((math.cos(((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) * 0.24) * 57.29578)) * 0.6) * 0.6) * 57.29578",
+            0
+          ]
+        },
+        "tail_fin": {
+          "rotation": [
+            0,
+            "(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) * 0.24) + -3.926991) * 57.29578)) * 0.6) * 0.6) * 57.29578",
+            0
+          ]
+        },
+        "head_jaw": {
+          "rotation": [
+            "((((math.cos((((((q.life_time * 20)) / 6) * 0.6) + 0.2) * 57.29578)) * 0.12) * 0.6) + 0.12) * 57.29578",
+            0,
+            0
+          ]
+        },
+        "head_fin_left": {
+          "rotation": [
+            0,
+            "((((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 6) * 0.6) * 57.29578)) * 0.48) * 0.6) + 0.12) * 57.29578",
+            "(-(((math.cos((((((q.life_time * 20)) - (((q.life_time * 20)) / 10)) / 6) * 0.6) * 57.29578)) * 0.48) + 0.2)) * 57.29578"
+          ]
+        },
+        "attached_male": {
+          "position": [
+            0,
+            "-(v.attached_male ? 3 : 0)",
+            "v.attached_male ? -4 : 0"
+          ]
+        }
+      }
+    }
+  }
+}

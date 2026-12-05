@@ -1,0 +1,540 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "uw.generic.bite": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/generic_bite",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.bear.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/idle_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/idle_3",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/idle_4",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.bear.warning": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/roar_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/roar_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/roar_3",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.bear.hurt": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/hurt_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/hurt_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/hurt_3",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/hurt_4",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.bear.death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/death_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/death_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.bear.baby.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/idle_cub",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.bear.baby.cry": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/cry_cub",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.bison.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bison/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bison/idle_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.big_cat.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/big_cat/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/big_cat/idle_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.big_cat.hurt": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/big_cat/hurt_1",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.big_cat.death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/big_cat/death_1",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.tarantula.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/tarantula_idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/tarantula_idle_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.hippo.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/hippo_idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/hippo_idle_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.hyena.laugh": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/hyena/laughing_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/hyena/laughing_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/hyena/laughing_3",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/hyena/laughing_4",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.boar.squeal": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/boar/squeal_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/boar/squeal_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.boar.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/boar/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/boar/idle_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/boar/idle_3",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.rhino.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/idle_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/idle_3",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.rhino.hurt": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/hurt_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/hurt_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.rhino.death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/death_1",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.wildebeest.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/wildebeest/ambient1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/wildebeest/ambient2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.wildebeest.hurt": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/hurt_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/hurt_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.wildebeest.death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/death_1",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.camel.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/idle_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/idle_3",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.camel.hurt": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/hurt_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/hurt_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.camel.death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/death_1",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.opossum.hiss": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/opossum/hiss",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.spitter.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/spitter/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/spitter/idle_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/spitter/idle_3",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/spitter/idle_4",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.spitter.hurt": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/hurt_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/camel/hurt_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.spitter.death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/camel/death_1",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.snake.warning": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/snake_hissing",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.snake.rattle": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/snake_rattle",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.terror_bird.ambient": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/terror_bird/idle_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/terror_bird/idle_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/terror_bird/idle_3",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.terror_bird.threat": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/roar_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/roar_2",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/roar_3",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.terror_bird.hurt": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/terror_bird/hurt_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/terror_bird/hurt_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    },
+    "uw.terror_bird.death": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/uw/bear/death_1",
+          "volume": 1,
+          "pitch": 1
+        },
+        {
+          "name": "sounds/uw/bear/death_2",
+          "volume": 1,
+          "pitch": 1
+        }
+      ]
+    }
+  }
+}

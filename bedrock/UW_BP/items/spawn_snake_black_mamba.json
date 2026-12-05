@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:spawn_snake_black_mamba",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_spawn_snake_black_mamba",
+      "minecraft:display_name": {
+        "value": "item.uw.spawn_snake_black_mamba.name"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

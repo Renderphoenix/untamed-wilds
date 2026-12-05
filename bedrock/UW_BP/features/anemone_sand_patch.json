@@ -1,0 +1,25 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "uw:anemone_sand_patch"
+    },
+    "places_feature": "uw:anemone_sand_single",
+    "iterations": 8,
+    "x": {
+      "distribution": "gaussian",
+      "extent": [
+        -4,
+        4
+      ]
+    },
+    "y": "q.above_top_solid(v.worldx, v.worldz)",
+    "z": {
+      "distribution": "gaussian",
+      "extent": [
+        -4,
+        4
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "uw:flora_titan_arum_corm",
+          "weight": 1
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "uw:flora_titan_arum_corm",
+          "weight": 1
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "uw:flora_titan_arum_corm",
+          "weight": 1
+        }
+      ],
+      "conditions": []
+    }
+  ]
+}

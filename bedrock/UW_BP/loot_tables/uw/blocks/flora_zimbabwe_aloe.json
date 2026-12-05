@@ -1,0 +1,16 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "uw:flora_zimbabwe_aloe_sapling",
+          "weight": 1,
+          "conditions": []
+        }
+      ],
+      "conditions": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:carpet_bigcat_snow_leopard"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "uw:hide_bigcat_snow_leopard"
+      }
+    },
+    "unlock": [
+      {
+        "item": "uw:hide_bigcat_snow_leopard"
+      }
+    ],
+    "result": {
+      "item": "uw:carpet_bigcat_snow_leopard",
+      "count": 6
+    }
+  }
+}

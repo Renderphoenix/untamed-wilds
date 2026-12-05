@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:flora_common_reed",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_block_reed_common",
+      "minecraft:display_name": {
+        "value": "item.uw.flora_common_reed.name"
+      },
+      "minecraft:block_placer": {
+        "block": "uw:flora_common_reed",
+        "replace_block_item": true
+      }
+    }
+  }
+}

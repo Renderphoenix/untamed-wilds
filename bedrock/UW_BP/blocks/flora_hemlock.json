@@ -1,0 +1,166 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "uw:flora_hemlock",
+      "menu_category": {
+        "category": "nature",
+        "group": "minecraft:itemGroup.name.flower"
+      },
+      "states": {
+        "uw:age": {
+          "values": {
+            "min": 0,
+            "max": 2
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.uw.flora_hemlock_top",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "uw_flora_hemlock_stem",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        },
+        "t1": {
+          "texture": "uw_flora_hemlock_1",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        },
+        "t2": {
+          "texture": "uw_flora_hemlock_flower",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.15
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.1
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          16,
+          12
+        ]
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "up"
+            ],
+            "block_filter": [
+              {
+                "tags": "q.any_tag('dirt','grass','sand','gravel')"
+              },
+              "minecraft:clay",
+              "minecraft:mycelium",
+              "minecraft:podzol",
+              "minecraft:farmland",
+              "minecraft:moss_block",
+              "minecraft:mud",
+              "minecraft:muddy_mangrove_roots",
+              "uw:flora_hemlock"
+            ]
+          }
+        ]
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 60,
+        "destroy_chance_modifier": 100
+      },
+      "minecraft:tick": {
+        "interval_range": [
+          20,
+          20
+        ],
+        "looping": true
+      },
+      "uw:column": {
+        "max": 3
+      },
+      "uw:poison_plant": {},
+      "minecraft:random_offset": {
+        "x": {
+          "steps": 16,
+          "range": {
+            "min": -0.25,
+            "max": 0.25
+          }
+        },
+        "y": {
+          "steps": 0,
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        "z": {
+          "steps": 16,
+          "range": {
+            "min": -0.25,
+            "max": 0.25
+          }
+        }
+      },
+      "minecraft:loot": "loot_tables/uw/blocks/flora_hemlock.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('uw:age') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_hemlock",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_hemlock_stem",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_hemlock_2",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('uw:age') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.uw.flora_hemlock_bottom",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "uw_flora_hemlock_stem",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            },
+            "t1": {
+              "texture": "uw_flora_hemlock_3",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.uw.tortoise.setup": {
+      "loop": true,
+      "bones": {
+        "body_main": {
+          "rotation": [
+            0,
+            "((((math.cos((((v.limb_swing * -1.2) / 2) * 0.7) * 57.29578)) * 0.2) * q.modified_move_speed) + (0.1 * q.modified_move_speed)) * 57.29578",
+            "((((math.cos((((v.limb_swing * -1.2) / 2) * 0.7) * 57.29578)) * 0.2) * q.modified_move_speed) + (0.1 * q.modified_move_speed)) * 57.29578"
+          ],
+          "position": [
+            0,
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * 2.6) / 20) : 0)",
+            0
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0) * 57.29578",
+            "((-((((math.cos((((v.limb_swing * -1.2) * 1.4) + 4.4) * 57.29578)) * 1.2) * q.modified_move_speed) + (0.1 * q.modified_move_speed))) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.956091) / 20) : 0)) * 57.29578",
+            "((-((((math.cos((((v.limb_swing * -1.2) * 1.4) + 2.8) * 57.29578)) * 0.4) * q.modified_move_speed) + (-0.8 * q.modified_move_speed))) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -1.274788) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * -2) / 20) : 0)",
+            0,
+            0
+          ]
+        },
+        "neck": {
+          "rotation": [
+            "(((!v.sitting) ? ((q.target_x_rotation / 57.29578) / 3) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.318697) / 20) : 0)) * 57.29578",
+            "((!v.sitting) ? ((q.target_y_rotation / 57.29578) / 3) : 0) * 57.29578",
+            0
+          ],
+          "position": [
+            0,
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.7) / 20) : 0)",
+            "(!(v.sit_progress == 0)) ? ((v.sit_progress * 3.9) / 20) : 0"
+          ]
+        },
+        "head": {
+          "rotation": [
+            "(((!v.sitting) ? ((q.target_x_rotation / 57.29578) / 3) : 0) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.36425) / 20) : 0)) * 57.29578",
+            "((!v.sitting) ? ((q.target_y_rotation / 57.29578) / 3) : 0) * 57.29578",
+            0
+          ],
+          "position": [
+            0,
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.5) / 20) : 0)",
+            "(!(v.sit_progress == 0)) ? ((v.sit_progress * 1.7) / 20) : 0"
+          ],
+          "scale": [
+            1.01,
+            1,
+            1
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0) * 57.29578",
+            "(((((math.cos((((v.limb_swing * -1.2) * 1.4) + 2.8) * 57.29578)) * 1.2) * q.modified_move_speed) + (0.1 * q.modified_move_speed)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.956091) / 20) : 0)) * 57.29578",
+            "(((((math.cos((((v.limb_swing * -1.2) * 1.4) + 1.2) * 57.29578)) * 0.4) * q.modified_move_speed) + (-0.8 * q.modified_move_speed)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 1.274788) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * 2) / 20) : 0)",
+            0,
+            0
+          ]
+        },
+        "hand_right": {
+          "rotation": [
+            "((-((((math.cos((((v.limb_swing * -1.2) * 1.4) + 0.5) * 57.29578)) * 0.6) * q.modified_move_speed) + (-0.8 * q.modified_move_speed))) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 1.548107) / 20) : 0)) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * 0.182038) / 20) : 0) * 57.29578",
+            "((-(((math.cos(((v.limb_swing * -1.2) * 1.4) * 57.29578)) * -1.2) * q.modified_move_speed)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * 2) / 20) : 0)",
+            0,
+            "(!(v.sit_progress == 0)) ? ((v.sit_progress * -1.4) / 20) : 0"
+          ]
+        },
+        "hand_left": {
+          "rotation": [
+            "(((((math.cos(((v.limb_swing * -1.2) * 1.4) * 57.29578)) * 0.6) * q.modified_move_speed) + (0.8 * q.modified_move_speed)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 1.548107) / 20) : 0)) * 57.29578",
+            "((!(v.sit_progress == 0)) ? ((v.sit_progress * -0.182038) / 20) : 0) * 57.29578",
+            "(((((math.cos((((v.limb_swing * -1.2) * 1.4) + 0.5) * 57.29578)) * 1.2) * q.modified_move_speed) + (-0.8 * q.modified_move_speed)) + ((!(v.sit_progress == 0)) ? ((v.sit_progress * 0) / 20) : 0)) * 57.29578"
+          ],
+          "position": [
+            "-((!(v.sit_progress == 0)) ? ((v.sit_progress * -2) / 20) : 0)",
+            0,
+            "(!(v.sit_progress == 0)) ? ((v.sit_progress * -1.4) / 20) : 0"
+          ]
+        }
+      }
+    }
+  }
+}

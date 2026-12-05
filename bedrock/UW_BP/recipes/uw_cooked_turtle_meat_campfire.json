@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "uw:cooked_turtle_meat_campfire"
+    },
+    "tags": [
+      "campfire",
+      "soul_campfire"
+    ],
+    "input": {
+      "item": "uw:food_turtle_raw"
+    },
+    "output": "uw:food_turtle_cooked"
+  }
+}

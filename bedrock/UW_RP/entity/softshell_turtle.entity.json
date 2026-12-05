@@ -1,0 +1,74 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "uw:softshell_turtle",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "t0": "textures/entity/uw/softshell_turtle/black",
+        "t1": "textures/entity/uw/softshell_turtle/chinese_1",
+        "t2": "textures/entity/uw/softshell_turtle/chinese_2",
+        "t3": "textures/entity/uw/softshell_turtle/flapshell",
+        "t4": "textures/entity/uw/softshell_turtle/nile",
+        "t5": "textures/entity/uw/softshell_turtle/peacock",
+        "t6": "textures/entity/uw/softshell_turtle/pig_nose",
+        "t7": "textures/entity/uw/softshell_turtle/spiny"
+      },
+      "geometry": {
+        "default": "geometry.uw.turtle_softshell"
+      },
+      "animations": {
+        "setup_default": "animation.uw.turtle_softshell.setup"
+      },
+      "scripts": {
+        "initialize": [
+          "v.limb_swing = 0;",
+          "v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = 0;",
+          "v.yaw_delta = 0;",
+          "v.anim = 0;",
+          "v.last_anim = 0;",
+          "v.anim_start = 0;",
+          "v.anim_tick = 0;",
+          "v.neck_progress = 0;",
+          "v.head_movement_a = 0; v.head_movement_b = 0; v.head_movement_ta = 0; v.head_movement_tb = 0; v.head_movement_t = 0;"
+        ],
+        "pre_animation": [
+          "v.sleeping = q.has_property('uw:sleeping') ? q.property('uw:sleeping') : 0;",
+          "v.sitting = q.has_property('uw:sitting') ? q.property('uw:sitting') : 0;",
+          "v.angry = q.has_property('uw:angry') ? q.property('uw:angry') : 0;",
+          "v.anim = q.has_property('uw:anim') ? q.property('uw:anim') : 0;",
+          "v.neck = q.has_property('uw:neck') ? q.property('uw:neck') : 0;",
+          "v.skin = q.has_property('uw:skin') ? q.property('uw:skin') : 0;",
+          "v.gender = q.has_property('uw:gender') ? q.property('uw:gender') : 0;",
+          "v.limb_swing = v.limb_swing + q.modified_move_speed * math.min(q.delta_time * 20, 5);",
+          "v.speed = q.ground_speed / 20;",
+          "v.tick_scale = math.max(q.delta_time * 20, 0.0001);",
+          "v.yaw_delta = math.mod(q.body_y_rotation - v.last_yaw + 540, 360) - 180; v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = math.lerp(v.yaw_rate, v.yaw_delta / v.tick_scale, math.min(0.2 * v.tick_scale, 1));",
+          "v.eyes_open = math.mod(q.life_time * 20, 60) <= 53 && q.is_alive;",
+          "v.head_movement_t = v.head_movement_t - q.delta_time; v.head_movement_t <= 0 ? { v.head_movement_ta = math.random(-0.8, 0.8); v.head_movement_tb = math.random(-0.4, 0.4); v.head_movement_t = math.random(1, 4); };",
+          "v.head_movement_a = math.lerp(v.head_movement_a, v.head_movement_ta, math.min(0.1 * v.tick_scale, 1)); v.head_movement_b = math.lerp(v.head_movement_b, v.head_movement_tb, math.min(0.1 * v.tick_scale, 1));",
+          "v.neck_progress = math.clamp(v.neck_progress + (v.neck ? 1 : -1) * q.delta_time * 20, 0, 100);",
+          "v.tex = (q.variant == 0 ? 0 : (q.variant == 1 ? (v.skin == 0 ? 1 : 2) : (q.variant == 2 ? 3 : (q.variant == 3 ? 4 : (q.variant == 4 ? 5 : (q.variant == 5 ? 6 : 7))))));"
+        ],
+        "scale": "0.8 * (q.has_property('uw:size') ? q.property('uw:size') : 1) * (q.is_baby ? 0.5 : 1)",
+        "animate": [
+          {
+            "setup_default": "1"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.uw.softshell_turtle"
+      ],
+      "spawn_egg": {
+        "base_color": "#828444",
+        "overlay_color": "#26292b"
+      },
+      "enable_attachables": false
+    }
+  }
+}

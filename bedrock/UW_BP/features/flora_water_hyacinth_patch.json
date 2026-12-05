@@ -1,0 +1,25 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "uw:flora_water_hyacinth_patch"
+    },
+    "places_feature": "uw:flora_water_hyacinth_single",
+    "iterations": 12,
+    "x": {
+      "distribution": "gaussian",
+      "extent": [
+        -4,
+        4
+      ]
+    },
+    "y": "q.heightmap(v.worldx, v.worldz)",
+    "z": {
+      "distribution": "gaussian",
+      "extent": [
+        -4,
+        4
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.uw.bison.keyframes": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "s_attack_threaten": "v.anim == 2"
+            },
+            {
+              "s_attack_gore": "v.anim == 1"
+            }
+          ]
+        },
+        "s_attack_threaten": {
+          "animations": [
+            {
+              "attack_threaten_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 2"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "s_attack_gore": {
+          "animations": [
+            {
+              "attack_gore_default": "!q.is_baby"
+            }
+          ],
+          "transitions": [
+            {
+              "default": "v.anim != 1"
+            }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:hide_bear_black",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_hide_bear_black",
+      "minecraft:display_name": {
+        "value": "item.uw.hide_bear_black.name"
+      }
+    }
+  }
+}

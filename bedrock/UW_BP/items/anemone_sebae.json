@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "uw:anemone_sebae",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:icon": "uw_item_block_anemone_sebae",
+      "minecraft:display_name": {
+        "value": "item.uw.anemone_sebae.name"
+      },
+      "minecraft:block_placer": {
+        "block": "uw:anemone_sebae",
+        "replace_block_item": true
+      }
+    }
+  }
+}

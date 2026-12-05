@@ -1,0 +1,78 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "uw:camel",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "t0": "textures/entity/uw/camel/bactrian",
+        "t1": "textures/entity/uw/camel/dromedary_1",
+        "t2": "textures/entity/uw/camel/dromedary_2",
+        "t3": "textures/entity/uw/camel/wild_bactrian"
+      },
+      "geometry": {
+        "default": "geometry.uw.camel",
+        "baby": "geometry.uw.camel_calf"
+      },
+      "animations": {
+        "setup_default": "animation.uw.camel.setup",
+        "idle_talk_default": "animation.uw.camel.idle_talk",
+        "attack_spit_default": "animation.uw.camel.attack_spit",
+        "setup_baby": "animation.uw.camel_calf.setup",
+        "keyframes": "controller.animation.uw.camel.keyframes"
+      },
+      "scripts": {
+        "initialize": [
+          "v.limb_swing = 0;",
+          "v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = 0;",
+          "v.yaw_delta = 0;",
+          "v.anim = 0;",
+          "v.last_anim = 0;",
+          "v.anim_start = 0;",
+          "v.anim_tick = 0;",
+          "v.sit_progress = 0;",
+          "v.sleep_progress = 0;"
+        ],
+        "pre_animation": [
+          "v.sleeping = q.has_property('uw:sleeping') ? q.property('uw:sleeping') : 0;",
+          "v.sitting = q.has_property('uw:sitting') ? q.property('uw:sitting') : 0;",
+          "v.angry = q.has_property('uw:angry') ? q.property('uw:angry') : 0;",
+          "v.anim = q.has_property('uw:anim') ? q.property('uw:anim') : 0;",
+          "v.skin = q.has_property('uw:skin') ? q.property('uw:skin') : 0;",
+          "v.gender = q.has_property('uw:gender') ? q.property('uw:gender') : 0;",
+          "v.limb_swing = v.limb_swing + q.modified_move_speed * math.min(q.delta_time * 20, 5);",
+          "v.speed = q.ground_speed / 20;",
+          "v.tick_scale = math.max(q.delta_time * 20, 0.0001);",
+          "v.yaw_delta = math.mod(q.body_y_rotation - v.last_yaw + 540, 360) - 180; v.last_yaw = q.body_y_rotation;",
+          "v.yaw_rate = math.lerp(v.yaw_rate, v.yaw_delta / v.tick_scale, math.min(0.2 * v.tick_scale, 1));",
+          "v.eyes_open = math.mod(q.life_time * 20, 60) <= 53 && q.is_alive;",
+          "v.anim != v.last_anim ? { v.anim_start = q.life_time; v.last_anim = v.anim; }; v.anim_tick = (q.life_time - v.anim_start) * 20;",
+          "v.sit_progress = math.clamp(v.sit_progress + (v.sitting ? 1 : -1) * q.delta_time * 20, 0, 40);",
+          "v.sleep_progress = math.clamp(v.sleep_progress + (v.sleeping ? 1 : -1) * q.delta_time * 20, 0, 40);",
+          "v.tex = (q.variant == 0 ? 0 : (q.variant == 1 ? (v.skin == 0 ? 1 : 2) : 3));"
+        ],
+        "scale": "1 * (q.has_property('uw:size') ? q.property('uw:size') : 1) * (q.is_baby ? 0.7 : 1)",
+        "animate": [
+          {
+            "setup_default": "!q.is_baby"
+          },
+          {
+            "setup_baby": "q.is_baby"
+          },
+          "keyframes"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.uw.camel"
+      ],
+      "spawn_egg": {
+        "base_color": "#e0b989",
+        "overlay_color": "#976b3d"
+      },
+      "enable_attachables": false
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "uw:feeder"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "#",
+      "#",
+      "x"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:string"
+      },
+      "x": {
+        "item": "minecraft:flower_pot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "result": {
+      "item": "uw:feeder",
+      "count": 1
+    }
+  }
+}

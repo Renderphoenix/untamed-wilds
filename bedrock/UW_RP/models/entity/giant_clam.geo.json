@@ -1,0 +1,111 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.uw.giant_clam",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "mantle",
+          "pivot": [
+            0,
+            2,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                0,
+                -3
+              ],
+              "size": [
+                16,
+                8,
+                6
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "shell_1",
+          "parent": "mantle",
+          "pivot": [
+            0,
+            1,
+            -3
+          ],
+          "rotation": [
+            20.87,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                -1,
+                -6
+              ],
+              "size": [
+                18,
+                12,
+                6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "shell_2",
+          "parent": "mantle",
+          "pivot": [
+            0.01,
+            1,
+            3
+          ],
+          "rotation": [
+            -20.87,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.99,
+                -1,
+                0
+              ],
+              "size": [
+                18,
+                12,
+                6
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
