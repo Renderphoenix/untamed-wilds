@@ -104,3 +104,8 @@ capture/release, feeder/cage/nest/burrow behaviour, food effects, entity animati
 - main.js `playAnim`: `uw:anim` is cleared exactly when that animation ends (a newer anim is not cut short).
 - v1.0.1 uploaded to mcaddon.net (file approved, 1.0.0 file archived). The site's checker warns "unknown type
   resources" for the RP module; that is the site's checker, the manifest is correct.
+
+## Release 1.0.2 (2026-12-05)
+- Breeding fix: a newborn is a fresh entity (variant 0), so `initMob` (cause "Born") now takes the species from the
+  nearest adult parents (within 12 blocks) instead of the baby's own variant. Lion cubs no longer become mountain lions.
+- Uploaded to mcaddon.net and GitHub (release v1.0.2); the 1.0.1 file is archived on the site.

@@ -10,7 +10,7 @@ set "SRC_BP=%ROOT%bedrock\UW_BP"
 set "SRC_RP=%ROOT%bedrock\UW_RP"
 set "BP_NAME=Untamed Wilds BP"
 set "RP_NAME=Untamed Wilds RP"
-set "ADDON_NAME=UntamedWilds_v1.0.1"
+set "ADDON_NAME=UntamedWilds_v1.0.2"
 
 rem Bedrock 1.21.120+ (GDK) location first, older UWP location as fallback
 set "MOJANG=%APPDATA%\Minecraft Bedrock\Users\Shared\games\com.mojang"

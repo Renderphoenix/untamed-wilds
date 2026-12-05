@@ -55,8 +55,14 @@ function initMob(entity, cause) {
     return;
   }
   if (cause === "Born") { // offspring keeps the parents' species (breedable mutation_factor variant 0)
-    const v = safe(() => entity.getComponent("minecraft:variant")?.value, "variant");
-    sp = mob.species.find((s) => s.v === v) || mob.species[0];
+    // The newborn is a fresh entity (variant 0), so read the species from the closest adult parents instead.
+    const parents = safe(() => entity.dimension.getEntities({ type: entity.typeId, location: entity.location, maxDistance: 12 })
+      .filter((e) => e.id !== entity.id && !e.getComponent("minecraft:is_baby"))
+      .sort((a, b) => Math.hypot(a.location.x - entity.location.x, a.location.z - entity.location.z) - Math.hypot(b.location.x - entity.location.x, b.location.z - entity.location.z))
+      .slice(0, 2), "parents") || [];
+    const par = parents.length ? parents[rnd(parents.length)] : undefined;
+    const v = par ? safe(() => par.getComponent("minecraft:variant")?.value, "variant") : undefined;
+    sp = (v !== undefined && mob.species.find((s) => s.v === v)) || chooseSpecies(mob, entity);
   } else {
     if (!biomeAt(entity)) return; // chunk not ticking yet: the 1 s loop retries
     sp = chooseSpecies(mob, entity);
