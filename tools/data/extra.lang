@@ -1,0 +1,15 @@
+# Texts that only exist in the Bedrock port (appended to en_US.lang by build.js)
+action.interact.uw_command=Command
+uw.command.0=This mob is now Wandering
+uw.command.1=This mob is now Protecting you
+uw.command.2=This mob is now Sitting
+uw.tame.done=Tamed! Use an empty hand on it to give commands
+uw.tame.hurt=It has to be at full health before you can tame it
+uw.tame.adult=Only young animals can be tamed
+uw.tame.lead=Only tamed animals can be led
+uw.deed.signed=Ownership deed signed
+uw.deed.claimed=You are now the owner
+uw.deed.not_owner=You are not the owner of this mob
+uw.deed.wrong=This deed belongs to another mob
+uw.deed.far=The mob of this deed is not nearby
+uw.deed.failed=The transfer did not work, try again

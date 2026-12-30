@@ -56,6 +56,12 @@ function entityInfo(clsFull) {
   const attrNames = { f_22281_: "attack", f_22282_: "knockback", f_22279_: "speed", f_22277_: "follow", f_22276_: "health", f_22278_: "kb_resist", f_22284_: "armor", f_22280_: "flying_speed" };
   const reg = src.match(/== public static [\w.$]*AttributeSupplier\$Builder registerAttributes\(\);\n\s*\d+: return (.*);/);
   if (reg) for (const m of reg[1].matchAll(/Attributes\.(f_\d+_), (-?[\d.]+)\)/g)) info.attrs[attrNames[m[1]] || m[1]] = +m[2];
+  // ownership (ComplexMob.mobInteract -> tame), command goals, hunger loss per 1000 ticks, state flags
+  info.tameable = /this\.m_21828_\(v1\)/.test(src);
+  const fo = src.match(/new SmartFollowOwnerGoal\(this, ([\d.]+), (\d+), (\d+)\)/); if (fo) info.follow = { speed: +fo[1], start: +fo[2], stop: +fo[3] };
+  const hg = src.match(/% (\d+)\)[^\n]*goto \d+;\n(?:[^\n]*\n){0,2}?\s*\d+: this\.addHunger\(-(\d+)\)/); if (hg) info.hunger = Math.round((+hg[2] * 1000) / +hg[1]);
+  if (/ProtectChildrenTarget/.test(src)) info.protects = /private static boolean lambda\$registerGoals\$1/.test(src) ? "all" : "stronger";
+  info.rodeo = /\$RodeoGoal|\$GoHogWildGoal/.test(src);
   const goalsSec = src.match(/== (?:public|protected) void m_8099_\(\);\n([\s\S]*?)\n\n/);
   if (goalsSec) {
     for (const line of goalsSec[1].split("\n")) {
@@ -146,6 +152,7 @@ const VANILLA_PREY = [
 // ------------------------------------------------------------- per-mob generation
 const scriptData = { mobs: {} };
 const spawnEggs = [];
+const tameList = [];
 
 function buildMob(id) {
   const cfg = MOBS[id];
@@ -234,9 +241,9 @@ function buildMob(id) {
   if (uses.has("v.close_progress")) P("close_progress", 200, "!v.open");
   if (uses.has("v.climb_progress")) P("climb_progress", 20, "v.climbing");
   if (uses.has("v.bask_progress")) P("bask_progress", 100, "v.basking");
-  const props = baseProperties(id, uses);
+  const props = baseProperties(id, uses, info);
   const pre = [];
-  for (const p of Object.keys(props)) { const short = p.split(":")[1]; if (["skin", "gender", "size", "init"].includes(short)) continue; pre.push(`v.${short} = q.has_property('${p}') ? q.property('${p}') : 0;`); }
+  for (const p of Object.keys(props)) { const short = p.split(":")[1]; if (["skin", "gender", "size", "init"].includes(short) || !props[p].client_sync) continue; pre.push(`v.${short} = q.has_property('${p}') ? q.property('${p}') : 0;`); }
   pre.push(`v.skin = q.has_property('${NS}:skin') ? q.property('${NS}:skin') : 0;`); pre.push(`v.gender = q.has_property('${NS}:gender') ? q.property('${NS}:gender') : 0;`);
   if (id === "tarantula") pre.push("v.climbing = q.is_wall_climbing;");
   if (id === "butterfly") pre.push("v.resting = q.is_on_ground;");
@@ -336,13 +343,24 @@ function buildMob(id) {
     findItems: info.goals.some((g) => g.name === "FindItemsGoal"),
     sleeps: info.goals.some((g) => g.name === "GotoSleepGoal"),
     dig: !!info.animDurations.WORK_DIG,
+    tame: info.tameable, sits: uses.has("v.sit_progress") && cfg.kind === "land", rodeo: info.rodeo, hunger: info.hunger || 0,
+    // ProtectChildrenTarget: predators attack anyone near their young, herbivores only bigger threats
+    protects: info.protects && !!bpEntity["minecraft:entity"].components["minecraft:behavior.melee_attack"] ? info.protects : false, guard: (info.attrs.follow || 16) / 2,
+    hunts: `${NS}:can_hunt` in props, hurtHunt: info.targets.some((t) => t.name === "HuntWeakerTarget"),
+    // natural breeding (ComplexMob.wantsToBreed): land and amphibious mobs; fish still breed only when fed
+    mates: info.goals.some((g) => g.name === "SmartMateGoal") && /land|amphibious/.test(cfg.kind),
+    eggs: info.goals.some((g) => g.name === "LayEggsOnNestGoal"), dimorphic: variants.some((v) => v.gendered),
     species: variants.map((v) => ({
       v: v.variant, name: v.name, rarity: v.sp.rarity || 1, scale: v.sp.scale || 1, common: v.common.length, rare: v.rare.length,
       gendered: v.gendered, activity: v.sp.activityType || species.activityType || null,
       food: mapItem(v.sp.favourite_food || species.favourite_food), biomes: v.sp.spawnBiomes || [],
-      group: (v.sp.flags && v.sp.flags.groupCount) || null,
+      group: (v.sp.flags && v.sp.flags.groupCount) || null, label: javaLang[`entity.untamedwilds.${id}_${v.name}`] || title(v.name),
+      eco: Math.floor(Math.sqrt((v.sp.health || info.attrs.health || 10) * Math.max(v.sp.attack !== undefined ? v.sp.attack : info.attrs.attack || 0, 4)) / 2.5),
+      grow: v.sp.growing_time || species.growing_time || 4, young: v.sp.offspring || species.offspring || 1,
+      ...(v.sp.flags && v.sp.flags.venom ? { venom: v.sp.flags.venom } : {}), ...(v.sp.flags && v.sp.flags.eggLayer ? { eggs: true } : {}), ...(v.sp.flags && v.sp.flags.isPanda ? { panda: true } : {}),
     })),
   };
+  if (info.tameable) tameList.push(id);
   spawnEggs.push(id);
   return { id, variants, info, models };
 }
@@ -351,8 +369,9 @@ function altCond(flags, cfg) { const vs = flags[cfg.alt.flag === "isWarthog" ? "
 const hex = (n) => "#" + n.toString(16).padStart(6, "0");
 const title = (s) => s.split("_").map((w) => w[0].toUpperCase() + w.slice(1)).join(" ");
 
+const HUNT_GOALS = new Set(["HuntMobTarget", "HuntPackMobTarget", "HuntWeakerTarget", "EntityTerrorBird$2"]);
 // entity properties (synced to the client): states the Java entity syncs with SynchedEntityData
-function baseProperties(id, uses) {
+function baseProperties(id, uses, info) {
   const p = {
     [`${NS}:init`]: { type: "bool", default: false },
     [`${NS}:skin`]: { type: "int", range: [0, 120], default: 0, client_sync: true },
@@ -369,6 +388,12 @@ function baseProperties(id, uses) {
   if (uses.has("v.close_progress")) p[`${NS}:open`] = { type: "bool", default: true, client_sync: true };
   if (uses.has("v.bask_progress")) p[`${NS}:basking`] = { type: "bool", default: false, client_sync: true };
   if (id === "opossum") p[`${NS}:playing_dead`] = { type: "bool", default: false, client_sync: true };
+  if (info.tameable) p[`${NS}:command`] = { type: "int", range: [0, 2], default: 0 };              // 0 wander, 1 follow, 2 sit
+  if (info.targets.some((t) => HUNT_GOALS.has(t.name))) {
+    p[`${NS}:can_hunt`] = { type: "bool", default: true };        // huntingCooldown == 0
+    p[`${NS}:hunts_players`] = { type: "bool", default: false };  // threat level (with the pack) above the player's
+  }
+  if (info.rodeo || info.targets.some((t) => t.name === "ProtectChildrenTarget")) p[`${NS}:provoked`] = { type: "bool", default: false };
   return p;
 }
 
@@ -398,6 +423,7 @@ function buildBP(id, cfg, species, variants, info, props, models) {
   comps["minecraft:experience_reward"] = { on_bred: "Math.Random(1,7)", on_death: "query.last_hit_by_player ? Math.Random(1,3) : 0" };
   comps["minecraft:hurt_on_condition"] = { damage_conditions: [{ filters: { test: "in_lava", subject: "self" }, cause: "lava", damage_per_tick: 4 }] };
   comps["minecraft:despawn"] = { despawn_from_distance: { min_distance: 54, max_distance: 128 }, filters: { all_of: [{ test: "is_persistent", value: false }, { test: "is_baby", value: false }, { test: "has_component", operator: "!=", value: "minecraft:is_tamed" }] } };
+  if (info.tameable) delete comps["minecraft:leashable"]; // ComplexMob.canBeLeashed: only tamed ones (uw:tamed group)
   if (cfg.kind === "water") comps["minecraft:despawn"].despawn_from_distance = { min_distance: 32, max_distance: 64 };
 
   // ---- locomotion archetypes
@@ -459,7 +485,12 @@ function buildBP(id, cfg, species, variants, info, props, models) {
   fam.push(`${NS}_eco_${Math.min(ecoSelf, 12)}`);
   const lowerEco = []; for (let k = 1; k < Math.min(ecoSelf, 13); k++) lowerEco.push(k);
   const higherEco = []; for (let k = ecoSelf + 2; k <= 12; k++) higherEco.push(k);
-  const preyFilter = () => ({ any_of: [...lowerEco.map((k) => ({ test: "is_family", subject: "other", value: `${NS}_eco_${k}` })), ...VANILLA_PREY.filter(([, h, a]) => ecoOf(h, a) < ecoSelf && (cfg.kind === "water" ? /cod|salmon|tropical|squid|turtle/.test(arguments[0] || "x") || true : true)).filter(([vid]) => (cfg.kind === "water") === /cod|salmon|tropical|squid/.test(vid) || (cfg.kind === "amphibious")).map(([vid]) => ({ test: "is_family", subject: "other", value: vid.split(":")[1].replace("_v2", "").replace("tropicalfish", "fish") }))], none_of: [{ test: "is_family", subject: "other", value: `${NS}_${id}` }, { test: "is_baby", subject: "self" }] });
+  const fam1 = (value, subject = "other") => ({ test: "is_family", subject, value });
+  const selfFlag = (name, value = true) => ({ test: "bool_property", subject: "self", domain: `${NS}:${name}`, value });
+  const NOTHING = { filters: fam1(`${NS}_nothing`), max_dist: 1 }; // matches no entity: switches a targeting goal off
+  const vanillaPrey = VANILLA_PREY.filter(([, h, a]) => ecoOf(h, a) < ecoSelf).filter(([vid]) => (cfg.kind === "water") === /cod|salmon|tropical|squid/.test(vid) || cfg.kind === "amphibious").map(([vid]) => fam1(vid.split(":")[1].replace("_v2", "").replace("tropicalfish", "fish")));
+  // HuntMobTarget: adults that are not on their hunting cooldown, on anything with a lower threat level (players too)
+  const preyFilter = () => ({ all_of: [selfFlag("can_hunt"), { test: "is_baby", subject: "self", value: false }, { any_of: [...lowerEco.map((k) => fam1(`${NS}_eco_${k}`)), ...vanillaPrey, { all_of: [selfFlag("hunts_players"), fam1("player")] }] }, { test: "is_family", subject: "other", operator: "!=", value: `${NS}_${id}` }] });
   for (const goal of info.goals) {
     const a = argNums(goal.args); const p = goal.prio;
     switch (goal.name) {
@@ -471,7 +502,7 @@ function buildBP(id, cfg, species, variants, info, props, models) {
       case "SmartMateGoal": comps["minecraft:behavior.breed"] = { priority: p, speed_multiplier: a[0] || 1 }; break;
       case "SmartAvoidGoal": case "OpossumBackOffGoal": {
         const dist = goal.args.includes("f_22277_") ? (A.follow || 16) : (a[0] || 16);
-        comps["minecraft:behavior.avoid_mob_type"] = { priority: p, entity_types: [{ filters: { any_of: [...higherEco.map((k) => ({ test: "is_family", subject: "other", value: `${NS}_eco_${k}` })), ...(ecoSelf < 7 ? [{ test: "is_family", subject: "other", value: "player" }] : [])], none_of: [{ test: "is_family", subject: "other", value: `${NS}_${id}` }] }, max_dist: dist, walk_speed_multiplier: a[1] || 1.2, sprint_speed_multiplier: a[2] || 1.6 }] };
+        comps["minecraft:behavior.avoid_mob_type"] = { priority: p, entity_types: [{ filters: { any_of: [...higherEco.map((k) => ({ test: "is_family", subject: "other", value: `${NS}_eco_${k}` })), ...(ecoSelf < 7 ? [{ test: "is_family", subject: "other", value: "player" }] : [])], none_of: [{ test: "is_family", subject: "other", value: `${NS}_${id}` }, ...(props[`${NS}:provoked`] ? [selfFlag("provoked")] : [])] }, max_dist: dist, walk_speed_multiplier: a[1] || 1.2, sprint_speed_multiplier: a[2] || 1.6 }] };
         break;
       }
       case "FollowParentGoal": comps["minecraft:behavior.follow_parent"] = { priority: p, speed_multiplier: a[0] || 1.25 }; break;
@@ -519,9 +550,15 @@ function buildBP(id, cfg, species, variants, info, props, models) {
         nat.attack_interval = 60; nat.entity_types.push({ filters: { test: "is_family", subject: "other", value: "player" }, max_dist: 6 });
         comps["minecraft:behavior.nearest_attackable_target"] = nat; break;
       }
-      case "SpitterTerritorialityGoal": case "BisonTerritorialityFight": break;
+      case "SpitterTerritorialityGoal": case "BisonTerritorialityFight": break; // wild.js
       default: break;
     }
+  }
+  // ProtectChildrenTarget / a rider thrown off by RodeoGoal: wild.js sets uw:provoked for a while
+  if (props[`${NS}:provoked`] && comps["minecraft:behavior.melee_attack"]) {
+    const nat = comps["minecraft:behavior.nearest_attackable_target"] || { priority: 2, must_see: true, reselect_targets: true, entity_types: [] };
+    nat.entity_types.push({ filters: { all_of: [selfFlag("provoked"), fam1("player")] }, max_dist: 16 });
+    comps["minecraft:behavior.nearest_attackable_target"] = nat;
   }
   if (comps["minecraft:behavior.nearest_attackable_target"] && !comps["minecraft:behavior.melee_attack"]) { comps["minecraft:behavior.melee_attack"] = { priority: 2, speed_multiplier: 1.2, track_target: true }; if (!comps["minecraft:attack"]) comps["minecraft:attack"] = { damage: Math.max(1, baseAttack) }; }
   // ranged spit (Spitter attack goal / camel spit) uses llama spit
@@ -529,6 +566,15 @@ function buildBP(id, cfg, species, variants, info, props, models) {
     comps["minecraft:shooter"] = { def: "minecraft:llama_spit" };
     comps["minecraft:behavior.ranged_attack"] = { priority: 3, attack_interval_min: 2, attack_interval_max: 4, attack_radius: 10, attack_radius_min: 4, speed_multiplier: 1 };
   }
+
+  // the script needs to know when a mob has a target (Entity.target is not in the stable API)
+  if (comps["minecraft:behavior.melee_attack"]) {
+    comps["minecraft:on_target_acquired"] = { event: `${NS}:target_acquired`, target: "self" }; events[`${NS}:target_acquired`] = {};
+    comps["minecraft:on_target_escape"] = { event: `${NS}:target_lost`, target: "self" }; events[`${NS}:target_lost`] = {};
+  }
+  // damage rules: a hidden tortoise takes 20 %, bears ignore berry bushes and camels ignore cacti (both "contact")
+  if (id === "tortoise") comps["minecraft:damage_sensor"] = { triggers: [{ on_damage: { filters: selfFlag("sitting") }, deals_damage: "yes", damage_multiplier: 0.2 }] };
+  if (id === "bear" || id === "camel") comps["minecraft:damage_sensor"] = { triggers: [{ cause: "contact", deals_damage: "no" }] };
 
   // ---- sleeping (GotoSleepGoal -> script sets uw:sleeping and fires these events)
   const sleeps = info.goals.some((x) => x.name === "GotoSleepGoal");
@@ -547,17 +593,19 @@ function buildBP(id, cfg, species, variants, info, props, models) {
   
   // ---- age / breeding
   const growing = species.growing_time || 4;
+  const allFoods = [...new Set(variants.map((v) => mapItem(v.sp.favourite_food || species.favourite_food)).filter(Boolean))];
   groups[`${NS}:baby`] = {
     "minecraft:is_baby": {},
-    "minecraft:ageable": { duration: Math.round(growing * 1200), feed_items: [...new Set(variants.map((v) => mapItem(v.sp.favourite_food || species.favourite_food)).filter(Boolean))], grow_up: { event: "minecraft:ageable_grow_up", target: "self" } },
+    "minecraft:ageable": { duration: Math.round(growing * 1200), ...(info.tameable ? {} : { feed_items: allFoods }), grow_up: { event: "minecraft:ageable_grow_up", target: "self" } },
     "minecraft:behavior.follow_parent": comps["minecraft:behavior.follow_parent"] || { priority: 5, speed_multiplier: 1.1 },
     "minecraft:collision_box": { width: r3(cfg.size[0] * 0.5), height: r3(cfg.size[1] * 0.5) },
   };
   groups[`${NS}:adult`] = { "minecraft:experience_reward": { on_bred: "Math.Random(1,7)", on_death: "query.last_hit_by_player ? Math.Random(1,3) : 0" } };
   events["minecraft:ageable_grow_up"] = { remove: { component_groups: [`${NS}:baby`] }, add: { component_groups: [`${NS}:adult`] } };
   events["minecraft:entity_born"] = { add: { component_groups: [`${NS}:baby`] } };
+  const babyChance = info.tameable ? 15 : 5; // only young can be tamed, so they have to be findable
   events[`${NS}:make_baby`] = { remove: { component_groups: [`${NS}:adult`] }, add: { component_groups: [`${NS}:baby`] } };
-  events["minecraft:entity_spawned"] = { randomize: [{ weight: 95, add: { component_groups: [`${NS}:adult`] } }, { weight: 5, add: { component_groups: [`${NS}:baby`] } }] };
+  events["minecraft:entity_spawned"] = { randomize: [{ weight: 100 - babyChance, add: { component_groups: [`${NS}:adult`] } }, { weight: babyChance, add: { component_groups: [`${NS}:baby`] } }] };
   events["minecraft:entity_transformed"] = { add: { component_groups: [`${NS}:adult`] } };
 
   // ---- species (variant) groups: health/attack/collision/breeding food per species
@@ -574,6 +622,15 @@ function buildBP(id, cfg, species, variants, info, props, models) {
     if (comps["minecraft:behavior.breed"] && food) grp["minecraft:breedable"] = { require_tame: false, love_filters: { test: "is_baby", subject: "self", value: false }, breeds_with: { mate_type: `${NS}:${id}`, baby_type: `${NS}:${id}`, breed_event: { event: "minecraft:entity_born", target: "baby" } }, breed_items: [food], mutation_factor: { variant: 0 } };
     groups[`${NS}:species_${v.variant}`] = grp;
     events[`${NS}:set_species_${v.variant}`] = { add: { component_groups: [`${NS}:species_${v.variant}`] } };
+  }
+  if (info.tameable) addTaming({ id, cfg, info, comps, groups, events, variants, species, growing, allFoods, NOTHING });
+  if (info.rodeo) { // EntityBison$RodeoGoal / EntityBoar$GoHogWildGoal: wild adults can be mounted, but not for long
+    groups[`${NS}:rodeo`] = { "minecraft:rideable": { seat_count: 1, family_types: ["player"], interact_text: "action.interact.ride.horse", crouching_skip_interact: true, seats: { position: [0, r3(cfg.size[1] * 0.85), 0] } } };
+    groups[`${NS}:bucking`] = { "minecraft:behavior.random_stroll": { priority: 1, speed_multiplier: id === "bison" ? 1.8 : 2, interval: 1, xz_dist: 6, y_dist: 4 } };
+    events[`${NS}:rodeo_on`] = { add: { component_groups: [`${NS}:rodeo`] } };
+    events[`${NS}:rodeo_off`] = { remove: { component_groups: [`${NS}:rodeo`, `${NS}:bucking`] } };
+    events[`${NS}:buck`] = { add: { component_groups: [`${NS}:bucking`] } };
+    events[`${NS}:stop_bucking`] = { remove: { component_groups: [`${NS}:bucking`] } };
   }
   // generic breedable fallback (all foods) until the script applies the species group
   if (comps["minecraft:behavior.breed"]) {
@@ -592,6 +649,60 @@ function buildBP(id, cfg, species, variants, info, props, models) {
       events,
     },
   };
+}
+
+// ------------------------------------------------------------- taming, commands, owner goals
+// Java: ComplexMob.mobInteract (young + favourite food, 1 in 3), SmartFollowOwnerGoal, OwnerHurtByTargetGoal, SmartOwnerHurtTargetGoal.
+// The script part (messages, owner data, deed, feeding) is static/BP/scripts/taming.js.
+function addTaming({ id, cfg, info, comps, groups, events, variants, species, growing, allFoods, NOTHING }) {
+  const g = (n) => `${NS}:${n}`;
+  const isTamed = { test: "is_tamed", subject: "self", value: true };
+  const onTame = { event: g("on_tame"), target: "self" };
+  // wild young of each species accept their own favourite food (added by taming.js once the species is known)
+  const wild = [];
+  for (const v of variants) {
+    const food = mapItem(v.sp.favourite_food || species.favourite_food); if (!food) continue;
+    const n = g(`tameable_${v.variant}`); wild.push(n);
+    groups[n] = { "minecraft:tameable": { probability: 0.33, tame_items: [food], tame_event: onTame } };
+    events[g(`allow_taming_${v.variant}`)] = { add: { component_groups: [n] } };
+  }
+  // used by the script to hand a mob to a player (ownership deed, cage, young of tamed parents)
+  groups[g("tame_transfer")] = { "minecraft:tameable": { probability: 1, tame_items: ["minecraft:barrier"], tame_event: onTame } }; wild.push(g("tame_transfer"));
+  events[g("allow_transfer")] = { add: { component_groups: [g("tame_transfer")] } };
+
+  const tamed = { "minecraft:is_tamed": {}, "minecraft:persistent": {}, "minecraft:leashable": {} };
+  // tamed mobs neither hunt nor flee
+  if (comps["minecraft:behavior.nearest_attackable_target"]) tamed["minecraft:behavior.nearest_attackable_target"] = { priority: 10, entity_types: [NOTHING] };
+  if (comps["minecraft:behavior.avoid_mob_type"]) tamed["minecraft:behavior.avoid_mob_type"] = { priority: 10, entity_types: [{ ...NOTHING, walk_speed_multiplier: 1, sprint_speed_multiplier: 1 }] };
+  // owner + empty hand: next command (also gives touch players a button)
+  tamed["minecraft:interact"] = { interactions: [{ on_interact: { filters: { all_of: [{ test: "is_family", subject: "other", value: "player" }, { test: "is_owner", subject: "other", value: true }, { test: "all_slots_empty", subject: "other", value: "main_hand" }] }, event: g("next_command"), target: "self" }, use_item: false, interact_text: "action.interact.uw_command" }] };
+  events[g("next_command")] = {};
+  groups[g("tamed")] = tamed;
+  groups[g("tamed_baby")] = { "minecraft:ageable": { duration: Math.round(growing * 1200), feed_items: allFoods, grow_up: { event: "minecraft:ageable_grow_up", target: "self" } } };
+
+  const f = info.follow || { speed: 1.3, start: 12, stop: 3 }; // the wildebeest has no follow goal in Java
+  const fights = !!comps["minecraft:behavior.melee_attack"];
+  const noStroll = { priority: 99, speed_multiplier: 0, interval: 100000 };
+  if (fights) groups[g("cmd_guard")] = {
+    "minecraft:behavior.owner_hurt_by_target": { priority: 1 },
+    "minecraft:behavior.owner_hurt_target": { priority: 2, entity_types: [{ filters: { all_of: [{ test: "is_family", subject: "other", operator: "!=", value: "creeper" }, { test: "is_family", subject: "other", operator: "!=", value: "ghast" }, { test: "is_tamed", subject: "other", value: false }] }, max_dist: 32 }] },
+  };
+  groups[g("cmd_follow")] = { "minecraft:behavior.follow_owner": { priority: 3, speed_multiplier: f.speed, start_distance: f.start, stop_distance: f.stop }, "minecraft:behavior.random_stroll": noStroll };
+  groups[g("cmd_stay")] = { "minecraft:movement": { value: 0 }, "minecraft:underwater_movement": { value: 0 }, "minecraft:behavior.random_stroll": noStroll };
+  const guard = fights ? [g("cmd_guard")] : [];
+  const cmd = (value, add, remove) => ({ remove: { component_groups: [...remove, g("asleep"), g("sitting")] }, ...(add.length ? { add: { component_groups: add } } : {}), set_property: { [g("command")]: value, [g("sitting")]: value === 2, [g("sleeping")]: false } });
+  events[g("cmd_0")] = cmd(0, guard, [g("cmd_follow"), g("cmd_stay")]);
+  events[g("cmd_1")] = cmd(1, [...guard, g("cmd_follow")], [g("cmd_stay")]);
+  events[g("cmd_2")] = cmd(2, [g("cmd_stay")], [...guard, g("cmd_follow")]);
+  // a sitting mob that gets hurt stands up and defends itself; taming.js sends it back afterwards
+  events[g("stay_break")] = { remove: { component_groups: [g("cmd_stay")] }, ...(guard.length ? { add: { component_groups: guard } } : {}), set_property: { [g("sitting")]: false } };
+
+  const becomeTame = { remove: { component_groups: [...wild, ...(info.rodeo ? [g("rodeo"), g("bucking")] : [])] }, add: { component_groups: [g("tamed"), ...guard] } };
+  const babyFood = { filters: { test: "is_baby", subject: "self", value: true }, add: { component_groups: [g("tamed_baby")] } };
+  events[g("on_tame")] = { sequence: [becomeTame, babyFood] };
+  // young of tamed parents are born tame (breedable.inherit_tamed)
+  events["minecraft:entity_born"] = { sequence: [{ add: { component_groups: [g("baby")] } }, { filters: isTamed, add: { component_groups: [g("tamed"), g("tamed_baby"), ...guard] } }] };
+  events["minecraft:ageable_grow_up"].remove.component_groups.push(g("tamed_baby"), ...wild);
 }
 
 // ------------------------------------------------------------- spawn rules (spawn_tables -> Bedrock)
@@ -754,13 +865,16 @@ function main() {
   copyDir(path.join(__dirname, "static", "RP"), RP);
   const results = [];
   for (const id of Object.keys(MOBS)) { results.push(buildMob(id)); process.stdout.write(id + " "); }
-  console.log();
+  console.log(`\ntameable: ${tameList.join(", ")}`);
   buildSpawnRules();
   buildLoot();
   buildSounds();
   const ib = require("./build_items.js")({ write, copy, readJSON, NS, BP, RP, ASSETS, DATA, javaLang, lang, warnings, scriptData, ROOT });
   console.log(`items: ${ib.items}, blocks: ${ib.blocks}, cropped item frames: ${ib.cropped}`);
   const NL = String.fromCharCode(10);
+  const book = require("./build_book.js")({ copy, readJSON, NS, RP, ASSETS, DATA, javaLang, warnings, title });
+  write(path.join(BP, "scripts", "book_data.js"), "// generated by tools/build_book.js" + NL + "export const BOOK = " + JSON.stringify(book, null, 1) + ";" + NL);
+  lang.push(...fs.readFileSync(path.join(__dirname, "data", "extra.lang"), "utf8").split(/\r?\n/).filter((l) => l && !l.startsWith("#")));
   write(path.join(BP, "scripts", "data.js"), "// generated by tools/build.js" + NL + "export const DATA = " + JSON.stringify(scriptData, null, 1) + ";" + NL);
   const header = ["## Untamed Wilds (Bedrock port) - generated by tools/build.js", "pack.name=Untamed Wilds", "pack.description=Port of the Untamed Wilds Java mod"];
   write(path.join(RP, "texts", "en_US.lang"), header.concat(lang).join(NL) + NL);

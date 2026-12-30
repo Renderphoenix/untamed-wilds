@@ -21,6 +21,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -40,7 +51,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Black Tarantula",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 1,
@@ -57,7 +72,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Black & White Tarantula",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -74,7 +93,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Cobalt Tarantula",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 3,
@@ -91,7 +114,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "King baboon Spider ",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 4,
@@ -108,7 +135,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Red Knee Tarantula",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 5,
@@ -125,7 +156,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Ornamental Tree Spider",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 6,
@@ -142,7 +177,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Rose Hair Tarantula",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 7,
@@ -159,7 +198,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Tiger Rump Tarantula",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     }
    ]
   },
@@ -199,6 +242,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -224,7 +278,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Southern King Crab",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 1,
@@ -250,7 +308,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Red King Crab",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -270,7 +332,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Spiny King Crab",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     }
    ]
   },
@@ -290,6 +356,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": true,
    "species": [
     {
      "v": 0,
@@ -306,7 +383,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Birdwing",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 1,
@@ -323,7 +404,11 @@ export const DATA = {
        "resource|minecraft:meadow"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Blue Swallowtail",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 2,
@@ -346,7 +431,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Brimstone",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 3,
@@ -366,7 +455,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Cabbage",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 4,
@@ -386,7 +479,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Comma",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 5,
@@ -406,7 +503,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Emperor",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 6,
@@ -423,7 +524,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Glasswing",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 7,
@@ -443,7 +548,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Kite",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 8,
@@ -460,7 +569,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Leaf",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 9,
@@ -477,7 +590,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Malachite",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 10,
@@ -497,7 +614,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Monarch",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 11,
@@ -514,7 +635,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Morpho",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 12,
@@ -534,7 +659,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Mourning Cloak",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 13,
@@ -551,7 +680,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Narcissus",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 14,
@@ -574,7 +707,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Orange Tip",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 15,
@@ -594,7 +731,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Peacock",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 16,
@@ -614,7 +755,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Red Admiral",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 17,
@@ -634,7 +779,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Speckled Wood",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 18,
@@ -654,7 +803,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Tiger Swallowtail",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 19,
@@ -671,7 +824,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Triangle",
+     "eco": 0,
+     "grow": 4,
+     "young": 4
     }
    ]
   },
@@ -702,6 +859,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 6,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": true,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -724,7 +892,12 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Adder",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 1
     },
     {
      "v": 1,
@@ -741,7 +914,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Ball Python",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -758,7 +935,12 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Black Mamba",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 2
     },
     {
      "v": 3,
@@ -775,7 +957,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Carpet Python",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 4,
@@ -792,7 +978,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Cave Racer",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 5,
@@ -815,7 +1005,12 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Coral Snake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 2
     },
     {
      "v": 6,
@@ -832,7 +1027,12 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Blue Coral Snake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 1
     },
     {
      "v": 7,
@@ -849,7 +1049,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Corn Snake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 8,
@@ -866,7 +1070,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Emerald Tree Boa",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 9,
@@ -886,7 +1094,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Grass Snake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 10,
@@ -903,7 +1115,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Gray-Banded Kingsnake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 11,
@@ -923,7 +1139,12 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Green Mamba",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 2
     },
     {
      "v": 12,
@@ -943,7 +1164,12 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Timber Rattlesnake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 1
     },
     {
      "v": 13,
@@ -963,7 +1189,12 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Rice Paddy Snake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 1
     },
     {
      "v": 14,
@@ -980,7 +1211,12 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Swamp Moccasin",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 1
     },
     {
      "v": 15,
@@ -997,7 +1233,12 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Inland Taipan",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 2
     },
     {
      "v": 16,
@@ -1017,7 +1258,12 @@ export const DATA = {
        "category|desert"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Prairie Rattlesnake",
+     "eco": 1,
+     "grow": 6,
+     "young": 4,
+     "venom": 1
     }
    ]
   },
@@ -1041,6 +1287,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": true,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -1060,7 +1317,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Black Softshell Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 1,
@@ -1083,7 +1344,11 @@ export const DATA = {
        "category|river"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Chinese Softshell Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 2,
@@ -1103,7 +1368,11 @@ export const DATA = {
        "category|river"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Flapshell Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 3,
@@ -1120,7 +1389,11 @@ export const DATA = {
        "category|river"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "African Softshell Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 4,
@@ -1137,7 +1410,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Peacock Softshell Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 5,
@@ -1157,7 +1434,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Pig-nosed Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 6,
@@ -1177,7 +1458,11 @@ export const DATA = {
        "category|river"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Spiny Softshell Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     }
    ]
   },
@@ -1201,6 +1486,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": true,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -1220,7 +1516,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Asian Box Turtle",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 1,
@@ -1237,7 +1537,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Gopher Tortoise",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 2,
@@ -1260,7 +1564,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Leopard Tortoise",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 3,
@@ -1280,7 +1588,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Marginated Tortoise",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 4,
@@ -1300,7 +1612,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Star Tortoise",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 5,
@@ -1317,7 +1633,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Spurred Tortoise",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     }
    ]
   },
@@ -1342,6 +1662,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 6,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": true,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -1361,7 +1692,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Green Anaconda",
+     "eco": 4,
+     "grow": 7,
+     "young": 2
     },
     {
      "v": 1,
@@ -1381,7 +1716,12 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Reticulated Python",
+     "eco": 4,
+     "grow": 7,
+     "young": 4,
+     "eggs": true
     }
    ]
   },
@@ -1417,6 +1757,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": true,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -1433,7 +1784,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Bengal Monitor",
+     "eco": 2,
+     "grow": 7,
+     "young": 5
     },
     {
      "v": 1,
@@ -1453,7 +1808,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Desert Monitor",
+     "eco": 2,
+     "grow": 7,
+     "young": 5
     },
     {
      "v": 2,
@@ -1470,7 +1829,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Nile Monitor",
+     "eco": 2,
+     "grow": 7,
+     "young": 5
     },
     {
      "v": 3,
@@ -1490,7 +1853,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Rock Monitor",
+     "eco": 3,
+     "grow": 7,
+     "young": 5
     },
     {
      "v": 4,
@@ -1510,7 +1877,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Asian Water Monitor",
+     "eco": 3,
+     "grow": 7,
+     "young": 5
     }
    ]
   },
@@ -1530,6 +1901,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 0.5,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -1555,7 +1937,11 @@ export const DATA = {
        "resource|terraforged:warm_beach"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Smooth Clam",
+     "eco": 3,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 1,
@@ -1581,7 +1967,11 @@ export const DATA = {
        "resource|terraforged:warm_beach"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Giant Clam",
+     "eco": 3,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -1607,7 +1997,11 @@ export const DATA = {
        "resource|terraforged:warm_beach"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Maxima Clam",
+     "eco": 3,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 3,
@@ -1633,7 +2027,11 @@ export const DATA = {
        "resource|terraforged:warm_beach"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Scaly Clam",
+     "eco": 3,
+     "grow": 6,
+     "young": 4
     }
    ]
   },
@@ -1702,6 +2100,17 @@ export const DATA = {
    "findItems": true,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 2,
+   "protects": "all",
+   "guard": 12,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -1721,7 +2130,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Black Bear",
+     "eco": 4,
+     "grow": 8,
+     "young": 2
     },
     {
      "v": 1,
@@ -1738,7 +2151,11 @@ export const DATA = {
        "category|underground"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Blind Cave Bear",
+     "eco": 7,
+     "grow": 8,
+     "young": 1
     },
     {
      "v": 2,
@@ -1758,7 +2175,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Brown Bear",
+     "eco": 6,
+     "grow": 8,
+     "young": 1
     },
     {
      "v": 3,
@@ -1778,7 +2199,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Cave Bear",
+     "eco": 8,
+     "grow": 10,
+     "young": 1
     },
     {
      "v": 4,
@@ -1798,7 +2223,12 @@ export const DATA = {
        "resource|minecraft:bamboo_jungle_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Giant Panda",
+     "eco": 4,
+     "grow": 6,
+     "young": 1,
+     "panda": true
     },
     {
      "v": 5,
@@ -1821,7 +2251,11 @@ export const DATA = {
        "resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Polar Bear",
+     "eco": 7,
+     "grow": 10,
+     "young": 1
     },
     {
      "v": 6,
@@ -1838,7 +2272,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Spectacled Bear",
+     "eco": 4,
+     "grow": 7,
+     "young": 1
     },
     {
      "v": 7,
@@ -1855,7 +2293,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": 3
+     "group": 3,
+     "label": "Sun Bear",
+     "eco": 3,
+     "grow": 4,
+     "young": 2
     }
    ]
   },
@@ -1902,6 +2344,17 @@ export const DATA = {
    "findItems": true,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 3,
+   "protects": "all",
+   "guard": 16,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": true,
    "species": [
     {
      "v": 0,
@@ -1921,7 +2374,11 @@ export const DATA = {
        "category|icy"
       ]
      ],
-     "group": 3
+     "group": 3,
+     "label": "Cave Lion",
+     "eco": 8,
+     "grow": 6,
+     "young": 2
     },
     {
      "v": 1,
@@ -1938,7 +2395,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Jaguar",
+     "eco": 7,
+     "grow": 5,
+     "young": 2
     },
     {
      "v": 2,
@@ -1958,7 +2419,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Leopard",
+     "eco": 6,
+     "grow": 5,
+     "young": 2
     },
     {
      "v": 3,
@@ -1975,7 +2440,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Lion",
+     "eco": 7,
+     "grow": 6,
+     "young": 2
     },
     {
      "v": 4,
@@ -1992,7 +2461,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Marsupial Lion",
+     "eco": 4,
+     "grow": 6,
+     "young": 1
     },
     {
      "v": 5,
@@ -2015,7 +2488,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Mountain Lion",
+     "eco": 5,
+     "grow": 4,
+     "young": 3
     },
     {
      "v": 6,
@@ -2032,7 +2509,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Sabertooth",
+     "eco": 7,
+     "grow": 6,
+     "young": 2
     },
     {
      "v": 7,
@@ -2055,7 +2536,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Snow Leopard",
+     "eco": 6,
+     "grow": 5,
+     "young": 3
     },
     {
      "v": 8,
@@ -2075,7 +2560,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Tiger",
+     "eco": 7,
+     "grow": 6,
+     "young": 2
     }
    ]
   },
@@ -2127,6 +2616,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": true,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 10,
+   "protects": false,
+   "guard": 12,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2146,7 +2646,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Common Hippo",
+     "eco": 9,
+     "grow": 8,
+     "young": 1
     }
    ]
   },
@@ -2182,6 +2686,17 @@ export const DATA = {
    "findItems": true,
    "sleeps": true,
    "dig": true,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 10,
+   "protects": false,
+   "guard": 12,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2198,7 +2713,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Aardvark",
+     "eco": 2,
+     "grow": 6,
+     "young": 1
     }
    ]
   },
@@ -2234,6 +2753,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 10,
+   "protects": "stronger",
+   "guard": 12,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2250,7 +2780,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Black Rhino",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 1,
@@ -2270,7 +2804,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Indian Rhino",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 2,
@@ -2287,7 +2825,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Javan Rhino",
+     "eco": 6,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 3,
@@ -2304,7 +2846,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Hairy Rhino",
+     "eco": 5,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 4,
@@ -2321,7 +2867,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "White Rhino",
+     "eco": 9,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 5,
@@ -2341,7 +2891,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Wooly Rhino",
+     "eco": 9,
+     "grow": 12,
+     "young": 1
     }
    ]
   },
@@ -2383,6 +2937,17 @@ export const DATA = {
    "findItems": true,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 10,
+   "protects": "all",
+   "guard": 12,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2399,7 +2964,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": 1
+     "group": 1,
+     "label": "Aardwolf",
+     "eco": 2,
+     "grow": 4,
+     "young": 2
     },
     {
      "v": 1,
@@ -2416,7 +2985,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Brown Hyena",
+     "eco": 2,
+     "grow": 4,
+     "young": 2
     },
     {
      "v": 2,
@@ -2436,7 +3009,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": 8
+     "group": 8,
+     "label": "Spotted Hyena",
+     "eco": 4,
+     "grow": 4,
+     "young": 2
     },
     {
      "v": 3,
@@ -2456,7 +3033,11 @@ export const DATA = {
        "category|mesa"
       ]
      ],
-     "group": 1
+     "group": 1,
+     "label": "Striped Hyena",
+     "eco": 3,
+     "grow": 4,
+     "young": 2
     },
     {
      "v": 4,
@@ -2473,7 +3054,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": 3
+     "group": 3,
+     "label": "Giant Short-Faced Hyena",
+     "eco": 4,
+     "grow": 4,
+     "young": 2
     }
    ]
   },
@@ -2516,6 +3101,17 @@ export const DATA = {
    "findItems": true,
    "sleeps": true,
    "dig": true,
+   "tame": true,
+   "sits": true,
+   "rodeo": true,
+   "hunger": 10,
+   "protects": false,
+   "guard": 12,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2535,7 +3131,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Wild Boar",
+     "eco": 3,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 1,
@@ -2552,7 +3152,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Peccary",
+     "eco": 3,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 2,
@@ -2572,7 +3176,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Red River Hog",
+     "eco": 3,
+     "grow": 4,
+     "young": 4
     },
     {
      "v": 3,
@@ -2589,7 +3197,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Warthog",
+     "eco": 3,
+     "grow": 4,
+     "young": 4
     }
    ]
   },
@@ -2625,6 +3237,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": true,
+   "hunger": 10,
+   "protects": "stronger",
+   "guard": 6,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2641,7 +3264,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": 6
+     "group": 6,
+     "label": "Plains Bison",
+     "eco": 6,
+     "grow": 10,
+     "young": 1
     },
     {
      "v": 1,
@@ -2658,7 +3285,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": 6
+     "group": 6,
+     "label": "Wisent",
+     "eco": 6,
+     "grow": 10,
+     "young": 1
     }
    ]
   },
@@ -2694,6 +3325,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 10,
+   "protects": "stronger",
+   "guard": 6,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2710,7 +3352,11 @@ export const DATA = {
        "dictionary|wasteland"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Bactrian Camel",
+     "eco": 6,
+     "grow": 13,
+     "young": 1
     },
     {
      "v": 1,
@@ -2727,7 +3373,11 @@ export const DATA = {
        "category|desert"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Dromedary",
+     "eco": 6,
+     "grow": 13,
+     "young": 1
     },
     {
      "v": 2,
@@ -2744,7 +3394,11 @@ export const DATA = {
        "category|desert"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Wild Bactrian Camel",
+     "eco": 6,
+     "grow": 13,
+     "young": 1
     }
    ]
   },
@@ -2768,6 +3422,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 4,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2790,7 +3455,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "West African Manatee",
+     "eco": 4,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 1,
@@ -2807,7 +3476,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Amazonian Manatee",
+     "eco": 3,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 2,
@@ -2830,7 +3503,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Dugong",
+     "eco": 4,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 3,
@@ -2847,7 +3524,11 @@ export const DATA = {
        "resource|minecraft:cold_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Steller's Sea Cow",
+     "eco": 6,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 4,
@@ -2870,7 +3551,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "West Indian Manatee",
+     "eco": 4,
+     "grow": 12,
+     "young": 1
     }
    ]
   },
@@ -2890,6 +3575,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 6,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -2909,7 +3605,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Blue Whale",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 1,
@@ -2929,7 +3629,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Fin Whale",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 2,
@@ -2949,7 +3653,11 @@ export const DATA = {
        "resource|minecraft:ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Gray Whale",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 3,
@@ -2969,7 +3677,11 @@ export const DATA = {
        "resource|minecraft:deep_lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Humpback Whale",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 4,
@@ -3004,7 +3716,11 @@ export const DATA = {
        "resource|minecraft:deep_lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Minke Whale",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     },
     {
      "v": 5,
@@ -3024,7 +3740,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Sei Whale",
+     "eco": 8,
+     "grow": 12,
+     "young": 1
     }
    ]
   },
@@ -3060,6 +3780,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3076,7 +3807,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Virginia Opossum",
+     "eco": 1,
+     "grow": 3,
+     "young": 6
     }
    ]
   },
@@ -3122,6 +3857,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 10,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3138,7 +3884,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Black Wildebeest",
+     "eco": 3,
+     "grow": 8,
+     "young": 2
     },
     {
      "v": 1,
@@ -3155,7 +3905,11 @@ export const DATA = {
        "category|savanna"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Blue Wildebeest",
+     "eco": 3,
+     "grow": 8,
+     "young": 2
     }
    ]
   },
@@ -3175,6 +3929,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3197,7 +3962,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Ocean Sunfish",
+     "eco": 5,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 1,
@@ -3220,7 +3989,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Southern Sunfish",
+     "eco": 5,
+     "grow": 6,
+     "young": 5
     }
    ]
   },
@@ -3240,6 +4013,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3260,7 +4044,11 @@ export const DATA = {
        "!resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": 8
+     "group": 8,
+     "label": "Bigeye Trevally",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 1,
@@ -3281,7 +4069,11 @@ export const DATA = {
        "!resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": 8
+     "group": 8,
+     "label": "Bluespotted Trevally",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -3302,7 +4094,11 @@ export const DATA = {
        "!resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": 1
+     "group": 1,
+     "label": "Giant Trevally",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 3,
@@ -3323,7 +4119,11 @@ export const DATA = {
        "!resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": 6
+     "group": 6,
+     "label": "Golden Trevally",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 4,
@@ -3344,7 +4144,11 @@ export const DATA = {
        "!resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": 8
+     "group": 8,
+     "label": "Common Jack",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     }
    ]
   },
@@ -3364,6 +4168,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3380,7 +4195,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Black Arowana",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 1,
@@ -3400,7 +4219,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Green arowana",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -3417,7 +4240,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Jardini Arowana",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 3,
@@ -3434,7 +4261,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Silver Arowana",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     }
    ]
   },
@@ -3460,6 +4291,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 16,
+   "hunts": true,
+   "hurtHunt": true,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3485,7 +4327,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Bigeye Sand Tiger",
+     "eco": 6,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 1,
@@ -3511,7 +4357,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Bluntnose Sixgill Shark",
+     "eco": 10,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 2,
@@ -3534,7 +4384,11 @@ export const DATA = {
        "resource|minecraft:warm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Bull Shark",
+     "eco": 8,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 3,
@@ -3560,7 +4414,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Goblin Shark",
+     "eco": 6,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 4,
@@ -3580,7 +4438,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Great White Shark",
+     "eco": 11,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 5,
@@ -3603,7 +4465,11 @@ export const DATA = {
        "resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Greenland Shark",
+     "eco": 10,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 6,
@@ -3626,7 +4492,11 @@ export const DATA = {
        "resource|minecraft:warm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Scalloped Hammerhead",
+     "eco": 8,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 7,
@@ -3643,7 +4513,11 @@ export const DATA = {
        "resource|minecraft:warm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Lemon Shark",
+     "eco": 4,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 8,
@@ -3669,7 +4543,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Shortfin Mako Shark",
+     "eco": 6,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 9,
@@ -3695,7 +4573,11 @@ export const DATA = {
        "resource|minecraft:deep_lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Tiger Shark",
+     "eco": 10,
+     "grow": 7,
+     "young": 3
     }
    ]
   },
@@ -3715,6 +4597,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 4,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3737,7 +4630,11 @@ export const DATA = {
        "resource|minecraft:deep_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Atlantic Football Fish",
+     "eco": 2,
+     "grow": 12,
+     "young": 3
     }
    ]
   },
@@ -3757,6 +4654,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 6,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3782,7 +4690,11 @@ export const DATA = {
        "resource|minecraft:deep_lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Whale Shark",
+     "eco": 7,
+     "grow": 14,
+     "young": 8
     }
    ]
   },
@@ -3802,6 +4714,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3821,7 +4744,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Clown Triggerfish",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 1,
@@ -3841,7 +4768,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Grey Triggerfish",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -3861,7 +4792,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Orange-Lined Triggerfish",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 3,
@@ -3881,7 +4816,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Picasso Triggerfish",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 4,
@@ -3901,7 +4840,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Redtooth Triggerfish",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 5,
@@ -3921,7 +4864,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Reef Triggerfish",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 6,
@@ -3941,7 +4888,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Titan Triggerfish",
+     "eco": 1,
+     "grow": 6,
+     "young": 4
     }
    ]
   },
@@ -3961,6 +4912,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -3980,7 +4942,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": 3
+     "group": 3,
+     "label": "Blue Catfish",
+     "eco": 2,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 1,
@@ -4000,7 +4966,11 @@ export const DATA = {
        "category|swamp"
       ]
      ],
-     "group": 3
+     "group": 3,
+     "label": "Channel Catfish",
+     "eco": 2,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 2,
@@ -4020,7 +4990,11 @@ export const DATA = {
        "category|jungle"
       ]
      ],
-     "group": 2
+     "group": 2,
+     "label": "Redtail Catfish",
+     "eco": 2,
+     "grow": 6,
+     "young": 5
     }
    ]
   },
@@ -4040,6 +5014,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 8,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -4063,7 +5048,11 @@ export const DATA = {
        "!resource|minecraft:deep_frozen_ocean"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Atlantic Spadefish",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 1,
@@ -4083,7 +5072,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Dusky Batfish",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 2,
@@ -4106,7 +5099,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Orbicular Batfish",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     },
     {
      "v": 3,
@@ -4129,7 +5126,11 @@ export const DATA = {
        "resource|minecraft:lukewarm_ocean"
       ]
      ],
-     "group": 4
+     "group": 4,
+     "label": "Longfin Batfish",
+     "eco": 2,
+     "grow": 6,
+     "young": 4
     }
    ]
   },
@@ -4155,6 +5156,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 12,
+   "hunts": true,
+   "hurtHunt": true,
+   "mates": false,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -4177,7 +5189,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Dwarf Sawfish",
+     "eco": 6,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 1,
@@ -4200,7 +5216,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Green Sawfish",
+     "eco": 10,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 2,
@@ -4223,7 +5243,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Largetooth Sawfish",
+     "eco": 8,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 3,
@@ -4246,7 +5270,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Narrow Sawfish",
+     "eco": 6,
+     "grow": 7,
+     "young": 3
     },
     {
      "v": 4,
@@ -4269,7 +5297,11 @@ export const DATA = {
        "resource|minecraft:mangrove_swamp"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Smalltooth Sawfish",
+     "eco": 11,
+     "grow": 7,
+     "young": 3
     }
    ]
   },
@@ -4317,6 +5349,17 @@ export const DATA = {
    "findItems": true,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 3,
+   "protects": "all",
+   "guard": 16,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": true,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -4333,7 +5376,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Gastornis",
+     "eco": 4,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 1,
@@ -4350,7 +5397,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Kelenken",
+     "eco": 7,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 2,
@@ -4367,7 +5418,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Patagornis",
+     "eco": 4,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 3,
@@ -4387,7 +5442,11 @@ export const DATA = {
        "category|plains"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Phorusracos",
+     "eco": 6,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 4,
@@ -4404,7 +5463,11 @@ export const DATA = {
        "category|forest"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Titanis",
+     "eco": 6,
+     "grow": 6,
+     "young": 5
     }
    ]
   },
@@ -4434,6 +5497,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 4,
+   "hunts": true,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -4453,7 +5527,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Chinese Giant Salamander",
+     "eco": 2,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 1,
@@ -4473,7 +5551,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Hellbender",
+     "eco": 1,
+     "grow": 6,
+     "young": 5
     },
     {
      "v": 2,
@@ -4493,7 +5575,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Japanese Giant Salamander",
+     "eco": 2,
+     "grow": 6,
+     "young": 5
     }
    ]
   },
@@ -4516,6 +5602,17 @@ export const DATA = {
    "findItems": false,
    "sleeps": false,
    "dig": false,
+   "tame": false,
+   "sits": false,
+   "rodeo": false,
+   "hunger": 0,
+   "protects": false,
+   "guard": 4,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -4535,7 +5632,11 @@ export const DATA = {
        "category|taiga"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Coastal Salamander",
+     "eco": 1,
+     "grow": 3,
+     "young": 5
     },
     {
      "v": 1,
@@ -4555,7 +5656,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Crested Newt",
+     "eco": 1,
+     "grow": 3,
+     "young": 5
     },
     {
      "v": 2,
@@ -4578,7 +5683,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Eastern Newt",
+     "eco": 1,
+     "grow": 3,
+     "young": 5
     },
     {
      "v": 3,
@@ -4601,7 +5710,11 @@ export const DATA = {
        "category|river"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Fire Salamander",
+     "eco": 1,
+     "grow": 3,
+     "young": 5
     },
     {
      "v": 4,
@@ -4624,7 +5737,11 @@ export const DATA = {
        "category|extreme_hills"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Ribbed Newt",
+     "eco": 1,
+     "grow": 3,
+     "young": 5
     },
     {
      "v": 5,
@@ -4644,7 +5761,11 @@ export const DATA = {
        "category|river"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Tiger Salamander",
+     "eco": 1,
+     "grow": 3,
+     "young": 5
     }
    ]
   },
@@ -4702,6 +5823,17 @@ export const DATA = {
    "findItems": true,
    "sleeps": true,
    "dig": false,
+   "tame": true,
+   "sits": true,
+   "rodeo": false,
+   "hunger": 6,
+   "protects": "all",
+   "guard": 16,
+   "hunts": false,
+   "hurtHunt": false,
+   "mates": true,
+   "eggs": false,
+   "dimorphic": false,
    "species": [
     {
      "v": 0,
@@ -4718,10 +5850,29 @@ export const DATA = {
        "resource|minecraft:lush_caves"
       ]
      ],
-     "group": null
+     "group": null,
+     "label": "Amaranth Spitter",
+     "eco": 7,
+     "grow": 8,
+     "young": 1
     }
    ]
   }
+ },
+ "nutrition": {
+  "uw:material_fat": 1,
+  "uw:material_blubber": 1,
+  "uw:chum": 1,
+  "uw:food_bear_raw": 3,
+  "uw:food_bear_cooked": 7,
+  "uw:food_turtle_raw": 2,
+  "uw:food_turtle_cooked": 6,
+  "uw:food_pachyderm_raw": 3,
+  "uw:food_pachyderm_cooked": 7,
+  "uw:food_turtle_soup": 8,
+  "uw:food_pemmican": 6,
+  "uw:food_aardvark_cucumber": 3,
+  "uw:food_hemlock_stew": 6
  },
  "items": {
   "mobItems": {

@@ -461,6 +461,30 @@
         "speed_multiplier": 1,
         "interval": 400
       },
+      "minecraft:on_target_acquired": {
+        "event": "uw:target_acquired",
+        "target": "self"
+      },
+      "minecraft:on_target_escape": {
+        "event": "uw:target_lost",
+        "target": "self"
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "on_damage": {
+              "filters": {
+                "test": "bool_property",
+                "subject": "self",
+                "domain": "uw:sitting",
+                "value": true
+              }
+            },
+            "deals_damage": "yes",
+            "damage_multiplier": 0.2
+          }
+        ]
+      },
       "minecraft:behavior.tempt": {
         "priority": 4,
         "speed_multiplier": 1.1,
@@ -488,6 +512,8 @@
       }
     },
     "events": {
+      "uw:target_acquired": {},
+      "uw:target_lost": {},
       "uw:sleep": {
         "add": {
           "component_groups": [

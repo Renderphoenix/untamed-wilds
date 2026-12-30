@@ -60,6 +60,14 @@
           ],
           "default": 0,
           "client_sync": true
+        },
+        "uw:can_hunt": {
+          "type": "bool",
+          "default": true
+        },
+        "uw:hunts_players": {
+          "type": "bool",
+          "default": false
         }
       }
     },
@@ -648,83 +656,116 @@
         "entity_types": [
           {
             "filters": {
-              "any_of": [
+              "all_of": [
                 {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_1"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_2"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_3"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_4"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_5"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_6"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_7"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_8"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "cod"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "salmon"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "fish"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "squid"
-                }
-              ],
-              "none_of": [
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_shark"
+                  "test": "bool_property",
+                  "subject": "self",
+                  "domain": "uw:can_hunt",
+                  "value": true
                 },
                 {
                   "test": "is_baby",
-                  "subject": "self"
+                  "subject": "self",
+                  "value": false
+                },
+                {
+                  "any_of": [
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_1"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_2"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_3"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_4"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_5"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_6"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_7"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_8"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "cod"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "salmon"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "fish"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "squid"
+                    },
+                    {
+                      "all_of": [
+                        {
+                          "test": "bool_property",
+                          "subject": "self",
+                          "domain": "uw:hunts_players",
+                          "value": true
+                        },
+                        {
+                          "test": "is_family",
+                          "subject": "other",
+                          "value": "player"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "uw_shark"
                 }
               ]
             },
             "max_dist": 32
           }
         ]
+      },
+      "minecraft:on_target_acquired": {
+        "event": "uw:target_acquired",
+        "target": "self"
+      },
+      "minecraft:on_target_escape": {
+        "event": "uw:target_lost",
+        "target": "self"
       },
       "minecraft:behavior.tempt": {
         "priority": 4,
@@ -753,6 +794,8 @@
       }
     },
     "events": {
+      "uw:target_acquired": {},
+      "uw:target_lost": {},
       "uw:sleep": {
         "add": {
           "component_groups": [

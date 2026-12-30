@@ -60,6 +60,26 @@
           ],
           "default": 0,
           "client_sync": true
+        },
+        "uw:command": {
+          "type": "int",
+          "range": [
+            0,
+            2
+          ],
+          "default": 0
+        },
+        "uw:can_hunt": {
+          "type": "bool",
+          "default": true
+        },
+        "uw:hunts_players": {
+          "type": "bool",
+          "default": false
+        },
+        "uw:provoked": {
+          "type": "bool",
+          "default": false
         }
       }
     },
@@ -97,16 +117,6 @@
         "minecraft:is_baby": {},
         "minecraft:ageable": {
           "duration": 9600,
-          "feed_items": [
-            "minecraft:sweet_berries",
-            "minecraft:beef",
-            "minecraft:salmon",
-            "minecraft:potato",
-            "minecraft:bamboo",
-            "uw:material_blubber",
-            "minecraft:apple",
-            "minecraft:honeycomb"
-          ],
           "grow_up": {
             "event": "minecraft:ageable_grow_up",
             "target": "self"
@@ -430,6 +440,257 @@
             "variant": 0
           }
         }
+      },
+      "uw:tameable_0": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "minecraft:sweet_berries"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tameable_1": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "minecraft:beef"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tameable_2": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "minecraft:salmon"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tameable_3": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "minecraft:potato"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tameable_4": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "minecraft:bamboo"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tameable_5": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "uw:material_blubber"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tameable_6": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "minecraft:apple"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tameable_7": {
+        "minecraft:tameable": {
+          "probability": 0.33,
+          "tame_items": [
+            "minecraft:honeycomb"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tame_transfer": {
+        "minecraft:tameable": {
+          "probability": 1,
+          "tame_items": [
+            "minecraft:barrier"
+          ],
+          "tame_event": {
+            "event": "uw:on_tame",
+            "target": "self"
+          }
+        }
+      },
+      "uw:tamed": {
+        "minecraft:is_tamed": {},
+        "minecraft:persistent": {},
+        "minecraft:leashable": {},
+        "minecraft:behavior.nearest_attackable_target": {
+          "priority": 10,
+          "entity_types": [
+            {
+              "filters": {
+                "test": "is_family",
+                "subject": "other",
+                "value": "uw_nothing"
+              },
+              "max_dist": 1
+            }
+          ]
+        },
+        "minecraft:behavior.avoid_mob_type": {
+          "priority": 10,
+          "entity_types": [
+            {
+              "filters": {
+                "test": "is_family",
+                "subject": "other",
+                "value": "uw_nothing"
+              },
+              "max_dist": 1,
+              "walk_speed_multiplier": 1,
+              "sprint_speed_multiplier": 1
+            }
+          ]
+        },
+        "minecraft:interact": {
+          "interactions": [
+            {
+              "on_interact": {
+                "filters": {
+                  "all_of": [
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "player"
+                    },
+                    {
+                      "test": "is_owner",
+                      "subject": "other",
+                      "value": true
+                    },
+                    {
+                      "test": "all_slots_empty",
+                      "subject": "other",
+                      "value": "main_hand"
+                    }
+                  ]
+                },
+                "event": "uw:next_command",
+                "target": "self"
+              },
+              "use_item": false,
+              "interact_text": "action.interact.uw_command"
+            }
+          ]
+        }
+      },
+      "uw:tamed_baby": {
+        "minecraft:ageable": {
+          "duration": 9600,
+          "feed_items": [
+            "minecraft:sweet_berries",
+            "minecraft:beef",
+            "minecraft:salmon",
+            "minecraft:potato",
+            "minecraft:bamboo",
+            "uw:material_blubber",
+            "minecraft:apple",
+            "minecraft:honeycomb"
+          ],
+          "grow_up": {
+            "event": "minecraft:ageable_grow_up",
+            "target": "self"
+          }
+        }
+      },
+      "uw:cmd_guard": {
+        "minecraft:behavior.owner_hurt_by_target": {
+          "priority": 1
+        },
+        "minecraft:behavior.owner_hurt_target": {
+          "priority": 2,
+          "entity_types": [
+            {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "creeper"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "ghast"
+                  },
+                  {
+                    "test": "is_tamed",
+                    "subject": "other",
+                    "value": false
+                  }
+                ]
+              },
+              "max_dist": 32
+            }
+          ]
+        }
+      },
+      "uw:cmd_follow": {
+        "minecraft:behavior.follow_owner": {
+          "priority": 3,
+          "speed_multiplier": 2.3,
+          "start_distance": 12,
+          "stop_distance": 3
+        },
+        "minecraft:behavior.random_stroll": {
+          "priority": 99,
+          "speed_multiplier": 0,
+          "interval": 100000
+        }
+      },
+      "uw:cmd_stay": {
+        "minecraft:movement": {
+          "value": 0
+        },
+        "minecraft:underwater_movement": {
+          "value": 0
+        },
+        "minecraft:behavior.random_stroll": {
+          "priority": 99,
+          "speed_multiplier": 0,
+          "interval": 100000
+        }
       }
     },
     "components": {
@@ -459,7 +720,6 @@
         "is_pushable_by_piston": true
       },
       "minecraft:nameable": {},
-      "minecraft:leashable": {},
       "minecraft:conditional_bandwidth_optimization": {},
       "minecraft:follow_range": {
         "value": 24,
@@ -587,6 +847,12 @@
                   "test": "is_family",
                   "subject": "other",
                   "value": "uw_bear"
+                },
+                {
+                  "test": "bool_property",
+                  "subject": "self",
+                  "domain": "uw:provoked",
+                  "value": true
                 }
               ]
             },
@@ -641,91 +907,150 @@
         "entity_types": [
           {
             "filters": {
-              "any_of": [
+              "all_of": [
                 {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_1"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_2"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_3"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "chicken"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "rabbit"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "pig"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "sheep"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "cow"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "goat"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "llama"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "horse"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "donkey"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "fox"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "villager"
-                }
-              ],
-              "none_of": [
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_bear"
+                  "test": "bool_property",
+                  "subject": "self",
+                  "domain": "uw:can_hunt",
+                  "value": true
                 },
                 {
                   "test": "is_baby",
-                  "subject": "self"
+                  "subject": "self",
+                  "value": false
+                },
+                {
+                  "any_of": [
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_1"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_2"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_3"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "chicken"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "rabbit"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "pig"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "sheep"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "cow"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "goat"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "llama"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "horse"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "donkey"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "fox"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "villager"
+                    },
+                    {
+                      "all_of": [
+                        {
+                          "test": "bool_property",
+                          "subject": "self",
+                          "domain": "uw:hunts_players",
+                          "value": true
+                        },
+                        {
+                          "test": "is_family",
+                          "subject": "other",
+                          "value": "player"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "uw_bear"
                 }
               ]
             },
             "max_dist": 24
+          },
+          {
+            "filters": {
+              "all_of": [
+                {
+                  "test": "bool_property",
+                  "subject": "self",
+                  "domain": "uw:provoked",
+                  "value": true
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "player"
+                }
+              ]
+            },
+            "max_dist": 16
+          }
+        ]
+      },
+      "minecraft:on_target_acquired": {
+        "event": "uw:target_acquired",
+        "target": "self"
+      },
+      "minecraft:on_target_escape": {
+        "event": "uw:target_lost",
+        "target": "self"
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "contact",
+            "deals_damage": "no"
           }
         ]
       },
@@ -770,6 +1095,8 @@
       }
     },
     "events": {
+      "uw:target_acquired": {},
+      "uw:target_lost": {},
       "uw:sleep": {
         "add": {
           "component_groups": [
@@ -813,7 +1140,17 @@
       "minecraft:ageable_grow_up": {
         "remove": {
           "component_groups": [
-            "uw:baby"
+            "uw:baby",
+            "uw:tamed_baby",
+            "uw:tameable_0",
+            "uw:tameable_1",
+            "uw:tameable_2",
+            "uw:tameable_3",
+            "uw:tameable_4",
+            "uw:tameable_5",
+            "uw:tameable_6",
+            "uw:tameable_7",
+            "uw:tame_transfer"
           ]
         },
         "add": {
@@ -823,11 +1160,29 @@
         }
       },
       "minecraft:entity_born": {
-        "add": {
-          "component_groups": [
-            "uw:baby"
-          ]
-        }
+        "sequence": [
+          {
+            "add": {
+              "component_groups": [
+                "uw:baby"
+              ]
+            }
+          },
+          {
+            "filters": {
+              "test": "is_tamed",
+              "subject": "self",
+              "value": true
+            },
+            "add": {
+              "component_groups": [
+                "uw:tamed",
+                "uw:tamed_baby",
+                "uw:cmd_guard"
+              ]
+            }
+          }
+        ]
       },
       "uw:make_baby": {
         "remove": {
@@ -844,7 +1199,7 @@
       "minecraft:entity_spawned": {
         "randomize": [
           {
-            "weight": 95,
+            "weight": 85,
             "add": {
               "component_groups": [
                 "uw:adult"
@@ -852,7 +1207,7 @@
             }
           },
           {
-            "weight": 5,
+            "weight": 15,
             "add": {
               "component_groups": [
                 "uw:baby"
@@ -923,6 +1278,182 @@
             "uw:species_7"
           ]
         }
+      },
+      "uw:allow_taming_0": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_0"
+          ]
+        }
+      },
+      "uw:allow_taming_1": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_1"
+          ]
+        }
+      },
+      "uw:allow_taming_2": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_2"
+          ]
+        }
+      },
+      "uw:allow_taming_3": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_3"
+          ]
+        }
+      },
+      "uw:allow_taming_4": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_4"
+          ]
+        }
+      },
+      "uw:allow_taming_5": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_5"
+          ]
+        }
+      },
+      "uw:allow_taming_6": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_6"
+          ]
+        }
+      },
+      "uw:allow_taming_7": {
+        "add": {
+          "component_groups": [
+            "uw:tameable_7"
+          ]
+        }
+      },
+      "uw:allow_transfer": {
+        "add": {
+          "component_groups": [
+            "uw:tame_transfer"
+          ]
+        }
+      },
+      "uw:next_command": {},
+      "uw:cmd_0": {
+        "remove": {
+          "component_groups": [
+            "uw:cmd_follow",
+            "uw:cmd_stay",
+            "uw:asleep",
+            "uw:sitting"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "uw:cmd_guard"
+          ]
+        },
+        "set_property": {
+          "uw:command": 0,
+          "uw:sitting": false,
+          "uw:sleeping": false
+        }
+      },
+      "uw:cmd_1": {
+        "remove": {
+          "component_groups": [
+            "uw:cmd_stay",
+            "uw:asleep",
+            "uw:sitting"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "uw:cmd_guard",
+            "uw:cmd_follow"
+          ]
+        },
+        "set_property": {
+          "uw:command": 1,
+          "uw:sitting": false,
+          "uw:sleeping": false
+        }
+      },
+      "uw:cmd_2": {
+        "remove": {
+          "component_groups": [
+            "uw:cmd_guard",
+            "uw:cmd_follow",
+            "uw:asleep",
+            "uw:sitting"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "uw:cmd_stay"
+          ]
+        },
+        "set_property": {
+          "uw:command": 2,
+          "uw:sitting": true,
+          "uw:sleeping": false
+        }
+      },
+      "uw:stay_break": {
+        "remove": {
+          "component_groups": [
+            "uw:cmd_stay"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "uw:cmd_guard"
+          ]
+        },
+        "set_property": {
+          "uw:sitting": false
+        }
+      },
+      "uw:on_tame": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "uw:tameable_0",
+                "uw:tameable_1",
+                "uw:tameable_2",
+                "uw:tameable_3",
+                "uw:tameable_4",
+                "uw:tameable_5",
+                "uw:tameable_6",
+                "uw:tameable_7",
+                "uw:tame_transfer"
+              ]
+            },
+            "add": {
+              "component_groups": [
+                "uw:tamed",
+                "uw:cmd_guard"
+              ]
+            }
+          },
+          {
+            "filters": {
+              "test": "is_baby",
+              "subject": "self",
+              "value": true
+            },
+            "add": {
+              "component_groups": [
+                "uw:tamed_baby"
+              ]
+            }
+          }
+        ]
       }
     }
   }

@@ -60,6 +60,14 @@
           ],
           "default": 0,
           "client_sync": true
+        },
+        "uw:can_hunt": {
+          "type": "bool",
+          "default": true
+        },
+        "uw:hunts_players": {
+          "type": "bool",
+          "default": false
         }
       }
     },
@@ -352,93 +360,126 @@
         "entity_types": [
           {
             "filters": {
-              "any_of": [
+              "all_of": [
                 {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_1"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_eco_2"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "chicken"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "rabbit"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "pig"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "sheep"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "cow"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "goat"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "llama"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "fox"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "cod"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "salmon"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "fish"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "squid"
-                }
-              ],
-              "none_of": [
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "uw_large_snake"
+                  "test": "bool_property",
+                  "subject": "self",
+                  "domain": "uw:can_hunt",
+                  "value": true
                 },
                 {
                   "test": "is_baby",
-                  "subject": "self"
+                  "subject": "self",
+                  "value": false
+                },
+                {
+                  "any_of": [
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_1"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "uw_eco_2"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "chicken"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "rabbit"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "pig"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "sheep"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "cow"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "goat"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "llama"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "fox"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "cod"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "salmon"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "fish"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "squid"
+                    },
+                    {
+                      "all_of": [
+                        {
+                          "test": "bool_property",
+                          "subject": "self",
+                          "domain": "uw:hunts_players",
+                          "value": true
+                        },
+                        {
+                          "test": "is_family",
+                          "subject": "other",
+                          "value": "player"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "uw_large_snake"
                 }
               ]
             },
             "max_dist": 12
           }
         ]
+      },
+      "minecraft:on_target_acquired": {
+        "event": "uw:target_acquired",
+        "target": "self"
+      },
+      "minecraft:on_target_escape": {
+        "event": "uw:target_lost",
+        "target": "self"
       },
       "minecraft:behavior.tempt": {
         "priority": 4,
@@ -469,6 +510,8 @@
       }
     },
     "events": {
+      "uw:target_acquired": {},
+      "uw:target_lost": {},
       "uw:sleep": {
         "add": {
           "component_groups": [

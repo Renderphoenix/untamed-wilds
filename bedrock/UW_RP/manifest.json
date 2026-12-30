@@ -2,12 +2,12 @@
   "format_version": 2,
   "header": {
     "name": "Untamed Wilds RP",
-    "description": "Untamed Wilds v1.0.0 - Bedrock port of the Untamed Wilds mod by RayTrace082.\nPorted by mcaddon.net",
+    "description": "Untamed Wilds v1.1.0 - Bedrock port of the Untamed Wilds mod by RayTrace082.\nPorted by mcaddon.net",
     "uuid": "08b6000b-7d76-43da-ac05-d16af77fc943",
     "version": [
       1,
-      0,
-      2
+      1,
+      0
     ],
     "min_engine_version": [
       1,
@@ -21,8 +21,8 @@
       "uuid": "28fcbd5f-94fd-4a97-805d-408aa79ff759",
       "version": [
         1,
-        0,
-        2
+        1,
+        0
       ]
     }
   ],
@@ -31,8 +31,8 @@
       "uuid": "2b677fb1-3fc0-40a0-87bb-bdf20d43f9f1",
       "version": [
         1,
-        0,
-        2
+        1,
+        0
       ]
     }
   ],

@@ -7,10 +7,12 @@ Source: `untamedwilds-1.18.2-2.4.3.jar` (Forge, Citadel). Output: `bedrock/UW_BP
 - **Everything in `bedrock/` is generated.** Edit the generator (`tools/`), never the output.
 - `update.bat --no-pause` = run `tools/build.js` + mirror both packs into
   `%APPDATA%\Minecraft Bedrock\Users\Shared\games\com.mojang\development_{behavior,resource}_packs\Untamed Wilds {BP,RP}`.
-  `--mcaddon` also builds `dist/UntamedWilds_v1.0.0.mcaddon` (off by default; build it only when asked).
+  `--mcaddon` also builds `dist/<ADDON_NAME>.mcaddon` (off by default; build it only when asked).
 - Check: `node <skill>/scripts/validate.js bedrock` and `node tools/check_refs.js` (ids/textures/geometry/lang;
   the "unknown uw:<recipe>" lines are recipe ids and are fine).
-- Hand-written runtime files live in `tools/static/{BP,RP}` (manifests, icons, `scripts/main.js`, `scripts/items.js`).
+- Behaviour test: `bash tools/out/mock_test/run.sh` (simulated `@minecraft/server` that follows the real entity JSON;
+  6 parts in parallel, each must print `ALL PASSED`; git-ignored). It cannot test AI goals, rendering or schema errors.
+- Hand-written runtime files live in `tools/static/{BP,RP}` (manifests, icons, `scripts/*.js`, see "Scripts" below).
 
 ## Tools
 | file | what |
@@ -21,19 +23,21 @@ Source: `untamedwilds-1.18.2-2.4.3.jar` (Forge, Citadel). Output: `bedrock/UW_BP
 | `tools/mobs.js` | per-mob table (renderer scale, baby model/scale, size, egg colours, locomotion kind) |
 | `tools/build.js` | entities (BP+RP), render controllers, animations, spawn rules, loot, sounds, `scripts/data.js`, lang |
 | `tools/build_items.js` | items, blocks (Java block model → Bedrock block geometry), recipes, flora feature rules, atlases |
+| `tools/build_book.js` | Patchouli book → `scripts/book_data.js` + icons in `textures/ui/uw/book` |
+| `tools/data/extra.lang` | hand-written lang lines (taming, commands, deed) |
 | `tools/lambdas.js`, `tools/dump_registry.js` | ModItems/ModBlock registry → `tools/out/registry.txt` |
 | `tools/crop_frames.py` | first frame of animated item textures; pack icon upscale |
 
 ## Mapping (Java → Bedrock)
 - Models: Citadel `AdvancedModelBox` trees from bytecode; x/pivot/rotation conversion and scale compensation as in Citadel.
-  setupAnim → client animations with Molang (limbSwing=`q.modified_distance_moved`, amount=`q.modified_move_speed`,
+  setupAnim → client animations with Molang (limbSwing=`v.limb_swing`, amount=`q.modified_move_speed`,
   ageInTicks=`q.life_time*20`, head yaw/pitch=`q.target_*_rotation`); entity state comes from `uw:*` entity properties.
 - Citadel keyframe animations → animation controller states keyed on `uw:anim` (set by main.js).
 - Species: `data/untamedwilds/entities/*.json` → variant groups `uw:species_N` (health/attack/scale), skins
   (common + 5 % rare), gender, size = scale + gaussian·0.1, species picked by biome in main.js.
 - Activity windows (diurnal/nocturnal/crepuscular/cathemeral) → sleep/wake in main.js.
 - Spawn tables → spawn rules; Java loot tables → BP loot tables.
-- Items: foods (nutrition/saturation as Java), materials, hides, chum, encyclopedia/logo/deed (inert),
+- Items: foods (nutrition/saturation as Java), materials, hides, chum, logo (inert), encyclopedia, ownership deed, 6 creative `debug_*` tools,
   per-species mob items (Java CustomModelData overrides → one item per species: `bucket_*`, `bottle_*`, `spawn_*`),
   mob eggs `egg_*`, flora placer items.
 - Capture (items.js): water bucket → fish/newt/salamander/king crab, glass bottle → butterfly/tarantula,
@@ -49,8 +53,12 @@ Source: `untamedwilds-1.18.2-2.4.3.jar` (Forge, Citadel). Output: `bedrock/UW_BP
 - World gen: FeatureVegetation/Algae/Reeds/FloatingPlants/SeaAnemone/CritterBurrow → feature rules by biome tag.
 
 ## Deviations (Bedrock limits or simplifications)
-- Breeding uses Bedrock breeding (no seasons, genders, pregnancy or egg laying). Taming, commands, ownership deed,
-  debug items, Bison rodeo, catfish garbage, triggerfish blowing, football fish lure glow layer: not ported.
+- Feeding two adults uses Bedrock breeding (either gender); natural breeding follows Java (gender, hunger, pregnancy, eggs)
+  but stops at 8 of a type within 32 blocks (Spitter 6). Fish only breed when fed.
+- Not ported: catfish eating dropped items, triggerfish blowing, villager trades, advancements, crop raiding (off by
+  default in Java), herd leader looking, football fish lure glow layer.
+- Taming (see "Release 1.1.0"): each try uses one item; wildebeest can follow (Java: no goal for it); wild tameable mobs
+  cannot be leashed; 15 % of wild tameable mobs spawn as young (others 5 %; in Java young only come from breeding).
 - `getMovementOffsets` approximated by yaw rate; hunting via eco-level families; FindItems eats items within 2 blocks (no pathing).
 - Spawn eggs pick the species by biome (random if none fits). Spitter/camel spit uses `minecraft:llama_spit`.
 - Chum thrown into water nudges nearby aquatic `uw` mobs toward it (no pathfinding target in the Script API).
@@ -93,7 +101,7 @@ Content log: `%APPDATA%\Minecraft Bedrock\logs\ContentLog<date>.txt` is the sour
 - Check: `node tools/out/biome_test.js` (every rule × every biome, both directions; must print `problems 0`).
 
 ## Untested in game (check first)
-Block geometry orientation/UVs (uv_rotation, x mirroring), `minecraft:liquid_detection` on water plants, block
+Taming, commands, follow/protect AI, deed, rodeo, encyclopedia forms, spyglass text, nests (1.1.0). Block geometry orientation/UVs (uv_rotation, x mirroring), `minecraft:liquid_detection` on water plants, block
 custom component events (2.x names: `onPlayerBreak`, `beforeOnPlayerPlace`), feature rule placement, item icons,
 capture/release, feeder/cage/nest/burrow behaviour, food effects, entity animations and sleep cycle.
 
@@ -109,3 +117,15 @@ capture/release, feeder/cage/nest/burrow behaviour, food effects, entity animati
 - Breeding fix: a newborn is a fresh entity (variant 0), so `initMob` (cause "Born") now takes the species from the
   nearest adult parents (within 12 blocks) instead of the baby's own variant. Lion cubs no longer become mountain lions.
 - Uploaded to mcaddon.net and GitHub (release v1.0.2); the 1.0.1 file is archived on the site.
+
+## Release 1.1.0 (2026-12-30): taming and missed features (not tested in game at release)
+- Tameable: bear, big_cat, rhino, hyena, boar, bison, camel, wildebeest, terror_bird, spitter. Only young at full health,
+  with the species' favourite food, 1 in 3 per item. Empty hand cycles the command: 0 wander, 1 protect/follow, 2 sit.
+- JSON side (`addTaming` in build.js): `uw:tameable_N` → `uw:on_tame` → `uw:tamed` / `uw:tamed_baby` + `uw:cmd_guard|follow|stay`.
+  Script side (taming.js): owner in the dynamic property `uw:owner` {id,name,cmd}; it survives cages and the deed.
+- `Entity.target` is experimental, so targets are tracked with `minecraft:on_target_acquired/on_target_escape` events.
+- `ItemStack.setDynamicProperty` fails on stackable items: eggs keep their species in the lore.
+- Scripts: `util.js` helpers, `anims.js` animations and timed states, `taming.js`, `hunger.js`, `wild.js` (hunting pause,
+  natural breeding, protecting young, rodeo, venom, per-mob goals), `nests.js`, `gear.js` (spyglass, creative tools),
+  `book.js` (encyclopedia, needs `@minecraft/server-ui` 2.0.0), `main.js` (init, sleep, idle), `items.js` (items, blocks).
+- Encyclopedia recipe: book + leather or any uw hide (Java: Patchouli's namespace).

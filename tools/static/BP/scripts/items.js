@@ -5,13 +5,10 @@
 // TallGrassBlock (pampas), TitanArumBlock, AnemoneBlock, NestReptileBlock, StrangeEggBlock, CritterBurrowBlock.
 import { world, system, ItemStack, BlockPermutation } from "@minecraft/server";
 import { DATA } from "./data.js";
+import { NS, safe, rnd, isCreative, giveOrDrop, exchangeHeld, consumeHeld, snapshot, spawnMob } from "./util.js";
+import { nestComponent, eggSpecies } from "./nests.js";
 
-const NS = "uw";
 const IT = DATA.items;
-const warn = (m, e) => console.warn(`[UW] ${m}${e ? ": " + e : ""}`);
-const safe = (fn, what) => { try { return fn(); } catch (e) { warn(what, e); } };
-const rnd = (n) => Math.floor(Math.random() * n);
-const isCreative = (p) => String(safe(() => p.getGameMode(), "gamemode")).toLowerCase() === "creative";
 const FACE = { Up: [0, 1, 0], Down: [0, -1, 0], North: [0, 0, -1], South: [0, 0, 1], East: [1, 0, 0], West: [-1, 0, 0] };
 const posKey = (dim, l) => `${dim.id}:${Math.floor(l.x)},${Math.floor(l.y)},${Math.floor(l.z)}`;
 
@@ -21,42 +18,6 @@ const CAPTURE = {};  // mob -> {kind, variants}
 for (const e of Object.values(IT.mobItems)) {
   CAPTURE[e.mob] = e;
   for (const [v, id] of Object.entries(e.variants)) ITEM2MOB[id] = { mob: e.mob, kind: e.kind, v: +v };
-}
-
-// Saves what makes this individual unique (ComplexMob NBT that EntityUtils writes into the item)
-function snapshot(entity) {
-  const d = { v: safe(() => entity.getComponent("minecraft:variant")?.value, "variant") ?? 0, baby: !!safe(() => entity.getComponent("minecraft:is_baby"), "baby"), name: entity.nameTag || undefined };
-  for (const p of ["skin", "gender", "size"]) { const x = safe(() => entity.getProperty(`${NS}:${p}`), p); if (x !== undefined) d[p] = x; }
-  const h = safe(() => entity.getComponent("minecraft:health"), "health"); if (h) d.health = h.currentValue;
-  return d;
-}
-// Spawns a mob; main.js initMob() reads uw:force and restores species/skin/size/gender/baby
-export function spawnMob(dim, typeId, loc, data) {
-  return safe(() => {
-    const e = dim.spawnEntity(typeId, loc);
-    if (data && typeId.startsWith(NS + ":")) e.setDynamicProperty(`${NS}:force`, JSON.stringify(data));
-    if (data && data.name) e.nameTag = data.name;
-    return e;
-  }, "spawn " + typeId);
-}
-
-function giveOrDrop(player, stack) {
-  const inv = player.getComponent("minecraft:inventory")?.container; if (!inv) return;
-  const left = inv.addItem(stack); if (left) player.dimension.spawnItem(left, player.location);
-}
-// Replaces one item of the selected stack with `result` (bucket/bottle filling)
-function exchangeHeld(player, result) {
-  const inv = player.getComponent("minecraft:inventory")?.container; if (!inv) return;
-  const slot = player.selectedSlotIndex; const held = inv.getItem(slot);
-  if (isCreative(player)) { giveOrDrop(player, result); return; }
-  if (!held || held.amount <= 1) inv.setItem(slot, result);
-  else { held.amount -= 1; inv.setItem(slot, held); giveOrDrop(player, result); }
-}
-function consumeHeld(player, n = 1, leftover) {
-  if (isCreative(player)) return;
-  const inv = player.getComponent("minecraft:inventory")?.container; if (!inv) return;
-  const slot = player.selectedSlotIndex; const held = inv.getItem(slot); if (!held) return;
-  if (held.amount <= n) inv.setItem(slot, leftover); else { held.amount -= n; inv.setItem(slot, held); if (leftover) giveOrDrop(player, leftover); }
 }
 
 // ---------------------------------------------------------------- capture (water bucket / glass bottle / empty hand / shovel)
@@ -100,7 +61,7 @@ world.beforeEvents.playerInteractWithBlock.subscribe((ev) => {
     const dim = player.dimension; const target = dim.getBlock(p); if (!target) return;
     const loc = { x: p.x + 0.5, y: p.y, z: p.z + 0.5 };
     if (eggMob) { // MobEggItem: hatch a baby of the mob (species chosen by biome)
-      spawnMob(dim, `${NS}:${eggMob}`, loc, { baby: true });
+      spawnMob(dim, `${NS}:${eggMob}`, loc, { v: eggSpecies(itemStack, eggMob), baby: true }); // eggs from a nest know their species
       consumeHeld(player);
       return;
     }
@@ -321,19 +282,8 @@ system.beforeEvents.startup.subscribe(({ blockComponentRegistry: reg }) => {
     },
   });
 
-  // NestReptileBlock: eggs hatch into 1-3 babies (soft-shell turtles unless a mob laid them)
-  register("nest", {
-    onRandomTick({ block, dimension }) {
-      if (Math.random() > 1 / 3) return;
-      const key = `${NS}:nest:${posKey(dimension, block.location)}`;
-      const type = world.getDynamicProperty(key) || "softshell_turtle";
-      const n = rnd(3) + 1;
-      for (let i = 0; i < n; i++) spawnMob(dimension, `${NS}:${type}`, { x: block.location.x + 0.2 + Math.random() * 0.6, y: block.location.y + 0.1, z: block.location.z + 0.2 + Math.random() * 0.6 }, { baby: true });
-      dimension.playSound("block.turtle_egg.crack", block.location, { volume: 0.7 });
-      world.setDynamicProperty(key, undefined);
-      block.setType("minecraft:air");
-    },
-  });
+  // NestReptileBlock: see nests.js
+  register("nest", nestComponent);
   // StrangeEggBlock (Glimmering Egg): hatches a Spitter larva once
   register("strange_egg", {
     onRandomTick({ block, dimension }) {

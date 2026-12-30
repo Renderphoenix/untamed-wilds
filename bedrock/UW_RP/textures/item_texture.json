@@ -53,6 +53,24 @@
     "uw_item_tools_encyclopedia": {
       "textures": "textures/items/uw/tools/encyclopedia"
     },
+    "uw_item_tools_mob_analyzer": {
+      "textures": "textures/items/uw/tools/mob_analyzer"
+    },
+    "uw_item_tools_debug_eraser": {
+      "textures": "textures/items/uw/tools/debug_eraser"
+    },
+    "uw_item_tools_debug_growth": {
+      "textures": "textures/items/uw/tools/debug_growth"
+    },
+    "uw_item_tools_debug_highlighter": {
+      "textures": "textures/items/uw/tools/debug_highlighter"
+    },
+    "uw_item_tools_debug_ipecac": {
+      "textures": "textures/items/uw/tools/debug_ipecac"
+    },
+    "uw_item_tools_debug_love_potion": {
+      "textures": "textures/items/uw/tools/debug_love_potion"
+    },
     "uw_item_material_fat": {
       "textures": "textures/items/uw/material/fat"
     },

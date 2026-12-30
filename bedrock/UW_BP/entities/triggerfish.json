@@ -366,9 +366,19 @@
         "priority": 1,
         "alert_same_type": false,
         "hurt_owner": false
+      },
+      "minecraft:on_target_acquired": {
+        "event": "uw:target_acquired",
+        "target": "self"
+      },
+      "minecraft:on_target_escape": {
+        "event": "uw:target_lost",
+        "target": "self"
       }
     },
     "events": {
+      "uw:target_acquired": {},
+      "uw:target_lost": {},
       "uw:sleep": {
         "add": {
           "component_groups": [

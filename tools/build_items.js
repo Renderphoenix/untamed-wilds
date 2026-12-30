@@ -303,6 +303,11 @@ module.exports = function buildItemsBlocks(ctx) {
     itemsOut.push(full);
   }
   for (const id of SIMPLE) { const icon = itemIcon(id); if (icon) makeItem(id, { icon, stack: id === "logo" || id === "ownership_deed" || id === "encyclopedia" ? 1 : undefined, rarity: id === "logo" ? "epic" : id === "material_giant_pearl" ? "uncommon" : undefined }); }
+  // a signed Ownership Deed is its own item (it glints and carries the mob + owner), see taming.js
+  makeItem("ownership_deed_signed", { icon: itemIcon("ownership_deed"), stack: 1, glint: true, cat: "none", name: javaName("item", "ownership_deed") });
+  // creative tools (untamedwilds.item.debug), used on a mob; see gear.js
+  for (const id of ["debug_analyzer", "debug_eraser", "debug_growth_tonic", "debug_highlighter", "debug_ipecac", "debug_love_potion"]) makeItem(id, { icon: itemIcon(id), stack: 1, rarity: "epic" });
+  scriptData.nutrition = Object.fromEntries(Object.entries(FOOD).map(([id, f]) => [`${NS}:${id}`, f[0]]));
   for (const [id, f] of Object.entries(FOOD)) { const icon = itemIcon(id); if (icon) makeItem(id, { icon, food: f, useTicks: id === "chum" || id === "material_fat" ? 40 : undefined, group: "minecraft:itemGroup.name.miscFood", cat: "equipment" }); }
   // block placer items (ItemNameBlockItem / WaterLilyBlockItem)
   makeItem("flora_titan_arum_corm", { icon: itemIcon("flora_titan_arum_corm"), placer: `${NS}:flora_titan_arum`, cat: "nature" });
@@ -348,7 +353,8 @@ module.exports = function buildItemsBlocks(ctx) {
   scriptData.items = { mobItems, eggs, critters: readJSON(path.join(DATA, "spawn_tables", "critter.json")).entries.map((e) => e.type.replace(/^untamedwilds:/, "")), feeder: readJSON(path.join(DATA, "spawn_tables", "feeder.json")).entries.map((e) => e.type.replace(/^untamedwilds:/, "")) };
 
   // ---------------------------------------------------------------- recipes
-  const ING = { "forge:gems/pearl": [{ item: `${NS}:material_pearl` }], "forge:raw_fishes": [{ item: "minecraft:cod" }, { item: "minecraft:salmon" }], "forge:tallow": [{ item: `${NS}:material_fat` }], "forge:cooked_fish_and_meats": [{ item: "minecraft:cooked_beef" }, { item: "minecraft:cooked_porkchop" }, { item: "minecraft:cooked_cod" }], "forge:berries": [{ item: "minecraft:sweet_berries" }], "minecraft:planks": [{ tag: "minecraft:planks" }], "minecraft:trapdoors": [{ item: "minecraft:trapdoor" }] };
+  const ING = { "forge:gems/pearl": [{ item: `${NS}:material_pearl` }], "forge:raw_fishes": [{ item: "minecraft:cod" }, { item: "minecraft:salmon" }], "forge:tallow": [{ item: `${NS}:material_fat` }], "forge:cooked_fish_and_meats": [{ item: "minecraft:cooked_beef" }, { item: "minecraft:cooked_porkchop" }, { item: "minecraft:cooked_cod" }], "forge:berries": [{ item: "minecraft:sweet_berries" }], "minecraft:planks": [{ tag: "minecraft:planks" }], "minecraft:trapdoors": [{ item: "minecraft:trapdoor" }],
+    "forge:leather": ["minecraft:leather", ...readJSON(path.join(DATA, "..", "forge", "tags", "items", "leather.json")).values].map((item) => ({ item: item.replace(/^untamedwilds:/, NS + ":") })) };
   const ing = (k) => { if (k.item) return [{ item: k.item.replace(/^untamedwilds:/, NS + ":").replace("minecraft:flower_pot", "minecraft:flower_pot") }]; return ING[k.tag] || (warnings.push(`recipe tag ${k.tag}`), [{ tag: k.tag }]); };
   const res = (r) => { const o = typeof r === "string" ? { item: r } : r; return { item: o.item.replace(/^untamedwilds:/, NS + ":"), count: o.count || 1 }; };
   const unlockOf = (list) => { const it = list.find((x) => x && x.item); return [it ? { item: it.item } : { item: "minecraft:crafting_table" }]; };
@@ -380,6 +386,13 @@ module.exports = function buildItemsBlocks(ctx) {
       out(`${NS}_${name}`, { "minecraft:recipe_furnace": { description: { identifier: `${NS}:${name}` }, tags, input: ing(j.ingredient)[0], output: res(j.result).item } });
     } else warnings.push(`recipe type ${type} (${name}) not converted`);
   }
+
+  // the encyclopedia's recipe sits in Patchouli's namespace (its result is the Patchouli guide book)
+  const book = readJSON(path.join(DATA, "..", "patchouli", "recipes", "encyclopedia_of_life.json"));
+  ing({ tag: "forge:leather" }).forEach((leather, i) => {
+    const ingredients = book.ingredients.map((k) => (k.tag === "forge:leather" ? leather : ing(k)[0]));
+    write(path.join(BP, "recipes", `${NS}_encyclopedia_${i}.json`), { format_version: "1.21.0", "minecraft:recipe_shapeless": { description: { identifier: `${NS}:encyclopedia_${i}` }, tags: ["crafting_table"], ingredients, unlock: unlockOf(ingredients), result: { item: `${NS}:encyclopedia`, count: 1 } } });
+  });
 
   // ---------------------------------------------------------------- flora world generation (FeatureVegetation, FeatureUnderwaterAlgae, FeatureReedClusters, FeatureFloatingPlants, FeatureSeaAnemone, FeatureCritterBurrow)
   const BIOME_TAGS = { FOREST: ["forest"], SWAMP: ["swamp"], EXTREME_HILLS: ["extreme_hills"], MOUNTAIN: ["mountains", "extreme_hills"], TAIGA: ["taiga"], PLAINS: ["plains"], MESA: ["mesa"], DESERT: ["desert"], JUNGLE: ["jungle"], OCEAN: ["ocean"], RIVER: ["river"], SAVANNA: ["savanna"] };
